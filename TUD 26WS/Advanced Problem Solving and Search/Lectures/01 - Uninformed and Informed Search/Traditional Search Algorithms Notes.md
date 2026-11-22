@@ -206,7 +206,7 @@ Both techniques reuse previous calculations.
 **DP**: Evaluates decisions based on their total consequences, using optimal subproblem values.
 A locally cheapest action does not necessarily lead to a globally optimal solution.
 DP is useful when immediate cost and future cost must both be considered.
-##  Matrix-Chain Multiplication
+## Matrix-Chain Multiplication
 ### Matrix multiplication fundamentals
 For two compatible matrices:$$(m\times k)(k\times n)\rightarrow(m\times n)$$ The scalar multiplication cost is:$$\boxed{mkn}$$**Why?**
 - The output contains $mn$ entries.

@@ -50,7 +50,7 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 - Notes: [[Binary Decision Trees]]
 - Local slides: [[02-binary-decision-trees.pdf]]
 - [Online slides](https://mlcv.cs.tu-dresden.de/courses/26-winter/ml1/02-supervised-learning-bdts.pdf)
-- Related exercise: [[Binary Decision Trees - Exercise 03.pdf]]
+- Related exercise: [[Exercise 3.pdf]]
 
 #### 03 — Linear Functions
 
@@ -127,7 +127,7 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 
 | Exercise | Topic | Sheet | Printed due range | Supplied code |
 | --- | --- | --- | --- | --- |
-| 03 | Binary decision trees | [[Binary Decision Trees - Exercise 03.pdf]] | 2–7 November 2026 | Not present in this course folder |
+| 03 | Binary decision trees | [[Exercise 3.pdf]] | 2–7 November 2026 | Not present in this course folder |
 | 04 | Logistic regression: derivation, convexity, gradient, and gradient descent | [[04.pdf|Logistic regression — Exercise 4]] | 9–14 November 2026 | Referenced by the sheet; not present in the vault |
 
 The ranges above are printed as “due” on the sheets. An exact submission cutoff or group-specific deadline is not established here; check OPAL and your exercise group instructions.

@@ -8,15 +8,19 @@ Add tasks with `- [ ] Task`.
 - [x] Exercise 2
 - [ ] Exercise 3
 - [ ] Exercise 4
+- [ ] Exercise 5
 ### Machine Learning
 - [x] Linear functions
 - [x] Deep Learning
-- [ ] BDT Exercise
-- [ ] Logistic regression Exercise
+- [ ] Exercise 3
+- [ ] Exercise 4
+- [ ] Exercise 5
+- [ ] Exercise 6
 ### Advanced Problem Solving and Search
 - [x] Review traditional search
-- [ ] Tutorial 1
+- [x] Tutorial 1
 - [ ] Tutorial 2
+- [ ] Tutorial 3
 - [ ] Local Search
 - [ ] Tuba Search
 ### Distributed Systems
@@ -26,15 +30,8 @@ Add tasks with `- [ ] Task`.
 ### Data Visualization
 - [x] Perception
 - [x] Exercise 1
-- [ ] Exercise 2
+- [x] Exercise 2
 ## Exam preparation
 - [ ] Explain what logistic regression is.
 - [ ] Identify and explain the logistic loss function.
 - [ ] Review the two assumptions mentioned in the original reminder.
-
-### Friday
-- [ ] Distributed Systems
-### Saturday 
-- [ ] DataVis
-### Sunday
-- [ ] APSS

@@ -93,7 +93,7 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 
 | Tutorial | Topic | Sheet | Solutions |
 | --- | --- | --- | --- |
-| 01 | A-star search and dynamic programming | [[A-Star Search and Dynamic Programming - Tutorial 01.pdf]] | [[A-Star Search and Dynamic Programming - Tutorial 01 - Solutions]] (empty note) |
+| 01 | A-star search and dynamic programming | [[A-Star Search and Dynamic Programming - Tutorial 01.pdf]] | [[TUD 26WS/Advanced Problem Solving and Search/Exercises/01 - Traditional Search/Solutions]] |
 | 02 | Simulated annealing for a maze, GSAT, and stochastic acceptance | [[APSS-T2.pdf|Tutorial 2]] | No separate solutions file in the vault |
 
 Tutorial 2 is dated 5–9 November 2026 and is currently stored in Exercises/02 -. This printed range does not establish a submission deadline.
