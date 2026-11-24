@@ -9,6 +9,7 @@ Add tasks with `- [ ] Task`.
 - [ ] Exercise 3
 - [ ] Exercise 4
 - [ ] Exercise 5
+- [ ] Exercise 6
 ### Machine Learning
 - [x] Linear functions
 - [x] Deep Learning

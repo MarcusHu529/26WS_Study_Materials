@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "0cd2497dec843f94",
+        "id": "0bbdb47106a3c0cb",
         "type": "tabs",
         "children": [
           {
-            "id": "d43b62dbad2c3e63",
+            "id": "8fccbebe08218a71",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "To-do list.md",
+                "file": "Local Search.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "To-do list"
+              "title": "Local Search"
             }
           }
         ]
@@ -80,7 +80,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 324.1744956970215
+    "width": 324.1744956970215,
+    "collapsed": true
   },
   "right": {
     "id": "ee2ca9f12d36186e",
@@ -187,29 +188,30 @@
       "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "d43b62dbad2c3e63",
+  "active": "8fccbebe08218a71",
   "lastOpenFiles": [
-    "TUD 26WS/Machine Learning/Exercises/Binary Decision Trees/Exercise 3.pdf",
-    "To-do list.md",
+    "TUD 26WS/Advanced Problem Solving and Search/Lectures/02 - Local Search and Simulated Annealing/Local Search.pdf",
+    "Local Search.md",
+    "TUD 26WS/Advanced Problem Solving and Search/Exercises/03 - Tabu Search/APSS-T3.pdf",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/01 - Traditional Search/Solutions.md",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/01 - Traditional Search/A-Star Search and Dynamic Programming - Tutorial 01.pdf",
-    "TUD 26WS/Advanced Problem Solving and Search/Exercises/04 - EA/APSS-T4.pdf",
-    "TUD 26WS/Advanced Problem Solving and Search/Exercises/04 - EA",
+    "TUD 26WS/Advanced Problem Solving and Search/Exercises/02 - Local Search/APSS-T2.pdf",
+    "To-do list.md",
     "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/Exercise 4.pdf",
+    "TUD 26WS/Machine Learning/Exercises/Linear and Integer Optimization/lp-02.pdf",
+    "TUD 26WS/Machine Learning/Exercises/Linear and Integer Optimization/lp-01.pdf",
+    "TUD 26WS/Advanced Problem Solving and Search/Exercises/04 - EA/APSS-T4.pdf",
+    "TUD 26WS/Computer Vision/Exercises/06 - Smooth Pixel Classification/CV_Ex_6.pdf",
+    "TUD 26WS/Computer Vision/Exercises/06 - Smooth Pixel Classification",
+    "TUD 26WS/Deutsch A1.1/Deutsch A1.1.md",
     "TUD 26WS/Machine Learning/Exercises/Binary Decision Trees/Notes.md",
-    "TUD 26WS/Machine Learning/Exercises/Binary Decision Trees/03-solution.pdf",
     "Screenshots/Pasted image 20261122235604.png",
-    "TUD 26WS/Advanced Problem Solving and Search/Lectures/04 - Evolutionary and Genetic Algorithms/APSS_Lecture5.pdf",
     "Screenshots/Pasted image 20261119214718.png",
     "Screenshots/Pasted image 20261122134117.png",
     "Screenshots/Pasted image 20261122233543.png",
-    "TUD 26WS/Deutsch A1.1/wk-1/Lectures/spektrum_a1_wort_en.pdf",
-    "TUD 26WS/Deutsch A1.1/Deutsch A1.1 Overview.md",
     "TUD 26WS/Advanced Problem Solving and Search/Lectures/01 - Uninformed and Informed Search/Traditional Search Algorithms Notes.md",
     "TUD 26WS/Advanced Problem Solving and Search/Lectures/00 - Basic Concepts/APSS Introduction Notes.md",
     "TUD 26WS/Computer Vision/Lectures/01 - Linear and Integer Optimization/Linear Programming.md",
-    "TUD 26WS/Data Visualization/Exercises/02 - Multivariate Data/DataVis-CW-A2.pdf",
-    "TUD 26WS/Data Visualization/Exercises/01 - Foundations and Dear Data/Data Visualization - Coursework and Toolkits.pdf",
     "TUD 26WS/Data Visualization/Lectures/00 - Introduction/Data Visualization Introduction.md",
     "TUD 26WS/Data Visualization/Exercises/01 - Foundations and Dear Data/DataVis CW 00 & 01.md",
     "TUD 26WS/Data Visualization/Lectures/01 - Perception/Perception Notes.md",
@@ -221,7 +223,7 @@
     "2026-11-14.md",
     "Logistic Regression.md",
     "TUD 26WS/Advanced Problem Solving and Search/Advanced Problem Solving and Search Overview.md",
-    "TUD 26WS/Deutsch A1.1/wk-1/Lectures/Notes.md",
+    "TUD 26WS/Deutsch A1.1/Notes/Lectures/Notes.md",
     "TUD 26WS/Computer Vision/Exercises/01 - Point Operators and Histogram Equalization/Point Operators Exercise Notes.md",
     "TUD 26WS/Distributed Systems/Distributed Systems Overview.md",
     "Screenshots/Pasted image 20261101174400.png",
@@ -233,7 +235,6 @@
     "TUD 26WS/Distributed Systems/Lectures/01 - Distributed System Architectures/Architectural Patterns.md",
     "TUD 26WS/Data Visualization/Lectures/02 - Visual Attributes/Mapping to Visual Variables.md",
     "TUD 26WS/Computer Vision/Lectures/02 - Operators on Digital Images/Digital Images.md",
-    "TUD 26WS/Computer Vision/Computer Vision Overview.md",
     "未命名.canvas",
     "未命名 1.canvas"
   ]
