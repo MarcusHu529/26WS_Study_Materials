@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "0bbdb47106a3c0cb",
+        "id": "bbd045a69282ef06",
         "type": "tabs",
         "children": [
           {
-            "id": "8fccbebe08218a71",
+            "id": "504a1c4b6bafcf54",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Local Search.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Local Search"
+              "title": "New tab"
             }
           }
         ]
@@ -80,8 +76,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 324.1744956970215,
-    "collapsed": true
+    "width": 324.1744956970215
   },
   "right": {
     "id": "ee2ca9f12d36186e",
@@ -188,21 +183,22 @@
       "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "8fccbebe08218a71",
+  "active": "504a1c4b6bafcf54",
   "lastOpenFiles": [
+    "Courses.md",
+    "To-do list.md",
+    "TUD 26WS/Data Visualization/Exercises/02 - Multivariate Data/DataVis-CW-A2.pdf",
+    "TUD 26WS/Advanced Problem Solving and Search/Lectures/02 - Local Search and Simulated Annealing/Local Search Notes.md",
     "TUD 26WS/Advanced Problem Solving and Search/Lectures/02 - Local Search and Simulated Annealing/Local Search.pdf",
-    "Local Search.md",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/03 - Tabu Search/APSS-T3.pdf",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/01 - Traditional Search/Solutions.md",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/01 - Traditional Search/A-Star Search and Dynamic Programming - Tutorial 01.pdf",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/02 - Local Search/APSS-T2.pdf",
-    "To-do list.md",
     "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/Exercise 4.pdf",
     "TUD 26WS/Machine Learning/Exercises/Linear and Integer Optimization/lp-02.pdf",
     "TUD 26WS/Machine Learning/Exercises/Linear and Integer Optimization/lp-01.pdf",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/04 - EA/APSS-T4.pdf",
     "TUD 26WS/Computer Vision/Exercises/06 - Smooth Pixel Classification/CV_Ex_6.pdf",
-    "TUD 26WS/Computer Vision/Exercises/06 - Smooth Pixel Classification",
     "TUD 26WS/Deutsch A1.1/Deutsch A1.1.md",
     "TUD 26WS/Machine Learning/Exercises/Binary Decision Trees/Notes.md",
     "Screenshots/Pasted image 20261122235604.png",
