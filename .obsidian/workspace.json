@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "bbd045a69282ef06",
+        "id": "49f528b59c3279d7",
         "type": "tabs",
         "children": [
           {
-            "id": "504a1c4b6bafcf54",
+            "id": "a4ab4d771c01c296",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "To-do list.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "To-do list"
             }
           }
         ]
@@ -183,22 +187,64 @@
       "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "504a1c4b6bafcf54",
+  "floating": {
+    "id": "72c1fb34ed4eecba",
+    "type": "floating",
+    "children": [
+      {
+        "id": "e4d806d46a77aaf8",
+        "type": "window",
+        "children": [
+          {
+            "id": "be4060d5ac6d5b46",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "880c24cf75026654",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "TUD 26WS/Distributed Systems/Lectures/00 - Foundations/Fundations of Distributed Systems.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Fundations of Distributed Systems"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 853,
+        "y": 0,
+        "width": 854,
+        "height": 1019,
+        "maximize": false,
+        "zoom": 1.5
+      }
+    ]
+  },
+  "active": "a4ab4d771c01c296",
   "lastOpenFiles": [
-    "Courses.md",
+    "TUD 26WS/Advanced Problem Solving and Search/Exercises/02 - Local Search/APSS-T2.pdf",
+    "TUD 26WS/Distributed Systems/Lectures/00 - Foundations/Fundations of Distributed Systems.md",
+    "TUD 26WS/Advanced Problem Solving and Search/Exercises/02 - Local Search/APSS Exercise 2.md",
     "To-do list.md",
-    "TUD 26WS/Data Visualization/Exercises/02 - Multivariate Data/DataVis-CW-A2.pdf",
     "TUD 26WS/Advanced Problem Solving and Search/Lectures/02 - Local Search and Simulated Annealing/Local Search Notes.md",
+    "Screenshots/Pasted image 20261126130819.png",
+    "TUD 26WS/Distributed Systems/Lectures/00 - Foundations/Distributed Systems - Foundations.pdf",
+    "TUD 26WS/Data Visualization/Exercises/02 - Multivariate Data/DataVis-CW-A2.pdf",
+    "Courses.md",
     "TUD 26WS/Advanced Problem Solving and Search/Lectures/02 - Local Search and Simulated Annealing/Local Search.pdf",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/03 - Tabu Search/APSS-T3.pdf",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/01 - Traditional Search/Solutions.md",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/01 - Traditional Search/A-Star Search and Dynamic Programming - Tutorial 01.pdf",
-    "TUD 26WS/Advanced Problem Solving and Search/Exercises/02 - Local Search/APSS-T2.pdf",
     "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/Exercise 4.pdf",
     "TUD 26WS/Machine Learning/Exercises/Linear and Integer Optimization/lp-02.pdf",
     "TUD 26WS/Machine Learning/Exercises/Linear and Integer Optimization/lp-01.pdf",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/04 - EA/APSS-T4.pdf",
-    "TUD 26WS/Computer Vision/Exercises/06 - Smooth Pixel Classification/CV_Ex_6.pdf",
     "TUD 26WS/Deutsch A1.1/Deutsch A1.1.md",
     "TUD 26WS/Machine Learning/Exercises/Binary Decision Trees/Notes.md",
     "Screenshots/Pasted image 20261122235604.png",
@@ -227,10 +273,6 @@
     "Screenshots/Pasted image 20261018111232.png",
     "Screenshots/Pasted image 20261017153140.png",
     "Screenshots/Pasted image 20261017141921.png",
-    "Screenshots/Pasted image 20261017141850.png",
-    "TUD 26WS/Distributed Systems/Lectures/01 - Distributed System Architectures/Architectural Patterns.md",
-    "TUD 26WS/Data Visualization/Lectures/02 - Visual Attributes/Mapping to Visual Variables.md",
-    "TUD 26WS/Computer Vision/Lectures/02 - Operators on Digital Images/Digital Images.md",
     "未命名.canvas",
     "未命名 1.canvas"
   ]

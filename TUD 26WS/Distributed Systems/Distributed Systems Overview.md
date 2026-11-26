@@ -40,7 +40,7 @@ Topic order comes from [[Distributed Systems - Foundations.pdf#page=10|Lecture o
 ### 00 — Foundations
 
 - Local slides: [[Distributed Systems - Foundations.pdf]]
-- Notes: [[Introduction Notes]] — availability, dependability, and the CAP theorem
+- Notes: [[Fundations of Distributed Systems]] — availability, dependability, and the CAP theorem
 - Main areas covered in the slides:
   - Definition, examples, benefits, and challenges of distributed systems
   - System models: nodes, network links, and timing

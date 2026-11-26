@@ -20,26 +20,28 @@ Add tasks with `- [ ] Task`.
 ### Advanced Problem Solving and Search
 - [x] Review traditional search
 - [x] Tutorial 1
-- [ ] Tutorial 2
+- [x] Tutorial 2 Problem 1
+- [ ] Tutorial 2 Problem 2
 - [ ] Tutorial 3
 - [ ] Tutorial 4
 - [x] Local Search
-- [ ] Tuba Search
+- [ ] Tabu Search
 - [ ] EA
 ### Distributed Systems
-- [ ] Foundations
+- [x] Foundations
 - [ ] Distributed System Architectures
 - [ ] Communication
-- [ ] Exercise 1
+- [ ] Distributed Transactions
+- [ ] Seminar Practice Quiz - Foundations
+- [ ] Seminar Practice Quiz - Distributed System Architectures
 ### Data Visualization
 - [x] Perception
 - [x] Exercise 1
 - [x] Exercise 2
 
-|Day|Main block|Optional block|
-|---|---|---|
-|**Wednesday**|APSS Tutorial 2. Work only on Problem 1 and write your solution idea.|Distributed Systems Foundations, first section only.|
-|**Thursday**|Distributed Systems Foundations. Make short notes on system models, failures, and requirements.|CV Exercise 3. Read the sheet and set up the code.|
-|**Friday**|CV Exercise 3. Complete one concrete subtask.|Machine Learning Exercise 4. Read the sheet and identify what you need to implement.|
-|**Saturday**|Distributed System Architectures. Read the slides and write a compact summary.|Continue CV Exercise 3.|
-|**Sunday**|Tabu Search lecture. Understand the core idea, representation, neighborhood, tabu list, and aspiration rule.|Start APSS Tutorial 3.|
+| Day             | Main block                                                                                                             | Optional only if still feel focused                                                                 |
+| --------------- | ---------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| **Thu, 26 Nov** | **Distributed System Architectures** — read the slides and note the major architectural patterns and design decisions. | Stop early or take the evening off.                                                                 |
+| **Fri, 27 Nov** | **APSS Tutorial 2, Problem 2** — work carefully and write your solution idea, even if unfinished.                      | Continue only if you are close to a clear stopping point.                                           |
+| **Sat, 28 Nov** | **Tabu Search** — understand solution representation, neighbourhood, tabu list, and aspiration criterion.              | Make a short concept summary.                                                                       |
+| **Sun, 29 Nov** | Choose one: finish APSS Tutorial 2 Problem 2 **or** review Distributed System Architectures.                           | Read CV Exercise 3 only to understand what it asks; do not begin implementation unless you want to. |
