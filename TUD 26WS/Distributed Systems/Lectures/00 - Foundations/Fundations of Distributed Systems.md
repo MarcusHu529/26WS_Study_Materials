@@ -21,6 +21,17 @@ A distributed system is one in which the failure of a computer you didn't even k
 6. The network is homogeneous.
 7. Topology doesn't change.
 8. There is one administrator.
+**Characteristics of distributed systems**
+
+| Characteristic                          | Meaning                                                                              |
+| --------------------------------------- | ------------------------------------------------------------------------------------ |
+| Heterogeneity                           | Different hardware, operating systems, data formats and protocols                    |
+| Dynamism                                | Nodes, connections and workloads can change                                          |
+| Communication and coordination overhead | Message exchange and synchronization consume time and resources                      |
+| Complexity                              | Independent components make design, testing and debugging harder                     |
+| Indeterminism                           | Concurrent execution and unpredictable message timing can produce different outcomes |
+| Susceptibility to failures              | Nodes and network connections can fail                                               |
+| Vulnerability                           | Multiple nodes and communication channels increase the attack surface                |
 ## 3. Definition of a Distributed System
 A distributed system consists of independent components that run on networked computing nodes, which may be geographically dispersed. These components communicate by exchanging messages rather than accessing shared memory and cooperate to achieve a common objective.
 ###### 1. Independent components
@@ -110,7 +121,8 @@ The probability, over a given period of time, that the system will correctly del
 2. **Precision:** Information is delivered at an appropriate level of detail.
 3. **Timeliness:** Information is delivered when required.
 $$R= \frac{\text{Total operations}-\text{Incorrect operations}} {\text{Total operations}}$$
-**Example:** A payment service processes 10,000 transactions, of which 20 are incorrect.$$R=\frac{10,000-20}{10,000}=0.998=99.8\%$$
+**Example:** A payment service processes 10,000 transactions, of which 20 are incorrect. $$R=\frac{10,000-20}{10,000}=0.998=99.8\%$$
+
 ## 7. Dependability
 The dependability of a computer system is a property of the system that reflects its trustworthiness.
 
@@ -124,7 +136,7 @@ The dependability of a computer system is a property of the system that reflects
 1. Techniques that ensure that faults in a system do not result in system errors or that system errors do not result in system failures.
 2. Fault tolerance allows a distributed system to continue providing its services despite failures of individual components.
 3. Fault tolerance does not prevent servers from crashing; it prevents individual crashes from causing a system-wide failure.
-4. Redundancy at one level does not guarantee fault tolerance if another critical component remains a single point of failure.
+4. Redundancy at one level does not guarantee fault tolerance if another critical component remains a single point of failure (**SPOF**: A component whose failure causes the entire system to fail).
 ## 9. CAP theorem
 CAP is a trade-off between 3 properties of a distributed system:
 1. Consistency
@@ -137,6 +149,9 @@ A **network partition** occurs when communication between groups of nodes is int
 Suppose a customer orders 4 items from Warehouse A. Warehouse A updates its stock to 1, but it cannot communicate this change to Warehouse B.
 This creates a problem: the two nodes may now hold different information.
 ##### 2. The three CAP properties
+- **Functional requirements:** What the system should do; the services and functions it provides.
+- **Non-functional requirements:** How the system should operate; constraints on its services and functions.
+
 |Property|Meaning|
 |---|---|
 |**Consistency (C)**|Nodes provide consistent data.|
@@ -153,3 +168,104 @@ When a network partition occurs, nodes cannot communicate and synchronize their 
 The system must decide which property to prioritize during the partition.
 **Key principle:** The choice depends on the consequences of inconsistent data versus temporarily unavailable service.
 **CAP takeaway:** The right trade-off depends on the application's requirements and the consequences of inconsistent data.
+###### Example:
+The online shop has distributed warehouses and needs to maintain consistent article availability information.
+
+|Strategy|Displayed information|Order volume|Shipping date|Compensation|
+|---|---|---|---|---|
+|A|Latest article number|Restrict small orders|Short estimate|None|
+|B|Latest article number|No restriction|Conservative estimate|None|
+|C|Availability only|No restriction|Short estimate|Compensate late shipping|
+## 10. Exercises
+##### Task 1 - Advantages and challenges
+**Question:** Identify two advantages of distributed systems compared with single-node systems, two challenges of distributed systems. Explain each of your choice birefly.
+**Answer:**
+###### Advantages:
+1. **Performance:** Distributed systems can divide tasks among multiple nodes and execute them in parallel, potentially increasing processing capacity.
+2. **Scalability:** They support horizontal scaling by adding more nodes to handle increasing workloads.
+###### Challenges:
+1. **Communication and coordination:** Nodes communicate over a network, which introduces latency and potential communication failures. Coordinating their operations is therefore more difficult than in a single-node system.
+2. **Consistency and availability:** According to the CAP theorem, when a network partition occurs, a distributed system cannot guarantee both consistency and availability simultaneously. It must make a trade-off depending on its requirements.
+##### Task 2. Indeterminism
+**Question:** Describe an example of indeterministic behavior for the online shopping system.- What happens? Why is the behavior unpredictable? Why might two executions produce different outcomes?
+**Answer:** 
+##### Task 3. Definition of a distributed system
+**Question:** Based on your understanding of how distributed systems are structured, formulate a definition of a distributed system.
+**Answer:** 
+##### Task 4. Identify the missing aspect
+**Question:** The definition characterizes a distributed system by the following criteria:
+- It comprises multiple individual components.
+- These components can run on spatially separated nodes.
+- The components communicate by exchanging messages instead of using shared memory.
+Which aspect of the definition is missing?
+**Answer:** 
+##### Task 5. is it a distributed system?
+**Question:** A multiprocessor system that runs a set of separate components for order handling that exchange data via the memory of the computer system.
+Is this system a distributed system according to the definition given in the lecture?
+**Answer:** 
+##### Task 6. Define a system model
+**Question:** Consider the following online shopping system:
+- Several components run on multiple spatially distributed, networked nodes.
+- No timing guarantees can be provided for communication because the components communicate over the Internet.
+- Messages may be lost, duplicated, or reordered.
+- If a node crashes, recovery is performed automatically, and the failed node is restarted after some time.
+- All system components run within a protected infrastructure that prevents malicious activity.
+Define a system model for this system.
+Identify:
+1. Node model.
+2. Network model.
+3. Timing model.
+**Answer:** 
+##### Task 7. Functional and non-functional requirements
+**Question:** Brainstorm requirements for an online shopping system.
+1. Write down a list of requirements.
+2. Group them into functional and non-functional requirements.
+3. Select two requirements from each group for sharing.
+For your written solution, provide at least four requirements in each category.
+**Answer:** 
+##### Task 8. Define scalability
+**Question:** Reflect on what you know about scalability and write your own definition of scalability in five sentences maximum.
+Your definition should explain what happens when demand on a system increases.
+**Answer:** 
+##### Task 9. Complete the availability table
+**Question:** 
+
+|Availability|Downtime per year|Downtime per 30 days|Downtime per 24 hours|
+|---|---|---|---|
+|99.9%|?|?|?|
+|99.99%|?|?|?|
+|99.999%|?|?|?|
+##### Task 10. Calculate tolerable downtime
+Calculate the maximum downtime that can be tolerated to achieve each availability target.
+**Q1.** What is the maximum downtime of a system that can be tolerated to achieve 99.99% availability within 365 days?
+**Q2.** What is the maximum downtime of a system that can be tolerated to achieve 99.999% availability within 30 days?
+**Q3.** What is the maximum downtime of a system that can be tolerated to achieve 99.9% availability within 24 hours?
+For each question:
+1. Identify the total observation time T.
+2. Convert availability into a decimal.
+3. Rearrange the availability formula.
+4. Calculate downtime D.
+5. Express the result in an appropriate time unit.
+**Answer:** 
+##### Task 11. Network patition and business continuity
+**Question:** What if the network breaks and not all nodes can communicate with all others? Can I still run my business?
+Explain:
+1. What happens when a network partition occurs?
+2. Why might different warehouses have inconsistent inventory information?
+3. What decisions must the system make regarding consistency and availability?
+**Answer:** 
+##### Task 12. Relaxed CAP strategies
+**Question:** The lecture presents three strategies for an online shop with distributed warehouses.
+Explain:
+
+|Strategy|Displayed information|Order volume|Shipping date|Compensation|
+|---|---|---|---|---|
+|A|Latest article number|Restricted|Short estimate|None|
+|B|Latest article number|Unrestricted|Conservative estimate|None|
+|C|Availability only|Unrestricted|Short estimate|Late shipping compensation|
+Answer:
+1. What is the main difference between strategies A, B and C?
+2. Which strategy places the strongest restrictions on ordering?
+3. Which strategy accepts more business risk?
+4. Which strategy would you recommend for an online shop? Justify your decision.
+**Answer:** 
