@@ -59,3 +59,13 @@ Add tasks with `- [ ] Task`.
 | -------------- | -------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | **1 — 40 min** | Finish **Distributed System Architectures**. | Complete the remaining slides and write a compact summary of the patterns/design decisions. |
 | **2 — 40 min** | Start **APSS Tutorial 2, Problem 2**.        | Produce a solution outline or identify the exact point where you are stuck.                 |
+
+
+| Period                |   Workdays |   At 2 tasks/day |
+| --------------------- | ---------: | ---------------: |
+| Now until 17 December |     ~15–17 |     ~30–34 tasks |
+| Christmas break       |        ~23 |        ~46 tasks |
+| **Total**             | **~38–40** | **~76–80 tasks** |
+- Before 18 December: complete **20–24 tasks**.
+- First half of the break: complete the remaining **16–20 tasks** at a calm pace.
+- Second half of the break: review difficult CV/ML/APSS topics, revisit incomplete exercises, improve notes, and prepare for new material after the break.

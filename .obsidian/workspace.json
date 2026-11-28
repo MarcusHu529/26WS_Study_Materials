@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "To-do list.md",
+                "file": "TUD 26WS/Distributed Systems/Lectures/01 - Distributed System Architectures/Architectural Patterns.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "To-do list"
+              "title": "Architectural Patterns"
             }
           },
           {
@@ -33,7 +33,8 @@
               "title": "Architectural Patterns"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -199,14 +200,14 @@
       "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "a4ab4d771c01c296",
+  "active": "4ffa0da240ff0719",
   "lastOpenFiles": [
+    "TUD 26WS/Distributed Systems/Lectures/01 - Distributed System Architectures/Architectural Patterns.md",
     "Architecture Notes.md",
-    "TUD 26WS/Distributed Systems/Lectures/01 - Distributed System Architectures/Architectural Patterns.pdf",
     "To-do list.md",
+    "TUD 26WS/Distributed Systems/Lectures/01 - Distributed System Architectures/Architectural Patterns.pdf",
     "Screenshots/Pasted image 20261128160033.png",
     "Courses.md",
-    "TUD 26WS/Distributed Systems/Lectures/01 - Distributed System Architectures/Architectural Patterns.md",
     "TUD 26WS/Distributed Systems/Lectures/00 - Foundations/Fundations of Distributed Systems.md",
     "TUD 26WS/Distributed Systems/Lectures/00 - Foundations/Distributed Systems - Foundations.pdf",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/02 - Local Search/APSS-T2.pdf",
