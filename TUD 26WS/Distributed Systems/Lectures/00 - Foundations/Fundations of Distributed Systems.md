@@ -74,11 +74,11 @@ Sending a message does not automatically guarantee that the receiving node gets 
 | Arbitrary          | A malicious adversary may eavesdrop, modify, drop, spoof, or replay messages.                  |
 **Key distinction:** These models describe what can happen to messages during communication, not what can happen to the nodes themselves.
 ##### Timing
-|Model|Timing guarantees|
-|---|---|
-|Synchronous|Message latency has a known upper bound. Nodes execute algorithms at a known speed.|
-|Partially synchronous|The system is asynchronous for some finite but unknown periods, synchronous otherwise.|
-|Asynchronous|Messages may be delayed arbitrarily; nodes may pause arbitrarily. No timing guarantees.|
+| Model                 | Timing guarantees                                                                       |
+| --------------------- | --------------------------------------------------------------------------------------- |
+| Synchronous           | Message latency has a known upper bound. Nodes execute algorithms at a known speed.     |
+| Partially synchronous | The system is asynchronous for some finite but unknown periods, synchronous otherwise.  |
+| Asynchronous          | Messages may be delayed arbitrarily; nodes may pause arbitrarily. No timing guarantees. |
 
 ## 5. Scalability
 ##### 1. What is scalability?
@@ -177,7 +177,7 @@ The online shop has distributed warehouses and needs to maintain consistent arti
 |B|Latest article number|No restriction|Conservative estimate|None|
 |C|Availability only|No restriction|Short estimate|Compensate late shipping|
 ## 10. Exercises
-##### Task 1 - Advantages and challenges
+### Task 1 - Advantages and challenges
 **Question:** Identify two advantages of distributed systems compared with single-node systems, two challenges of distributed systems. Explain each of your choice birefly.
 **Answer:**
 ###### Advantages:
@@ -186,29 +186,32 @@ The online shop has distributed warehouses and needs to maintain consistent arti
 ###### Challenges:
 1. **Communication and coordination:** Nodes communicate over a network, which introduces latency and potential communication failures. Coordinating their operations is therefore more difficult than in a single-node system.
 2. **Consistency and availability:** According to the CAP theorem, when a network partition occurs, a distributed system cannot guarantee both consistency and availability simultaneously. It must make a trade-off depending on its requirements.
-##### Task 2. Indeterminism
+### Task 2. Indeterminism
 **Question:** Describe an example of indeterministic behavior for the online shopping system.- What happens? Why is the behavior unpredictable? Why might two executions produce different outcomes?
-**Answer:** 
-##### Task 3. Definition of a distributed system
+**Answer:** Two customers attempt to purchase the last available product at approximately the same time. Due to concurrent operations and unpredictable message delivery or processing order, the system cannot determine in advance which request will be processed first. Depending on the execution order, different outcomes may occur, such as one customer successfully purchasing the product or both customers purchasing it if the system does not handle concurrency correctly.
+- **Indeterminism:** The outcome depends on unpredictable execution order or timing.
+- **Concurrency problem:** Multiple operations execute during overlapping periods and may interfere with one another.
+- **Inconsistency:** Different nodes or clients may observe conflicting data.
+### Task 3. Definition of a distributed system
 **Question:** Based on your understanding of how distributed systems are structured, formulate a definition of a distributed system.
-**Answer:** 
-##### Task 4. Identify the missing aspect
+**Answer:** A **distributed system** is a system consisting of multiple independent components running on different networked computing nodes. These components communicate and coordinate with each other by exchanging messages over a network to achieve a common objective.
+### Task 4. Identify the missing aspect
 **Question:** The definition characterizes a distributed system by the following criteria:
 - It comprises multiple individual components.
 - These components can run on spatially separated nodes.
 - The components communicate by exchanging messages instead of using shared memory.
 Which aspect of the definition is missing?
-**Answer:** 
-##### Task 5. is it a distributed system?
+**Answer:** The missing aspect is that **all independent components must work together towards a common objective**. Without this requirement, a collection of independent networked components exchanging messages would not necessarily constitute one distributed system.
+### Task 5. is it a distributed system?
 **Question:** A multiprocessor system that runs a set of separate components for order handling that exchange data via the memory of the computer system.
 Is this system a distributed system according to the definition given in the lecture?
-**Answer:** 
-##### Task 6. Define a system model
+**Answer:** This is **not a distributed system**. Although the system contains multiple independent components, they run on the same computer and communicate through shared memory rather than exchanging messages over a network between separate computing nodes.
+### Task 6. Define a system model
 **Question:** Consider the following online shopping system:
 - Several components run on multiple spatially distributed, networked nodes.
-- No timing guarantees can be provided for communication because the components communicate over the Internet.
-- Messages may be lost, duplicated, or reordered.
-- If a node crashes, recovery is performed automatically, and the failed node is restarted after some time.
+- No timing guarantees can be provided for communication because the components communicate over the Internet. **Asynchronous**
+- Messages may be lost, duplicated, or reordered. **Fair-loss**
+- If a node crashes, recovery is performed automatically, and the failed node is restarted after some time. **Crash-recovery**
 - All system components run within a protected infrastructure that prevents malicious activity.
 Define a system model for this system.
 Identify:
@@ -216,26 +219,43 @@ Identify:
 2. Network model.
 3. Timing model.
 **Answer:** 
-##### Task 7. Functional and non-functional requirements
+- **Node model:** Crash-recovery, because nodes can restart after crashing.
+- **Network model:** Fair-loss, because messages may be lost, duplicated, or reordered.
+- **Timing model:** Asynchronous, because there are no timing guarantees.
+### Task 7. Functional and non-functional requirements
 **Question:** Brainstorm requirements for an online shopping system.
 1. Write down a list of requirements.
 2. Group them into functional and non-functional requirements.
 3. Select two requirements from each group for sharing.
 For your written solution, provide at least four requirements in each category.
 **Answer:** 
-##### Task 8. Define scalability
+
+| Requirements                                             | Classification                    |
+| -------------------------------------------------------- | --------------------------------- |
+| Customer can browse website                              | Functional                        |
+| Customer can add products to cart                        | Functional                        |
+| Customer can purchase products in the cart               | Functional                        |
+| Customer can track deliveries                            | Functional                        |
+| System accepts orders                                    | Functional                        |
+| System handles increasing demand                         | Non-Functional (**Scalability**)  |
+| System responses quickly                                 | Non-Functional (**Performance**)  |
+| System protect customer data against unauthorized access | Non-Functional (**Security**)     |
+| System remain accessible when customers need it          | Non-Functional (**Availability**) |
+**Functional requirements** describe the specific services and operations a system must provide.
+**Non-functional requirements** describe quality attributes and constraints that determine how well the system operates.
+### Task 8. Define scalability
 **Question:** Reflect on what you know about scalability and write your own definition of scalability in five sentences maximum.
 Your definition should explain what happens when demand on a system increases.
-**Answer:** 
-##### Task 9. Complete the availability table
+**Answer:** Scalability is the ability of a system to handle increasing workload while maintaining its performance and quality of service. A distributed system can achieve this by adding resources, such as additional computing nodes (horizontal scaling).
+### Task 9. Complete the availability table
 **Question:** 
 
-|Availability|Downtime per year|Downtime per 30 days|Downtime per 24 hours|
-|---|---|---|---|
-|99.9%|?|?|?|
-|99.99%|?|?|?|
-|99.999%|?|?|?|
-##### Task 10. Calculate tolerable downtime
+| Availability | owntime per year | Downtime per 30 days | Downtime per 24 hours |
+| ------------ | ---------------- | -------------------- | --------------------- |
+| 99.9%        | 8.76             | 0.72                 | 0.024                 |
+| 99.99%       | 0.876            | 0.072                | 0.0024                |
+| 99.999%      | 0.0876           | 0.0072               | 0.00024               |
+### Task 10. Calculate tolerable downtime
 Calculate the maximum downtime that can be tolerated to achieve each availability target.
 **Q1.** What is the maximum downtime of a system that can be tolerated to achieve 99.99% availability within 365 days?
 **Q2.** What is the maximum downtime of a system that can be tolerated to achieve 99.999% availability within 30 days?
@@ -247,25 +267,37 @@ For each question:
 4. Calculate downtime D.
 5. Express the result in an appropriate time unit.
 **Answer:** 
-##### Task 11. Network patition and business continuity
+Q1. 0.876 hours
+Q2. 0.0072 hours
+Q3. 0.024 hours
+### Task 11. Network patition and business continuity
 **Question:** What if the network breaks and not all nodes can communicate with all others? Can I still run my business?
 Explain:
 1. What happens when a network partition occurs?
 2. Why might different warehouses have inconsistent inventory information?
 3. What decisions must the system make regarding consistency and availability?
 **Answer:** 
-##### Task 12. Relaxed CAP strategies
+When a network partition occurs, some nodes cannot communicate with each other and may hold inconsistent data.
+According to the CAP theorem, during a network partition, a distributed system must choose between consistency and availability.
+- **Prioritizing availability:** The system continues accepting requests, even if some nodes return outdated data. This may result in conflicting inventory information or overselling.
+- **Prioritizing consistency:** The system rejects or delays certain requests until consistency can be guaranteed. This prevents conflicting operations but reduces availability.
+The choice depends on business requirements. For example, a ticket-booking system should prioritize consistency to prevent selling the same seat twice.
+### Task 12. Relaxed CAP strategies
 **Question:** The lecture presents three strategies for an online shop with distributed warehouses.
 Explain:
 
-|Strategy|Displayed information|Order volume|Shipping date|Compensation|
-|---|---|---|---|---|
-|A|Latest article number|Restricted|Short estimate|None|
-|B|Latest article number|Unrestricted|Conservative estimate|None|
-|C|Availability only|Unrestricted|Short estimate|Late shipping compensation|
+| Strategy | Displayed information | Order volume | Shipping date         | Compensation               |
+| -------- | --------------------- | ------------ | --------------------- | -------------------------- |
+| A        | Latest article number | Restricted   | Short estimate        | None                       |
+| B        | Latest article number | Unrestricted | Conservative estimate | None                       |
+| C        | Availability only     | Unrestricted | Short estimate        | Late shipping compensation |
 Answer:
 1. What is the main difference between strategies A, B and C?
 2. Which strategy places the strongest restrictions on ordering?
 3. Which strategy accepts more business risk?
 4. Which strategy would you recommend for an online shop? Justify your decision.
 **Answer:** 
+- **Strategy A:** Prioritizes inventory consistency by restricting order volume. This reduces the risk of overselling but limits business activity.
+- **Strategy B:** Maintains accurate article-number information while accepting unrestricted orders. Conservative shipping estimates provide a buffer against possible shortages, but overselling remains possible.
+- **Strategy C:** Shows only product availability and accepts unrestricted orders. It uses short estimated shipping dates and compensates customers if deliveries are late.
+Strategy B represents a compromise between restricting business activity and accepting fulfilment risks.

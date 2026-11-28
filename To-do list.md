@@ -42,6 +42,8 @@ Add tasks with `- [ ] Task`.
 ### Distributed Systems
 - [x] Foundations
 - [ ] Distributed System Architectures
+	- [x] 1/2
+	- [ ] 1/2
 - [ ] Communication
 - [ ] Distributed Transactions
 - [ ] Seminar Practice Quiz - Foundations
@@ -53,8 +55,7 @@ Add tasks with `- [ ] Task`.
 - [x] Exercise 2
 - [ ] Exercise 3
 
-| Day             | Main block — 40 min                                                                                                        | Optional only if you still feel focused                                                    |
-| --------------- | -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| **Fri, 27 Nov** | **Distributed Systems Foundations:** fill the missing note section and complete one unfinished exercise.                   | Do one more Foundations exercise only if it feels manageable.                              |
-| **Sat, 28 Nov** | **Distributed Systems Foundations:** complete another exercise, then make sure the notes connect clearly to the exercises. | Start Distributed System Architectures by reading only the introduction and main patterns. |
-| **Sun, 29 Nov** | **APSS Tutorial 2, Problem 2:** work through it carefully and save a clear solution idea.                                  | Continue the problem, or stop and make a brief note of exactly where you are stuck.        |
+| Block          | Task                                         | Finish line                                                                                 |
+| -------------- | -------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| **1 — 40 min** | Finish **Distributed System Architectures**. | Complete the remaining slides and write a compact summary of the patterns/design decisions. |
+| **2 — 40 min** | Start **APSS Tutorial 2, Problem 2**.        | Produce a solution outline or identify the exact point where you are stuck.                 |
