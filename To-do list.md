@@ -30,8 +30,9 @@ Add tasks with `- [ ] Task`.
 ### Advanced Problem Solving and Search
 - [x] Review traditional search
 - [x] Tutorial 1
-- [x] Tutorial 2 Problem 1
-- [ ] Tutorial 2 Problem 2
+- [x] Tutorial 2
+	- [x] Tutorial 2 Problem 1
+	- [x] Tutorial 2 Problem 2
 - [ ] Tutorial 3
 - [ ] Tutorial 4
 - [ ] Tutorial 5
@@ -41,9 +42,9 @@ Add tasks with `- [ ] Task`.
 - [ ] APS I
 ### Distributed Systems
 - [x] Foundations
-- [ ] Distributed System Architectures
+- [x] Distributed System Architectures
 	- [x] 1/2
-	- [ ] 1/2
+	- [x] 1/2
 - [ ] Communication
 - [ ] Distributed Transactions
 - [ ] Seminar Practice Quiz - Foundations
@@ -55,17 +56,18 @@ Add tasks with `- [ ] Task`.
 - [x] Exercise 2
 - [ ] Exercise 3
 
-| Block          | Task                                         | Finish line                                                                                 |
-| -------------- | -------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| **1 — 40 min** | Finish **Distributed System Architectures**. | Complete the remaining slides and write a compact summary of the patterns/design decisions. |
-| **2 — 40 min** | Start **APSS Tutorial 2, Problem 2**.        | Produce a solution outline or identify the exact point where you are stuck.                 |
-
+| Day             | Task 1                                           | Task 2                                                     |
+| --------------- | ------------------------------------------------ | ---------------------------------------------------------- |
+| **Mon, 30 Nov** | Distributed Systems: **Communication**           | **Seminar Practice Quiz — Foundations**                    |
+| **Tue, 1 Dec**  | Computer Vision: **Exercise 3**                  | Machine Learning: **Exercise 4**                           |
+| **Wed, 2 Dec**  | APSS: **Tabu Search**                            | APSS: **Tutorial 3**                                       |
+| **Thu, 3 Dec**  | **Day off**                                      | —                                                          |
+| **Fri, 4 Dec**  | Computer Vision: **Attention and Transformers**  | Computer Vision: **Classification of Digital Images**      |
+| **Sat, 5 Dec**  | Machine Learning: **Attention and Transformers** | Machine Learning: **Unsupervised Learning — Introduction** |
+| **Sun, 6 Dec**  | Data Visualization: **Exercise 3**               | Distributed Systems: **Distributed Transactions**          |
 
 | Period                |   Workdays |   At 2 tasks/day |
 | --------------------- | ---------: | ---------------: |
 | Now until 17 December |     ~15–17 |     ~30–34 tasks |
 | Christmas break       |        ~23 |        ~46 tasks |
 | **Total**             | **~38–40** | **~76–80 tasks** |
-- Before 18 December: complete **20–24 tasks**.
-- First half of the break: complete the remaining **16–20 tasks** at a calm pace.
-- Second half of the break: review difficult CV/ML/APSS topics, revisit incomplete exercises, improve notes, and prepare for new material after the break.

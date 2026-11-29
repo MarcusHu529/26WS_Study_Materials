@@ -242,7 +242,155 @@ Decomposing a large component into smaller subcomponents improves modularity, se
 - **Ports** connects interfaces of internal components to elements at the next higher level in the component hierarchy.
 - A port exposes an internal subcomponent's interface at the enclosing component level, allowing external components to access its functionality without needing to know the internal structure.
 ### 5. EJB Component Model
-1. **Stateless Session Bean**
-2. **Stateful Session Bean**
-3. **Message-Driven Bean**
-JPA Entities for mapping objects to relational database storage.
+##### 1. Stateless Session Bean
+- Does not store information about a client's session state.
+- Can be deleted and recreated later.
+- Provides functionality that depends on the current request rather than previously stored session information.
+**Example**
+A ueser sends a request: `searchProduct("Laptop")`
+The component searches for laptops and returns the results. It does not need to remember what the user searched for previously.
+##### 2. Stateful Session Bean
+A Stateful Session Bean maintains information about the current client session across multiple requests. It is suitable for applications such as shopping baskets, where the component must remember previous interactions.
+**Example**
+You add a laptop and a mouse to the shopping basket, the basket must remember that both items are inside.
+##### 3. Message-Driven Bean
+- Stateless.
+- Based on asynchronous communication through messaging.
+	- **Synchronous:** The sender waits for the response before continuing.
+	- **Asynchronous:** The sender continues working while the receiver processes the message.
+- Suitable for business processes such as purchase order processing.
+##### Entities (JPA)
+- An Entity represents the mapping of objects to relational database storage.
+- An Entity maps a Java object to relational database storage. For example, a `Product` Entity maps to a `Product` table, where each row stores one product instance. This allows product information to be stored persistently in the database.
+### 6. Deployment Descriptor and Assembly Descriptor
+- **Deployment descriptor:** specifies bean types, interfaces, and class implementations.
+- **Assembly descriptor:** specifies composition, transaction management, state management, and security properties.
+### 7. Application Server Architecture
+An application server provides infrastructure for the middle tier.
+**Pros**
+An application server provides reusable infrastructure services, such as transaction management, security, and naming services. This avoids redundant implementations across applications, reduces development effort and costs, and simplifies application development.
+### 8. Advantages and Drawbacks of Component-Based Development
+
+| Advantages                                                                              | Drawbacks                                                  |
+| --------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| Separation of code and configuration                                                    | Often referred to as Monolith                              |
+| Simplified programming interfaces for using of system services                          | Mainly use of homogeneous component model and platform     |
+| Specific tools for component-based software development                                 | Often bound to one programming language                    |
+| Component model and platform: Enterprise JavaBeans, OSGi and Microsoft .NET- Components | Close coupling of components within intranets of companies |
+|                                                                                         | Limited flexibility for changing business processes        |
+|                                                                                         | Limitations for Scalability                                |
+## 8. SOA and Microservices
+### 1. What is a Servise?
+A service exposes a formally specified interface to provide access to its functionality while hiding its internal implementation. This promotes loose coupling because other components depend only on the interface, not on the implementation details. The service description specifies relevant constraints and policies.
+- **Encapsulation:** hides internal implementation.
+- **Implementation transparency:** users do not need to know how the service works internally.
+- **Loose coupling:** reduces dependencies between components.
+### 2. Microservices 
+##### Architecture
+1. Applications consist of independently deployable services.
+2. Each service runs in its own process.
+3. Services communicate through lightweight mechanisms, often HTTP resource APIs.
+4. Services are organized around business capabilities.
+5. Services can use different programming languages and data storage technologies.
+6. There is a bare minimum of centralized management.
+Independent deployment allows each microservice to be developed, updated, and deployed separately. This makes maintenance more flexible, reduces the impact of changes on other services, and allows teams to release updates independently.
+##### Characteristics 
+###### Single Responsibility / Single Concern
+Each microservice is responsible for a specific business function or capability and performs it independently.
+###### Carry-its-own-data
+Each microservice owns its data, and that data is accessible only through the service interface.
+###### Loose Coupling
+- Other services depend on the service interface, not its database structure.
+- Internal database changes do not directly affect other services.
+- Each service can manage and modify its data independently.
+###### High cohesion
+Single Responsibility promotes high cohesion because all functions within a microservice are closely related and contribute to one specific business capability. This makes the service easier to understand, maintain, and modify independently.
+##### Shared Data Tier
+- Multiple services acess a common database layer.
+- Services may depend on shared database structures.
+- Database changes can affect multiple service.
+##### Microservices with own data
+- Each microservice owns its database.
+- Services access other services' data through interfaces.
+- Database changes can remain local to one service.
+### 3. Orchestration and Choreography
+- **Orchestration:** A central coordinator controls the sequence of interactions between services. It tells each service what to do next.
+- **Choreography:** Each service reacts to events or messages from other services. There is no central component controlling the entire process.
+**Example:**
+- Orchestration: An Order Coordinator tells Stock to check availability, then Payment to process payment.
+- Choreography: An order event triggers Stock; a successful stock validation event can then trigger Payment.
+### 4. Decentralized Systems
+- Multiple parties make their own independent decisions.
+- There is no single centralized authority making decisions for everyone.
+- Each party (peer) makes local, autonomous decisions toward its individual goals.
+- Peers directly interact, share information, or provide services to other peers.
+**Decentralized does not mean distributed.**
+A distributed system has components across multiple networked nodes. A decentralized system additionally requires independent decision-making without one central authority.
+**Example:** 
+A distributed online shop where an Order Coordinator runs on one server and instructs Stock, Payment, and Shipping services on other servers.
+- **Distributed:** Components run across multiple networked nodes.
+- **Centralized:** One authority controls the decisions.
+- **Decentralized:** Multiple independent peers make their own decisions.
+### 5. Event-Driven Architecture
+An **event-driven system** reacts to events from the outside world and other system components.
+1. **Event message:** A data structure representing an event. It contains:
+	- Source data: describes the event and is immutable.
+	- Processing data: describes processing performed on the event by an application system.
+2. **Publish/Subscribe:** Components are decoupled through event messages:
+	- Identity: messages do not carry receiver information.
+	- Time: messages can be queued and forwarded.
+
+| Property            | Meaning                                       |
+| ------------------- | --------------------------------------------- |
+| Event               | Signals that something happened or changed    |
+| Source data         | Describes the event; immutable                |
+| Processing data     | Describes processing performed on the event   |
+| Identity decoupling | Message does not identify its receiver        |
+| Time decoupling     | Messages can be queued and forwarded          |
+| Publish/Subscribe   | Components communicate through event messages |
+## 9. Alternative Architectural Styles
+### 1. What is P2P?
+In a peer-to-peer architecture:
+- Each node is a peer.
+- Every peer can act as both a service provider and a service user.
+- No single node contains all system functionality or data.
+- A mechanism for discovering services and data is necessary.
+
+| Client/Server                            | Peer-to-Peer                                |
+| ---------------------------------------- | ------------------------------------------- |
+| Client nodes primarily request services. | Each peer can request and provide services. |
+| Server nodes primarily provide services. | No fixed client/server roles.               |
+| Roles are more clearly separated.        | Peers act as both providers and users.      |
+### 2. Service and Data Discovery in P2P Systems
+![[Pasted image 20261129175024.png]]
+###### Register
+- **Centralized:** Register with a central directory/server.
+- **Decentralized:** Make the information discoverable through the peer network.
+- **Hierarchical:** Register with an appropriate directory in the hierarchy.
+###### Search
+During Search, a peer looks for another peer that provides the required service or data. The search mechanism depends on the discovery architecture: it may query a central server, search across peers, or navigate a hierarchy.
+###### Acquaint
+The searching peer establishes contact or obtains information needed to access the peer providing the resource.
+###### Use
+The peer actually accesses and uses the discovered service or data.
+### REST Architecture
+**Representational State Transfer (REST)**
+- Based on client/server architecture.
+- Servers provide access to **resources**, rather than interfaces to operations.
+- Every resource has a unique identifier (URI).
+- A fixed set of operations is used to manipulate resources:
+    - Create
+    - Read
+    - Update
+    - Delete
+![[Pasted image 20261129175544.png]]
+Traditional services provide interfaces to operations, whereas REST provides access to resources through unique URIs. Clients use a fixed set of operations — Create, Read, Update, Delete (CRUD) — to manipulate these resources.
+![[Pasted image 20261129175701.png]]
+
+| HTTP method | Collection URI                     | Individual resource URI            |
+| ----------- | ---------------------------------- | ---------------------------------- |
+| GET         | Retrieve collection contents       | Retrieve specific resource         |
+| POST        | Create a new resource              | Not specified in the lecture table |
+| PUT         | Update all resources in collection | Update specific resource           |
+| DELETE      | Delete collection                  | Delete specific resource           |
+
