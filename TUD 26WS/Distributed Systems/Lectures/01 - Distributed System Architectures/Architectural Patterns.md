@@ -271,14 +271,45 @@ An application server provides infrastructure for the middle tier.
 An application server provides reusable infrastructure services, such as transaction management, security, and naming services. This avoids redundant implementations across applications, reduces development effort and costs, and simplifies application development.
 ### 8. Advantages and Drawbacks of Component-Based Development
 
-| Advantages                                                                              | Drawbacks                                                  |
-| --------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
-| Separation of code and configuration                                                    | Often referred to as Monolith                              |
-| Simplified programming interfaces for using of system services                          | Mainly use of homogeneous component model and platform     |
-| Specific tools for component-based software development                                 | Often bound to one programming language                    |
-| Component model and platform: Enterprise JavaBeans, OSGi and Microsoft .NET- Components | Close coupling of components within intranets of companies |
-|                                                                                         | Limited flexibility for changing business processes        |
-|                                                                                         | Limitations for Scalability                                |
+| Advantages                                                                              | Drawbacks                                                                      |
+| --------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
+| Separation of code and configuration                                                    | Single unit of deployment due to close coupling of application logic and data. |
+| Simplified programming interfaces for using of system services                          | Mainly use of homogeneous component model and platform                         |
+| Specific tools for component-based software development                                 | Often bound to one programming language                                        |
+| Component model and platform: Enterprise JavaBeans, OSGi and Microsoft .NET- Components | Close coupling of components within intranets of companies                     |
+|                                                                                         | Limited flexibility for changing business processes                            |
+|                                                                                         | Limitations for Scalability                                                    |
+|                                                                                         | Scaling limited to replicating the entire composition.                         |
+### 9. Monolithic architectures
+A monolithic architecture is an application in which all functionality must be deployed together.
+1. **Single-Process Monolith**
+    - All application code is deployed as a single process.
+2. **Modular Monolith**
+    - Application functionality is divided into separate logical modules.
+    - The modules must still be deployed together as one unit
+3. **Distributed Monolith**
+    - Application functionality is divided into multiple services.
+    - Despite being distributed, the services must still be deployed together.
+**Key distinction:** The number of modules or services does not determine whether an architecture is monolithic. The important factor is whether the functionality can be deployed independently
+###### Benefits of a Monolithic Architecture
+1. **Simple to develop**
+   - Development tools and IDEs are often designed for building a single application.
+2. **Easy to make radical changes**
+   - Developers can change application code and the database schema together, then build and deploy the application.
+3. **Straightforward to test**
+   - End-to-end tests can launch the application, invoke its REST API, and test its user interface.
+4. **Straightforward to deploy**
+   - The application can be deployed as one unit, e.g., by copying a WAR file to a server running Tomcat.
+5. **Easy to scale**
+   - Multiple instances of the entire application can run behind a load balancer.
+6. **Performance**
+**Distinction:**
+- A monolith can have clear internal modules and interfaces.
+- Its main limitation is that the modules are deployed together.
+- However, deploying the whole application together also simplifies some development, testing, and operational tasks.
+- A monolithic architecture cannot scale individual components independently. If only Payment experiences increased demand, we must replicate the entire application, including Catalogue and Orders. This can waste resources because the other components are replicated even though they do not need additional capacity.
+**Key concept:** Independent scaling is one of the advantages of microservices over monolithic architectures.
+
 ## 8. SOA and Microservices
 ### 1. What is a Servise?
 A service exposes a formally specified interface to provide access to its functionality while hiding its internal implementation. This promotes loose coupling because other components depend only on the interface, not on the implementation details. The service description specifies relevant constraints and policies.
@@ -305,6 +336,32 @@ Each microservice owns its data, and that data is accessible only through the se
 - Each service can manage and modify its data independently.
 ###### High cohesion
 Single Responsibility promotes high cohesion because all functions within a microservice are closely related and contribute to one specific business capability. This makes the service easier to understand, maintain, and modify independently.
+###### Products not Projects
+- Teams develop, operate, and improve their services throughout their entire lifetime.
+- The team remains responsible for the service after its initial development and deployment
+- It follows the principle: "You build it, you run it."
+###### Smart Endpoints and Dumb pipes
+- Communication infrastructure is responsible for message transport.
+- Processing logic is located inside the services (endpoints).
+- Counterexample: An Enterprise Service Bus (ESB) that performs sophisticated message routing and transformation.
+###### Decentralized Governance
+- Technology and platform choices are made by individual teams.
+- Teams propagate best practices rather than following enforced company-wide standards.
+- Teams have autonomy over the implementation of their services.
+###### Decentralized Data Management
+- Each service manages its own database (carry-its-own-data).
+- A service's data is accessible to other services only through its service interface.
+- Services do not directly access or manage another service's database.
+###### Infrastructure Automation
+- Automated build, deployment, and test pipelines.
+- Mainly cloud-based.
+- Automation reduces manual work involved in developing, testing, and deploying services.
+###### Design for Failure
+- Fault tolerance is an inherent part of service and system design .
+- Extensive monitoring and logging are used to observe system behavior and detect failures.
+###### Evolutionary Design
+- Encourages a culture of well-controlled changes.
+- The architecture and services can evolve over time as requirements change.
 ##### Shared Data Tier
 - Multiple services acess a common database layer.
 - Services may depend on shared database structures.
@@ -313,6 +370,11 @@ Single Responsibility promotes high cohesion because all functions within a micr
 - Each microservice owns its database.
 - Services access other services' data through interfaces.
 - Database changes can remain local to one service.
+##### Conway's Law
+"Any organization that designs a system (defined broadly) will produce a design whose structure is a copy of the organization's communication structure."
+- The architecture of a software system tends to reflect the communication and organizational structure of the teams developing it.
+- Example: Separate Catalogue, Orders, and Payments teams may lead to corresponding Catalogue, Orders, and Payments services.
+
 ### 3. Orchestration and Choreography
 - **Orchestration:** A central coordinator controls the sequence of interactions between services. It tells each service what to do next.
 - **Choreography:** Each service reacts to events or messages from other services. There is no central component controlling the entire process.
@@ -348,7 +410,99 @@ An **event-driven system** reacts to events from the outside world and other sys
 | Identity decoupling | Message does not identify its receiver        |
 | Time decoupling     | Messages can be queued and forwarded          |
 | Publish/Subscribe   | Components communicate through event messages |
-## 9. Alternative Architectural Styles
+## 9. Architecting for Scale and Fault Tolerance
+### 1. Replication
+**Definition:** Maintaining copies of the same service or data on several different nodes. Replication provides redundancy.
+**Motivation**
+- Reduce latency by keeping services and data geographically close to users.
+- Avoid a single point of failure and allow the system to continue working when some parts fail.
+- Scale out by increasing the number of nodes that can serve requests.
+- Keep services and data local on a device to maintain availability during disconnections.
+**Examples**
+- Warehouse Service: multiple instances on different nodes.
+- Product Database: multiple full copies of the database.
+**Advantages**:
+- Supports scalability, load balancing, and parallel processing.
+- Fault tolerance is achievable.
+**Disadvantages**:
+- Requires synchronization between replicas.
+- Can cause consistency issues or limit concurrency/parallelism (CAP Theorem).
+### 2. Partitioning
+**Definition:** Splitting services or datasets into multiple subsets, with different subsets of logic or data placed on different nodes.
+- No redundancy: each node stores or handles a different subset.
+- When applied to datasets, partitioning is also known as **sharding**.
+**Motivation**
+- Partition datasets that are too large for a single machine.
+- Keep services or data geographically close to users to reduce latency.
+- Split services or data for load balancing and efficient resource usage.
+**Examples**
+- Customer database: split according to surname (A–D, E–H, I–L, ...).
+- Product database: split according to region or country.
+**Advantages**:
+- Supports scalability, load balancing, and parallel processing.
+**Disadvantages**:
+- Response times can be high if a client is far away from its partition.
+- Operations involving several partitions can cause performance issues.
+- Reorganizing partitions can be expensive.
+### 3. Replication vs. Partitioning - vertical and horizontal distribution
+##### Vertical distribution
+- Different layers of multitier architecture are distributed across multiple machines.
+- In principle, each layer is implemented on a different machine.
+##### Horizontal distribution
+- A single layer is distributed across multiple machines.
+- Example: distributing a single database across multiple machines.
+### 4. Scale Cude
+The Scale Cube describes three dimensions for scaling an application.
+The initial point (0, 0, 0) represents the least scalable configuration:
+a single monolith on a single node.
+**X-axis: Replication**
+- Replicate services, data, or both.
+- Example: Three replicas of the bookshop logic with a shared database, or two copies of the bookshop data.
+**Y-axis: Partitioning Application Logic**
+- Decompose application logic into separate services.
+- Example: Orders, Payments, and Inventory.
+**Z-axis: Partitioning Data**
+- Split data into different subsets.
+- Example: Separate inventory data for physical and digital products.
+![[Pasted image 20261130205429.png]]
+
+|Axis|Main operation|Example|
+|---|---|---|
+|X|Replication|Three identical application instances|
+|Y|Partition application logic|Separate Orders, Payments, Inventory services|
+|Z|Partition data|Separate physical and digital inventory data|
+### 5. Challenges of Partitioning Application Logic
+**Deeply interwoven functionality:** Functionality may be so tightly coupled with other application code that it is impossible to separate.
+- **Increased remote communication:** Decomposition can create many remote messages, increasing latency and potentially harming performance.
+- **Overly siloed system:** Services may become excessively isolated.
+- **Decreased code reusability:** Separating functionality may reduce opportunities for code reuse.
+### 6. Gateway Pattern
+- A Gateway provides a single entry point between clients and a decomposed application.
+- The frontend (Gateway) communicates with the individual services.
+- **Example services**:
+  - Inventory Service
+  - Order Service
+  - Payment Service
+### 7. Replicating Services for Load Balancing (X-axis)
+A service can be replicated into multiple instances running on different nodes.
+- A load balancer distributes incoming requests across these instances.
+- **Example**: Three Inventory Service instances handle requests through a load balancer.
+- This is X-axis scaling because the same service is replicated.
+###### Stateful vs. Stateless Services
+- **Session:** A sequence of related requests, for example, requests made by one user.
+- **Stateless service:** The server does not retain state between requests. Each request can be processed independently. Example: product search.
+- **Stateful service:** Processing a request requires state created by previous requests. Example: shopping cart, where adding an item depends on the existing cart contents.
+###### Consequences of Stateful Server Operations
+1. **Resource consumption:** Each active session requires a server component instance. Many users or long-running sessions consume more resources.
+2. **Session stickiness:** All requests belonging to one session must reach the same server instance, limiting load-balancing flexibility.
+3. **Persistent session storage:** Passivating an instance requires storing its session state persistently, which consumes additional resources.
+4. **State transfer:** Moving or replicating stateful components at runtime requires transferring their session state.
+5. **Session cleanup:** Implicitly cancelled sessions create additional cleanup work.
+###### Possible Solutions for Stateful Services
+1. **Remove unnecessary session state:** Recompute or derive information instead of retaining it when practical.
+2. **Externalize session state:** Store session information in a shared database or cache so any instance can access it.
+3. **Make requests self-contained:** Include all information needed to process a request, avoiding dependence on previous requests.
+## 10. Alternative Architectural Styles
 ### 1. What is P2P?
 In a peer-to-peer architecture:
 - Each node is a peer.

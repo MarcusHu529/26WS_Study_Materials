@@ -45,6 +45,7 @@ Add tasks with `- [ ] Task`.
 - [x] Distributed System Architectures
 	- [x] 1/2
 	- [x] 1/2
+	- [ ] Updated slides 
 - [ ] Communication
 - [ ] Distributed Transactions
 - [ ] Seminar Practice Quiz - Foundations

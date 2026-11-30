@@ -11,12 +11,26 @@
             "id": "4ffa0da240ff0719",
             "type": "leaf",
             "state": {
+              "type": "markdown",
+              "state": {
+                "file": "TUD 26WS/Distributed Systems/Lectures/01 - Distributed System Architectures/Architectural Patterns.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Architectural Patterns"
+            }
+          },
+          {
+            "id": "7b82fb294acefc60",
+            "type": "leaf",
+            "state": {
               "type": "pdf",
               "state": {
-                "file": "TUD 26WS/Advanced Problem Solving and Search/Exercises/02 - Local Search/APSS-T2.pdf"
+                "file": "TUD 26WS/Distributed Systems/Lectures/01 - Distributed System Architectures/Architectural Patterns.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "APSS-T2"
+              "title": "Architectural Patterns"
             }
           },
           {
@@ -33,8 +47,7 @@
               "title": "To-do list"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -93,7 +106,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 324.1744956970215
+    "width": 324.1744956970215,
+    "collapsed": true
   },
   "right": {
     "id": "ee2ca9f12d36186e",
@@ -200,21 +214,24 @@
       "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "fe63437df8e41e3a",
+  "active": "4ffa0da240ff0719",
   "lastOpenFiles": [
-    "TUD 26WS/Advanced Problem Solving and Search/Exercises/02 - Local Search/APSS Exercise 2.md",
-    "TUD 26WS/Advanced Problem Solving and Search/Exercises/02 - Local Search/APSS-T2.pdf",
-    "To-do list.md",
     "TUD 26WS/Distributed Systems/Lectures/01 - Distributed System Architectures/Architectural Patterns.pdf",
-    "Screenshots/Pasted image 20261129175024.png",
+    "To-do list.md",
     "TUD 26WS/Distributed Systems/Lectures/01 - Distributed System Architectures/Architectural Patterns.md",
+    "Pasted image 20261130205429.png",
+    "TUD 26WS/Advanced Problem Solving and Search/Exercises/02 - Local Search/APSS-T2.pdf",
+    "TUD 26WS/Distributed Systems/Lectures/00 - Foundations/Distributed Systems - Foundations.pdf",
+    "TUD 26WS/Distributed Systems/Lectures/03 - Distributed Transactions/Distributed Transactions.pdf",
+    "TUD 26WS/Distributed Systems/Lectures/02 - Communication/Communication.pdf",
+    "TUD 26WS/Advanced Problem Solving and Search/Exercises/02 - Local Search/APSS Exercise 2.md",
+    "Screenshots/Pasted image 20261129175024.png",
     "Screenshots/Pasted image 20261129175701.png",
     "Screenshots/Pasted image 20261129175544.png",
     "Architecture Notes.md",
     "Screenshots/Pasted image 20261128160033.png",
     "Courses.md",
     "TUD 26WS/Distributed Systems/Lectures/00 - Foundations/Fundations of Distributed Systems.md",
-    "TUD 26WS/Distributed Systems/Lectures/00 - Foundations/Distributed Systems - Foundations.pdf",
     "TUD 26WS/Advanced Problem Solving and Search/Lectures/02 - Local Search and Simulated Annealing/Local Search Notes.md",
     "Screenshots/Pasted image 20261126130819.png",
     "TUD 26WS/Data Visualization/Exercises/02 - Multivariate Data/DataVis-CW-A2.pdf",
@@ -222,9 +239,6 @@
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/03 - Tabu Search/APSS-T3.pdf",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/01 - Traditional Search/Solutions.md",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/01 - Traditional Search/A-Star Search and Dynamic Programming - Tutorial 01.pdf",
-    "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/Exercise 4.pdf",
-    "TUD 26WS/Machine Learning/Exercises/Linear and Integer Optimization/lp-02.pdf",
-    "TUD 26WS/Machine Learning/Exercises/Linear and Integer Optimization/lp-01.pdf",
     "TUD 26WS/Deutsch A1.1/Deutsch A1.1.md",
     "TUD 26WS/Machine Learning/Exercises/Binary Decision Trees/Notes.md",
     "Screenshots/Pasted image 20261122235604.png",
@@ -246,7 +260,6 @@
     "Logistic Regression.md",
     "TUD 26WS/Advanced Problem Solving and Search/Advanced Problem Solving and Search Overview.md",
     "TUD 26WS/Deutsch A1.1/Notes/Lectures/Notes.md",
-    "Screenshots/Pasted image 20261101174400.png",
     "未命名.canvas",
     "未命名 1.canvas"
   ]
