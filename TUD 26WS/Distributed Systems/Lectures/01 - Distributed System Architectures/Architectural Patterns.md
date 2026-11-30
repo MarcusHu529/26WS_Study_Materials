@@ -1,19 +1,19 @@
 ## 1. Role of software architecture
 ### 1. What is software architecture?
 An architectural model identifies the system's main structural components and their interrelationships.
-These structural decisions from the **software architecture**.
+These structural decisions form the **software architecture**.
 1. **Early establishment:** System architecture is established at an early stage of development.
 2. **Critical link:** Architecture connects requirements engineering with software design.
 3. **Non-functional requirements:** Their fulfillment heavily depends on system architecture.
 4. **Cost of change:** Incremental architectural development is usually not successful because refactoring an established system architecture can be expensive.
 ##### Example:
-Immagine building an online shop. You have serveral functions:
+Imagine building an online shop. You have several functions:
 -  Product catalogue
 -  Order management
 - Payment processing
 - Inventory management
 - Customer management
-Implementing these function is not enough. You must also decide:
+Implementing these functions is not enough. You must also decide:
 - Which components should exist?
 - What responsibility does each component have?
 - How do the components communicate?
@@ -25,13 +25,13 @@ Suppose there are two online shops with exactly the same functionality, both all
 However:
 - System A can handle 100 concurrent users.
 - System B can handle 100,000 concurrent users.
-They offer similar functions, but their architectures may be very differnt.
+They offer similar functions, but their architectures may be very different.
 ### 3. Programming in the large vs. small
 ##### Programming in the small — handling the trees
 Implementing individual modules using a typical programming language.
 **Example:** Writing the code that calculates the payment amount.
 ##### Programming in the large — handling the forest
-cting individual modules into an integrated system using a module interconnection approach.
+Connecting individual modules into an integrated system using a module interconnection approach.
 **Example:** Deciding how payment processing interacts with order management and inventory.
 ##### The key distinction:
 - Programming in the small focuses on **how an individual component works**.
@@ -42,6 +42,8 @@ A system can contain individually correct components and still have a poorly des
 - Architecture uses **decomposition**: breaking a system into components and sub-components at multiple levels of hierarchy.
 - Architectural design is usually based on an **architectural pattern**.
 Architectural decisions depend on the system's type and specific requirements.
+
+**Architectural patterns** capture the essence of an architecture that has been used successfully in different software systems. They are reusable design knowledge, not a mandatory one-size-fits-all solution.
 ##### Trade-offs between competing non-functional requirements:
 | Trade-off                       | Meaning                                                                                                                                                                             |
 | ------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -52,7 +54,7 @@ The goal is not necessarily to maximize every property. It is to find an appropr
 ## 2. Coupling - Degree of Dependence
 ### 1. What is coupling?
 - Coupling is the degree of interconnectedness or dependency between different components, modules, or classes within a system.
-- In another words, coupling measures how much one component depends on another component.
+- In other words, coupling measures how much one component depends on another component.
    ![[Pasted image 20261128160033.png|460]]
 - **High coupling:** Strong connections and dependencies between components.
 - **Low coupling (loose coupling):** Weak connections; components can function more independently.
@@ -85,7 +87,7 @@ High cohesion is desirable because a module with a clear, focused responsibility
 |---|---|---|
 |Coupling|Relationships between modules|Low|
 |Cohesion|Relationships within a module|High|
-### 2. Seven levels of cohsion
+### 2. Seven levels of cohesion
 ordered from **weakest to strongest**:
 1. Coincidental
 2. Logical
@@ -94,7 +96,7 @@ ordered from **weakest to strongest**:
 5. Communicational
 6. Sequential
 7. Functional
-##### Coincidental cohsion
+##### Coincidental cohesion
 Elements are grouped together despite having little or no meaningful relationship.
 **Example:** A utility module contains unrelated functions:
 - Calculate tax.
@@ -120,7 +122,7 @@ Elements are grouped because they must follow a particular sequence of execution
 1. Read customer information.
 2. Check whether the customer exists.
 3. Display the customer information.
-##### Communiactional cohesion
+##### Communicational cohesion
 Elements are grouped because they operate on the **same input data or share intermediate results**.
 **Example:** A customer module contains:
 - Update customer address.
@@ -173,7 +175,7 @@ The interaction follows this pattern:
 Client and server are **roles determined by service interaction**, not permanent properties of a component.
 1. A component can be a client in one interaction and a server in another.
 2. A server component does not need to interact directly with a human user. It only needs to provide a service to another component.
-## 6. Layered Softaware Architecture
+## 6. Layered Software Architecture
 System functionality is logically organized into separate layers with well-defined interfaces.
 Each layer:
 - Uses the facilities and services offered by the layer immediately beneath it.
@@ -182,13 +184,13 @@ Each layer:
 Layers separate responsibilities. As long as interfaces remain unchanged, one layer can be modified or managed independently without requiring changes to every other layer.
 - Internal implementation changes: should not affect other layers.
 - Interface changes: affect the adjacent layer.
-### 1. How to dirstribute layers?
+### 1. How to distribute layers?
 ##### Vertical distribution
 Different layers are distributed across multiple machines.
 **Example:**
 - Machine 1: Presentation layer
 - Machine 2: Business logic layer
-- Machine 3: Databaase layer
+- Machine 3: Database layer
 ##### Horizontal distribution
 A single layer is distributed across multiple machines.
 **Example:**
@@ -239,7 +241,7 @@ UML (Unified Modeling Language) describes component architectures.
 **Advantages:**
 Decomposing a large component into smaller subcomponents improves modularity, separation of concerns, maintainability, and reusability. Each subcomponent can be developed and modified more independently.
 ### 4. Ports and Interfaces
-- **Ports** connects interfaces of internal components to elements at the next higher level in the component hierarchy.
+- **Ports** connect interfaces of internal components to elements at the next higher level in the component hierarchy.
 - A port exposes an internal subcomponent's interface at the enclosing component level, allowing external components to access its functionality without needing to know the internal structure.
 ### 5. EJB Component Model
 ##### 1. Stateless Session Bean
@@ -247,7 +249,7 @@ Decomposing a large component into smaller subcomponents improves modularity, se
 - Can be deleted and recreated later.
 - Provides functionality that depends on the current request rather than previously stored session information.
 **Example**
-A ueser sends a request: `searchProduct("Laptop")`
+A user sends a request: `searchProduct("Laptop")`
 The component searches for laptops and returns the results. It does not need to remember what the user searched for previously.
 ##### 2. Stateful Session Bean
 A Stateful Session Bean maintains information about the current client session across multiple requests. It is suitable for applications such as shopping baskets, where the component must remember previous interactions.
@@ -303,6 +305,7 @@ A monolithic architecture is an application in which all functionality must be d
 5. **Easy to scale**
    - Multiple instances of the entire application can run behind a load balancer.
 6. **Performance**
+   - In-process calls avoid network latency and serialization overhead, resulting in high performance.
 **Distinction:**
 - A monolith can have clear internal modules and interfaces.
 - Its main limitation is that the modules are deployed together.
@@ -311,7 +314,7 @@ A monolithic architecture is an application in which all functionality must be d
 **Key concept:** Independent scaling is one of the advantages of microservices over monolithic architectures.
 
 ## 8. SOA and Microservices
-### 1. What is a Servise?
+### 1. What is a Service?
 A service exposes a formally specified interface to provide access to its functionality while hiding its internal implementation. This promotes loose coupling because other components depend only on the interface, not on the implementation details. The service description specifies relevant constraints and policies.
 - **Encapsulation:** hides internal implementation.
 - **Implementation transparency:** users do not need to know how the service works internally.
@@ -362,8 +365,15 @@ Single Responsibility promotes high cohesion because all functions within a micr
 ###### Evolutionary Design
 - Encourages a culture of well-controlled changes.
 - The architecture and services can evolve over time as requirements change.
+###### Benefits of a Microservice Architecture
+- **Continuous delivery:** Smaller, focused changes support frequent releases in large, complex applications.
+- **Easier maintenance:** Services with clear responsibilities are easier to understand, modify, and test.
+- **Independent deployment and scaling:** Update or scale only the service that needs it.
+- **Team autonomy and technology flexibility:** Teams can own their services and choose suitable technologies within a limited scope.
+- **Fault isolation and incremental evolution:** Failures can be contained when resilience mechanisms prevent cascades, and individual services can be modernized without rewriting the whole system.
+- **Clear service boundaries:** Business capabilities are encapsulated behind explicit interfaces.
 ##### Shared Data Tier
-- Multiple services acess a common database layer.
+- Multiple services access a common database layer.
 - Services may depend on shared database structures.
 - Database changes can affect multiple service.
 ##### Microservices with own data
@@ -451,7 +461,7 @@ An **event-driven system** reacts to events from the outside world and other sys
 ##### Horizontal distribution
 - A single layer is distributed across multiple machines.
 - Example: distributing a single database across multiple machines.
-### 4. Scale Cude
+### 4. Scale Cube
 The Scale Cube describes three dimensions for scaling an application.
 The initial point (0, 0, 0) represents the least scalable configuration:
 a single monolith on a single node.
@@ -502,6 +512,32 @@ A service can be replicated into multiple instances running on different nodes.
 1. **Remove unnecessary session state:** Recompute or derive information instead of retaining it when practical.
 2. **Externalize session state:** Store session information in a shared database or cache so any instance can access it.
 3. **Make requests self-contained:** Include all information needed to process a request, avoiding dependence on previous requests.
+
+### 8. Splitting the Database (Z-axis)
+The Z-axis partitions data across nodes; this is also called **sharding**. A request router sends each request to the shard responsible for its data subset.
+
+**Benefits**
+- Horizontal scalability: storage and processing are distributed across nodes.
+- Smaller local datasets and parallel processing can improve throughput and response times.
+
+**Challenges**
+- A poor shard key can create hotspots and overloaded shards.
+- Rebalancing data after adding nodes or changing workloads can be expensive.
+- Routing, schema changes, backups, and recovery must be coordinated across shards.
+- Sharding alone adds no redundancy; replication is still needed to tolerate a shard failure.
+- Cross-shard joins and foreign-key constraints may move from the persistence tier into application logic, which makes data integrity harder to enforce.
+
+### 9. Monolith or Microservices?
+Microservices are not automatically the best choice. Select an architecture because it fits the system goals and constraints, not because the technology is popular.
+
+| Monolithic architecture is often useful when | Microservices are often useful when |
+| --- | --- |
+| Simple development, deployment, testing, and debugging are more valuable than independent deployment. | Individual business capabilities need independent deployment or scaling. |
+| Direct in-process calls and straightforward transactions with shared data are important. | Large teams need autonomy and focused, separately maintained services. |
+| Operational overhead should stay low. | Frequent, incremental delivery and technology flexibility are important. |
+
+Both can have clear module boundaries. The central difference is operational: a monolith is deployed as one unit, whereas microservices are independently deployable services.
+
 ## 10. Alternative Architectural Styles
 ### 1. What is P2P?
 In a peer-to-peer architecture:
@@ -509,6 +545,14 @@ In a peer-to-peer architecture:
 - Every peer can act as both a service provider and a service user.
 - No single node contains all system functionality or data.
 - A mechanism for discovering services and data is necessary.
+
+Several P2P architectures are possible:
+- **Centralized:** A central directory supports discovery.
+- **Decentralized:** Peers discover services and data through the peer network.
+- **Hierarchical:** Discovery uses directory nodes organized in a hierarchy.
+- **Structured:** Peers and data are organized according to a defined structure for predictable discovery.
+
+**Typical application areas:** file sharing and collaboration.
 
 | Client/Server                            | Peer-to-Peer                                |
 | ---------------------------------------- | ------------------------------------------- |
@@ -529,8 +573,10 @@ The searching peer establishes contact or obtains information needed to access t
 The peer actually accesses and uses the discovered service or data.
 ### REST Architecture
 **Representational State Transfer (REST)**
+- Introduced by Roy Fielding in 2000 and broadly adopted on the Web.
 - Based on client/server architecture.
 - Servers provide access to **resources**, rather than interfaces to operations.
+- Examples of resources: web pages, data collections, images, a product catalogue, or customer data.
 - Every resource has a unique identifier (URI).
 - A fixed set of operations is used to manipulate resources:
     - Create
@@ -545,6 +591,6 @@ Traditional services provide interfaces to operations, whereas REST provides acc
 | ----------- | ---------------------------------- | ---------------------------------- |
 | GET         | Retrieve collection contents       | Retrieve specific resource         |
 | POST        | Create a new resource              | Not specified in the lecture table |
-| PUT         | Update all resources in collection | Update specific resource           |
+| PUT         | Update or replace every resource in the collection | Update an existing resource           |
 | DELETE      | Delete collection                  | Delete specific resource           |
 

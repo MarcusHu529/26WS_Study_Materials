@@ -45,10 +45,12 @@ Add tasks with `- [ ] Task`.
 - [x] Distributed System Architectures
 	- [x] 1/2
 	- [x] 1/2
-	- [ ] Updated slides 
+	- [x] Updated slides 
 - [ ] Communication
 - [ ] Distributed Transactions
 - [ ] Seminar Practice Quiz - Foundations
+	- [x] 1/2
+	- [ ] 1/2
 - [ ] Seminar Practice Quiz - Distributed System Architectures
 ### Data Visualization
 - [x] Perception and cognition
@@ -56,10 +58,12 @@ Add tasks with `- [ ] Task`.
 - [x] Exercise 1
 - [x] Exercise 2
 - [ ] Exercise 3
+#### Review
+- [ ] DS Architecture
 
 | Day             | Task 1                                           | Task 2                                                     |
 | --------------- | ------------------------------------------------ | ---------------------------------------------------------- |
-| **Mon, 30 Nov** | Distributed Systems: **Communication**           | **Seminar Practice Quiz — Foundations**                    |
+| **Mon, 30 Nov** | Distributed Systems: **Communication**           | **Seminar Practice Quiz — Foundations** 1/2                |
 | **Tue, 1 Dec**  | Computer Vision: **Exercise 3**                  | Machine Learning: **Exercise 4**                           |
 | **Wed, 2 Dec**  | APSS: **Tabu Search**                            | APSS: **Tutorial 3**                                       |
 | **Thu, 3 Dec**  | **Day off**                                      | —                                                          |
