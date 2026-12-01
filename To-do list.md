@@ -50,34 +50,32 @@ Add tasks with `- [ ] Task`.
 	- [x] Updated slides 
 - [ ] Communication
 - [ ] Distributed Transactions
-- [ ] Seminar Practice Quiz - Foundations
+- [x] Seminar Practice Quiz - Foundations
 	- [x] 1/2
 	- [x] 1/2
-	- [ ] Need to ask some questions
+	- [ ] Need to ask some questions (No need to go back recently)
 - [ ] Seminar Practice Quiz - Distributed System Architectures
 ### Data Visualization
 - [x] Perception and cognition
 - [x] Mapping to Visual variables
 - [x] Exercise 1
-- [x] Exercise 2
+- [ ] Exercise 2
 	- [x] 1/2
 	- [ ] 1/2
 - [ ] Exercise 3
 #### Review
 - [ ] DS Architecture
 
-| Day             | Task 1                                           | Task 2                                                     |
-| --------------- | ------------------------------------------------ | ---------------------------------------------------------- |
-| **Mon, 30 Nov** | Distributed Systems: **Communication** Done      | **Seminar Practice Quiz — Foundations** Done               |
-| **Tue, 1 Dec**  | Computer Vision: **Exercise 3**    1/2 Done      | Machine Learning: **Exercise 4**  Not started yet          |
-| **Wed, 2 Dec**  | APSS: **Tabu Search**                            | APSS: **Tutorial 3**                                       |
-| **Thu, 3 Dec**  | **Day off**                                      | —                                                          |
-| **Fri, 4 Dec**  | Computer Vision: **Attention and Transformers**  | Computer Vision: **Classification of Digital Images**      |
-| **Sat, 5 Dec**  | Machine Learning: **Attention and Transformers** | Machine Learning: **Unsupervised Learning — Introduction** |
-| **Sun, 6 Dec**  | Data Visualization: **Exercise 3**               | Distributed Systems: **Distributed Transactions**          |
+| Day             | Task 1                                             | Task 2                                                     |
+| --------------- | -------------------------------------------------- | ---------------------------------------------------------- |
+| **Mon, 30 Nov** | Distributed Systems: **Communication** Not started | **Seminar Practice Quiz — Foundations** Done               |
+| **Tue, 1 Dec**  | Computer Vision: **Exercise 3**    1/2 Done        | Machine Learning: **Exercise 4**  Not started yet          |
+| **Wed, 2 Dec**  | APSS: **Tabu Search**                              | APSS: **Tutorial 3**                                       |
+| **Thu, 3 Dec**  | **Day off**                                        | —                                                          |
+| **Fri, 4 Dec**  | Computer Vision: **Attention and Transformers**    | Computer Vision: **Classification of Digital Images**      |
+| **Sat, 5 Dec**  | Machine Learning: **Attention and Transformers**   | Machine Learning: **Unsupervised Learning — Introduction** |
+| **Sun, 6 Dec**  | Data Visualization: **Exercise 3**                 | Distributed Systems: **Distributed Transactions**          |
 
-| Period                |   Workdays |   At 2 tasks/day |
-| --------------------- | ---------: | ---------------: |
-| Now until 17 December |     ~15–17 |     ~30–34 tasks |
-| Christmas break       |        ~23 |        ~46 tasks |
-| **Total**             | **~38–40** | **~76–80 tasks** |
+| Period                  | Approx. workdays | Capacity at 2 tasks/day |
+| ----------------------- | ---------------: | ----------------------: |
+| Dec 2nd–Christmas break |               30 |                60 tasks |

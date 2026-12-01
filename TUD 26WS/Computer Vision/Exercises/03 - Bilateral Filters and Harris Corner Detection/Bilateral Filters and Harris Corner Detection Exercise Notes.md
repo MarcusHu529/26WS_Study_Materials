@@ -21,9 +21,9 @@ The combined weight is:$$w(v,v_i)=w_s(v,v_i)\cdot w_c(v,v_i)$$
 | $I'(v)$  | New filtered intensity                      |
 ##### Spatial weight
 $$w_s(t)= \frac{1}{\sigma_s\sqrt{2\pi}} e^{-\frac{t^2}{2\sigma_s^2}}$$
-Here, t is the absolute intensity difference between two pixels.
-- Small $\sigma_c$: distant pixels receive very little weight.
-- Large $\sigma_c$: distant pixels retain more influence.
+Here, t is the spatial difference between two pixels.
+- Small $\sigma_s$: distant pixels receive very little weight.
+- Large $\sigma_s$: distant pixels retain more influence.
 ##### Color weight
 $$w_c(t)= \frac{1}{\sigma_c\sqrt{2\pi}} e^{-\frac{t^2}{2\sigma_c^2}}$$
 Here, t is the absolute intensity difference between two pixels.

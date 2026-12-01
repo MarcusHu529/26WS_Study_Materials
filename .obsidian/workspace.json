@@ -39,12 +39,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "To-do list.md",
+                "file": "TUD 26WS/Computer Vision/Exercises/03 - Bilateral Filters and Harris Corner Detection/Bilateral Filters and Harris Corner Detection Exercise Notes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "To-do list"
+              "title": "Bilateral Filters and Harris Corner Detection Exercise Notes"
             }
           },
           {
@@ -62,7 +62,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -228,11 +228,11 @@
       "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "a399219f8f1aef5d",
+  "active": "ee1d3b646a1d376b",
   "lastOpenFiles": [
     "TUD 26WS/Computer Vision/Exercises/03 - Bilateral Filters and Harris Corner Detection/Bilateral Filters and Harris Corner Detection Exercise Notes.md",
-    "TUD 26WS/Computer Vision/Exercises/03 - Bilateral Filters and Harris Corner Detection/CV_Ex_3.pdf",
     "To-do list.md",
+    "TUD 26WS/Computer Vision/Exercises/03 - Bilateral Filters and Harris Corner Detection/CV_Ex_3.pdf",
     "TUD 26WS/Computer Vision/Lectures/02 - Operators on Digital Images/Operators.md",
     "Screenshots/Pasted image 20261130205429.png",
     "Untitled.md",
