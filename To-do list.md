@@ -11,6 +11,8 @@ Add tasks with `- [ ] Task`.
 - [x] Exercise 1
 - [x] Exercise 2
 - [ ] Exercise 3
+	- [x] 1/2
+	- [ ] 1/2
 - [ ] Exercise 4
 - [ ] Exercise 5
 - [ ] Exercise 6
@@ -50,21 +52,24 @@ Add tasks with `- [ ] Task`.
 - [ ] Distributed Transactions
 - [ ] Seminar Practice Quiz - Foundations
 	- [x] 1/2
-	- [ ] 1/2
+	- [x] 1/2
+	- [ ] Need to ask some questions
 - [ ] Seminar Practice Quiz - Distributed System Architectures
 ### Data Visualization
 - [x] Perception and cognition
 - [x] Mapping to Visual variables
 - [x] Exercise 1
 - [x] Exercise 2
+	- [x] 1/2
+	- [ ] 1/2
 - [ ] Exercise 3
 #### Review
 - [ ] DS Architecture
 
 | Day             | Task 1                                           | Task 2                                                     |
 | --------------- | ------------------------------------------------ | ---------------------------------------------------------- |
-| **Mon, 30 Nov** | Distributed Systems: **Communication**           | **Seminar Practice Quiz — Foundations** 1/2                |
-| **Tue, 1 Dec**  | Computer Vision: **Exercise 3**                  | Machine Learning: **Exercise 4**                           |
+| **Mon, 30 Nov** | Distributed Systems: **Communication** Done      | **Seminar Practice Quiz — Foundations** Done               |
+| **Tue, 1 Dec**  | Computer Vision: **Exercise 3**    1/2 Done      | Machine Learning: **Exercise 4**  Not started yet          |
 | **Wed, 2 Dec**  | APSS: **Tabu Search**                            | APSS: **Tutorial 3**                                       |
 | **Thu, 3 Dec**  | **Day off**                                      | —                                                          |
 | **Fri, 4 Dec**  | Computer Vision: **Attention and Transformers**  | Computer Vision: **Classification of Digital Images**      |
