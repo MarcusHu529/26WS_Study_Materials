@@ -10,24 +10,37 @@ Add tasks with `- [ ] Task`.
 - [ ] Segmentation of digital images
 - [x] Exercise 1
 - [x] Exercise 2
-- [ ] Exercise 3
+- [x] Exercise 3
 	- [x] 1/2
-	- [ ] 1/2
+	- [x] 1/2
+	- [ ] Need to understand Harris and match filter code (review session)
 - [ ] Exercise 4
+	- [ ] 1/2
+	- [ ] 1/2
 - [ ] Exercise 5
+	- [ ] 1/2
+	- [ ] 1/2
 - [ ] Exercise 6
+	- [ ] 1/2
+	- [ ] 1/2
 - [ ] 20h Project
 ### Machine Learning
-- [x] Linear functions
-- [x] Deep Learning
-- [ ] Attention and transformers
+- [ ] Supervised learning
+	- [x] Introduction
+	- [x] Binary decision trees
+	- [x] Linear functions
+	- [x] Composite functions (deep learning)
+	- [ ] Attention and transformers
 - [ ] Unsupervised learning and transductive learning
 	- [ ] Introduction
-	- [ ] Partitioning
+	- [ ] Partitioning (of sets)
 - [x] Exercise 3
 - [ ] Exercise 4
+	- [x] 1/2
+	- [ ] 1/2
 - [ ] Exercise 5
 - [ ] Exercise 6
+- [ ] Exercise 7
 - [ ] 20h Project
 ### Advanced Problem Solving and Search
 - [x] Review traditional search
@@ -42,13 +55,17 @@ Add tasks with `- [ ] Task`.
 - [ ] Tabu Search
 - [ ] EA
 - [ ] APS I
+	- [ ] Part 1
+	- [ ] Part 2
 ### Distributed Systems
 - [x] Foundations
 - [x] Distributed System Architectures
 	- [x] 1/2
 	- [x] 1/2
 	- [x] Updated slides 
-- [ ] Communication
+- [x] Communication
+	- [x] 1/2
+	- [x] 1/2
 - [ ] Distributed Transactions
 - [x] Seminar Practice Quiz - Foundations
 	- [x] 1/2
@@ -66,16 +83,14 @@ Add tasks with `- [ ] Task`.
 #### Review
 - [ ] DS Architecture
 
-| Day             | Task 1                                             | Task 2                                                     |
-| --------------- | -------------------------------------------------- | ---------------------------------------------------------- |
-| **Mon, 30 Nov** | Distributed Systems: **Communication** Not started | **Seminar Practice Quiz — Foundations** Done               |
-| **Tue, 1 Dec**  | Computer Vision: **Exercise 3**    1/2 Done        | Machine Learning: **Exercise 4**  Not started yet          |
-| **Wed, 2 Dec**  | APSS: **Tabu Search**                              | APSS: **Tutorial 3**                                       |
-| **Thu, 3 Dec**  | **Day off**                                        | —                                                          |
-| **Fri, 4 Dec**  | Computer Vision: **Attention and Transformers**    | Computer Vision: **Classification of Digital Images**      |
-| **Sat, 5 Dec**  | Machine Learning: **Attention and Transformers**   | Machine Learning: **Unsupervised Learning — Introduction** |
-| **Sun, 6 Dec**  | Data Visualization: **Exercise 3**                 | Distributed Systems: **Distributed Transactions**          |
+| Day            | Task 1                                            | Task 2                 | Task 3 |
+| -------------- | ------------------------------------------------- | ---------------------- | ------ |
+| **Thu, 3 Dec** | DS: **Communication**                             |                        |        |
+| **Fri, 4 Dec** | ML: **Exercise 4** 1/2                            | DV: **Exercise 2** 1/2 |        |
+| **Sat, 5 Dec** | DS: **Distributed System Architectures Exercise** |                        |        |
+| **Sun, 6 Dec** |                                                   |                        |        |
 
-| Period                  | Approx. workdays | Capacity at 2 tasks/day |
-| ----------------------- | ---------------: | ----------------------: |
-| Dec 2nd–Christmas break |               30 |                60 tasks |
+| Period                  | Approx. workdays | Capacity at 1.5 tasks/day |
+| ----------------------- | ---------------: | ------------------------: |
+| Dec 2nd–Christmas break |               30 |                  45 tasks |
+

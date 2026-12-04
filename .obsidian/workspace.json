@@ -8,47 +8,45 @@
         "type": "tabs",
         "children": [
           {
-            "id": "b1ca2fcf8978bf2f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TUD 26WS/Computer Vision/Lectures/02 - Operators on Digital Images/Operators.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Operators"
-            }
-          },
-          {
-            "id": "3abeff8a849dd72f",
+            "id": "2aa69aa59d4a9a2f",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "TUD 26WS/Computer Vision/Exercises/03 - Bilateral Filters and Harris Corner Detection/CV_Ex_3.pdf"
+                "file": "TUD 26WS/Machine Learning/Lectures/03 - Supervised Learning - Linear Functions/03-supervised-learning-linear 1.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "CV_Ex_3"
+              "title": "03-supervised-learning-linear 1"
             }
           },
           {
-            "id": "a399219f8f1aef5d",
+            "id": "024b10260fcd902d",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/Exercise 4.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Exercise 4"
+            }
+          },
+          {
+            "id": "9913d3b93f2b615c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TUD 26WS/Computer Vision/Exercises/03 - Bilateral Filters and Harris Corner Detection/Bilateral Filters and Harris Corner Detection Exercise Notes.md",
+                "file": "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/ML Exercise 4.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bilateral Filters and Harris Corner Detection Exercise Notes"
+              "title": "ML Exercise 4"
             }
           },
           {
-            "id": "ee1d3b646a1d376b",
+            "id": "0e43b79ef62221ae",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -228,53 +226,104 @@
       "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "ee1d3b646a1d376b",
+  "floating": {
+    "id": "df1eb472a86a8905",
+    "type": "floating",
+    "children": [
+      {
+        "id": "8f430b37b7b7f627",
+        "type": "window",
+        "children": [
+          {
+            "id": "6699a47c7699fc8b",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "2a394f1ae298da99",
+                "type": "leaf",
+                "state": {
+                  "type": "pdf",
+                  "state": {
+                    "file": "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/Exercise 4.pdf"
+                  },
+                  "icon": "lucide-file-text",
+                  "title": "Exercise 4"
+                }
+              },
+              {
+                "id": "568313f984d5246d",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/ML Exercise 4.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "ML Exercise 4"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 341,
+        "y": 109,
+        "width": 1025,
+        "height": 801,
+        "maximize": false,
+        "zoom": 1.5
+      }
+    ]
+  },
+  "active": "0e43b79ef62221ae",
   "lastOpenFiles": [
-    "TUD 26WS/Computer Vision/Exercises/03 - Bilateral Filters and Harris Corner Detection/Bilateral Filters and Harris Corner Detection Exercise Notes.md",
+    "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/ML Exercise 4.md",
+    "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/Exercise 4.pdf",
+    "Pasted image 20261204205845.png",
     "To-do list.md",
-    "TUD 26WS/Computer Vision/Exercises/03 - Bilateral Filters and Harris Corner Detection/CV_Ex_3.pdf",
+    "TUD 26WS/Machine Learning/Lectures/03 - Supervised Learning - Linear Functions/03-supervised-learning-linear 1.pdf",
+    "TUD 26WS/Computer Vision/Lectures/03 - Machine Learning for Computer Vision/Logistic Regression Notes.md",
+    "Pasted image 20261204145231.png",
+    "Pasted image 20261204124027.png",
+    "TUD 26WS/Computer Vision/Lectures/03 - Machine Learning for Computer Vision/02- Lgostic Regression II.pdf",
+    "TUD 26WS/Computer Vision/Lectures/03 - Machine Learning for Computer Vision/01- Logistic Regression I.pdf",
+    "TUD 26WS/Machine Learning/Lectures/00 - Introduction/Machine Learning - Introduction.pdf",
+    "TUD 26WS/Machine Learning/Lectures/00 - Introduction/00-introduction.pdf",
+    "TUD 26WS/Machine Learning/Lectures/01 - Supervised Learning - Introduction/01-supervised-learning-introduction 1.pdf",
+    "TUD 26WS/Machine Learning/Lectures/01 - Supervised Learning - Introduction/01-supervised-learning-introduction.pdf",
+    "TUD 26WS/Machine Learning/Lectures/02 - Supervised Learning - Binary Decision Trees/02-binary-decision-trees.pdf",
+    "TUD 26WS/Machine Learning/Lectures/02 - Supervised Learning - Binary Decision Trees/02-supervised-learning-bdts.pdf",
+    "Screenshots/Pasted image 20261203204712.png",
+    "TUD 26WS/Distributed Systems/Lectures/02 - Communication/Communication Notes.md",
+    "Screenshots/Pasted image 20261203210450.png",
+    "Screenshots/Pasted image 20261203210441.png",
+    "Screenshots/Pasted image 20261017141850.png",
+    "Screenshots/Pasted image 20261017141921.png",
+    "Screenshots/Pasted image 20261017153140.png",
+    "Screenshots/Pasted image 20261202193013.png",
+    "Courses.md",
     "TUD 26WS/Computer Vision/Lectures/02 - Operators on Digital Images/Operators.md",
-    "Screenshots/Pasted image 20261130205429.png",
+    "TUD 26WS/Computer Vision/Exercises/03 - Bilateral Filters and Harris Corner Detection/Bilateral Filters and Harris Corner Detection Exercise Notes.md",
     "Untitled.md",
     "TUD 26WS/Computer Vision/Exercises/01 - Point Operators and Histogram Equalization/Point Operators Exercise Notes.md",
     "TUD 26WS/Computer Vision/Exercises/02 - Convolution and Image Filters/CV 02 — C++ & OpenCV Programming Notes.md",
     "TUD 26WS/Distributed Systems/Lectures/00 - Foundations/Seminar Exercise Notes.md",
-    "TUD 26WS/Computer Vision/Lectures/03 - Machine Learning for Computer Vision/Logistic Regression Notes.md",
     "TUD 26WS/Computer Vision/Lectures/01 - Linear and Integer Optimization/Linear Programming.md",
     "TUD 26WS/Distributed Systems/Lectures/00 - Foundations/Fundations of Distributed Systems.md",
     "TUD 26WS/Distributed Systems/Distributed Systems Overview.md",
-    "TUD 26WS/Distributed Systems/Lectures/01 - Distributed System Architectures/Architectural Patterns.pdf",
-    "TUD 26WS/Machine Learning/Lectures/03 - Supervised Learning - Linear Functions/03-supervised-learning-linear.pdf",
     "TUD 26WS/Distributed Systems/Lectures/01 - Distributed System Architectures/Architectural Patterns.md",
-    "TUD 26WS/Advanced Problem Solving and Search/Exercises/02 - Local Search/APSS-T2.pdf",
-    "TUD 26WS/Distributed Systems/Lectures/00 - Foundations/Distributed Systems - Foundations.pdf",
-    "TUD 26WS/Distributed Systems/Lectures/03 - Distributed Transactions/Distributed Transactions.pdf",
-    "TUD 26WS/Distributed Systems/Lectures/02 - Communication/Communication.pdf",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/02 - Local Search/APSS Exercise 2.md",
-    "Screenshots/Pasted image 20261129175024.png",
-    "Screenshots/Pasted image 20261129175701.png",
-    "Screenshots/Pasted image 20261129175544.png",
     "Architecture Notes.md",
-    "Screenshots/Pasted image 20261128160033.png",
-    "Courses.md",
     "TUD 26WS/Advanced Problem Solving and Search/Lectures/02 - Local Search and Simulated Annealing/Local Search Notes.md",
-    "Screenshots/Pasted image 20261126130819.png",
-    "TUD 26WS/Data Visualization/Exercises/02 - Multivariate Data/DataVis-CW-A2.pdf",
-    "TUD 26WS/Advanced Problem Solving and Search/Lectures/02 - Local Search and Simulated Annealing/Local Search.pdf",
-    "TUD 26WS/Advanced Problem Solving and Search/Exercises/03 - Tabu Search/APSS-T3.pdf",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/01 - Traditional Search/Solutions.md",
     "TUD 26WS/Deutsch A1.1/Deutsch A1.1.md",
     "TUD 26WS/Machine Learning/Exercises/Binary Decision Trees/Notes.md",
-    "Screenshots/Pasted image 20261122235604.png",
-    "Screenshots/Pasted image 20261119214718.png",
-    "Screenshots/Pasted image 20261122134117.png",
-    "Screenshots/Pasted image 20261122233543.png",
     "TUD 26WS/Advanced Problem Solving and Search/Lectures/01 - Uninformed and Informed Search/Traditional Search Algorithms Notes.md",
     "TUD 26WS/Advanced Problem Solving and Search/Lectures/00 - Basic Concepts/APSS Introduction Notes.md",
     "TUD 26WS/Data Visualization/Lectures/00 - Introduction/Data Visualization Introduction.md",
     "TUD 26WS/Data Visualization/Exercises/01 - Foundations and Dear Data/DataVis CW 00 & 01.md",
-    "TUD 26WS/Data Visualization/Lectures/01 - Perception/Perception Notes.md",
-    "TUD 26WS/Machine Learning/Machine Learning Overview.md",
     "未命名.canvas",
     "未命名 1.canvas"
   ]
