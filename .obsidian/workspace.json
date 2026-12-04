@@ -25,7 +25,7 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/Exercise 4.pdf"
+                "file": "TUD 26WS/Machine Learning/Exercises/04 - Deciding with linear functions Logistic regression/Exercise 4.pdf"
               },
               "icon": "lucide-file-text",
               "title": "Exercise 4"
@@ -33,20 +33,6 @@
           },
           {
             "id": "9913d3b93f2b615c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/ML Exercise 4.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "ML Exercise 4"
-            }
-          },
-          {
-            "id": "0e43b79ef62221ae",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -60,7 +46,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -244,7 +230,7 @@
                 "state": {
                   "type": "pdf",
                   "state": {
-                    "file": "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/Exercise 4.pdf"
+                    "file": "TUD 26WS/Machine Learning/Exercises/04 - Deciding with linear functions Logistic regression/Exercise 4.pdf"
                   },
                   "icon": "lucide-file-text",
                   "title": "Exercise 4"
@@ -256,7 +242,7 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/ML Exercise 4.md",
+                    "file": "TUD 26WS/Machine Learning/Exercises/04 - Deciding with linear functions Logistic regression/ML Exercise 4.md",
                     "mode": "source",
                     "source": false
                   },
@@ -277,24 +263,25 @@
       }
     ]
   },
-  "active": "0e43b79ef62221ae",
+  "active": "9913d3b93f2b615c",
   "lastOpenFiles": [
-    "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/ML Exercise 4.md",
-    "TUD 26WS/Machine Learning/Exercises/Deciding with linear functions Logistic regression/Exercise 4.pdf",
-    "Pasted image 20261204205845.png",
+    "TUD 26WS/Machine Learning/Exercises/04 - Deciding with linear functions Logistic regression/ML Exercise 4.md",
+    "TUD 26WS/Machine Learning/Exercises/07 - Tiny Shakespeare/07.pdf",
+    "TUD 26WS/Machine Learning/Exercises/08 - Partitioning/08.pdf",
+    "TUD 26WS/Machine Learning/Exercises/08 - Partitioning",
+    "TUD 26WS/Machine Learning/Exercises/07 - Tiny Shakespeare",
+    "TUD 26WS/Machine Learning/Exercises/06 - Understanding GPT-2/06.pdf",
     "To-do list.md",
-    "TUD 26WS/Machine Learning/Lectures/03 - Supervised Learning - Linear Functions/03-supervised-learning-linear 1.pdf",
+    "TUD 26WS/Machine Learning/Exercises/06 - Understanding GPT-2",
+    "TUD 26WS/Machine Learning/Exercises/05 - Deep Learning",
+    "TUD 26WS/Machine Learning/Exercises/Untitled.md",
+    "TUD 26WS/Machine Learning/Exercises/05 - Deep Learning/05.pdf",
+    "Screenshots/Pasted image 20261204205845.png",
+    "Screenshots/Pasted image 20261204145231.png",
+    "Screenshots/Pasted image 20261204124027.png",
+    "TUD 26WS/Distributed Systems/Lectures/05 - Resource Discovery/05_Resource_Discovery_newCD.pdf",
+    "TUD 26WS/Machine Learning/Exercises/04 - Deciding with linear functions Logistic regression/Exercise 4.pdf",
     "TUD 26WS/Computer Vision/Lectures/03 - Machine Learning for Computer Vision/Logistic Regression Notes.md",
-    "Pasted image 20261204145231.png",
-    "Pasted image 20261204124027.png",
-    "TUD 26WS/Computer Vision/Lectures/03 - Machine Learning for Computer Vision/02- Lgostic Regression II.pdf",
-    "TUD 26WS/Computer Vision/Lectures/03 - Machine Learning for Computer Vision/01- Logistic Regression I.pdf",
-    "TUD 26WS/Machine Learning/Lectures/00 - Introduction/Machine Learning - Introduction.pdf",
-    "TUD 26WS/Machine Learning/Lectures/00 - Introduction/00-introduction.pdf",
-    "TUD 26WS/Machine Learning/Lectures/01 - Supervised Learning - Introduction/01-supervised-learning-introduction 1.pdf",
-    "TUD 26WS/Machine Learning/Lectures/01 - Supervised Learning - Introduction/01-supervised-learning-introduction.pdf",
-    "TUD 26WS/Machine Learning/Lectures/02 - Supervised Learning - Binary Decision Trees/02-binary-decision-trees.pdf",
-    "TUD 26WS/Machine Learning/Lectures/02 - Supervised Learning - Binary Decision Trees/02-supervised-learning-bdts.pdf",
     "Screenshots/Pasted image 20261203204712.png",
     "TUD 26WS/Distributed Systems/Lectures/02 - Communication/Communication Notes.md",
     "Screenshots/Pasted image 20261203210450.png",
@@ -319,11 +306,10 @@
     "TUD 26WS/Advanced Problem Solving and Search/Lectures/02 - Local Search and Simulated Annealing/Local Search Notes.md",
     "TUD 26WS/Advanced Problem Solving and Search/Exercises/01 - Traditional Search/Solutions.md",
     "TUD 26WS/Deutsch A1.1/Deutsch A1.1.md",
-    "TUD 26WS/Machine Learning/Exercises/Binary Decision Trees/Notes.md",
+    "TUD 26WS/Machine Learning/Exercises/03 - Binary Decision Trees/Notes.md",
     "TUD 26WS/Advanced Problem Solving and Search/Lectures/01 - Uninformed and Informed Search/Traditional Search Algorithms Notes.md",
     "TUD 26WS/Advanced Problem Solving and Search/Lectures/00 - Basic Concepts/APSS Introduction Notes.md",
     "TUD 26WS/Data Visualization/Lectures/00 - Introduction/Data Visualization Introduction.md",
-    "TUD 26WS/Data Visualization/Exercises/01 - Foundations and Dear Data/DataVis CW 00 & 01.md",
     "未命名.canvas",
     "未命名 1.canvas"
   ]

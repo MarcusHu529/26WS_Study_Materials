@@ -33,14 +33,14 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 
 ### 00 — Introduction
 
-- Local slides: [[Machine Learning - Introduction.pdf|Introduction]]
+- Local slides: [[00-introduction.pdf|Introduction]]
 - [Online slides](https://mlcv.cs.tu-dresden.de/courses/26-winter/ml1/00-introduction.pdf)
 
 ### Supervised learning
 
 #### 01 — Introduction
 
-- Local slides: [[01-supervised-learning-introduction.pdf]]
+- Local slides: [[01-supervised-learning-introduction 1.pdf|Introduction]]
 - [Online slides](https://mlcv.cs.tu-dresden.de/courses/26-winter/ml1/01-supervised-learning-introduction.pdf)
 
 #### 02 — Binary Decision Trees
@@ -48,7 +48,7 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 - Hardness
 - Local search algorithm
 - Notes: [[Binary Decision Trees]]
-- Local slides: [[02-binary-decision-trees.pdf]]
+- Local slides: [[02-supervised-learning-bdts.pdf|Binary decision trees]]
 - [Online slides](https://mlcv.cs.tu-dresden.de/courses/26-winter/ml1/02-supervised-learning-bdts.pdf)
 - Related exercise: [[Exercise 3.pdf]]
 
@@ -58,8 +58,8 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 - Convexity
 - Gradient descent algorithm
 - Support vector machines
-- Notes: [[Logistic Regression]]
-- Local slides: [[03-supervised-learning-linear.pdf]]
+- Exercise notes: [[ML Exercise 4|Logistic regression exercise notes]]
+- Local slides: [[03-supervised-learning-linear 1.pdf|Linear functions]]
 - [Online slides](https://mlcv.cs.tu-dresden.de/courses/26-winter/ml1/03-supervised-learning-linear.pdf)
 
 #### 04 — Deep Learning
@@ -127,18 +127,18 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 
 | Exercise | Topic | Sheet | Printed due range | Supplied code |
 | --- | --- | --- | --- | --- |
-| 03 | Binary decision trees | [[Exercise 3.pdf]] | 2–7 November 2026 | Not present in this course folder |
-| 04 | Logistic regression: derivation, convexity, gradient, and gradient descent | [[04.pdf|Logistic regression — Exercise 4]] | 9–14 November 2026 | Referenced by the sheet; not present in the vault |
+| 03 | Binary decision trees | [[Exercise 3.pdf]] | 2–7 November 2026 | [[03-solution.pdf|Solution]] |
+| 04 | Logistic regression: derivation, convexity, gradient, and gradient descent | [[Exercise 4.pdf|Logistic regression — Exercise 4]] | 9–14 November 2026 | Notes: [[ML Exercise 4]] |
 
 The ranges above are printed as “due” on the sheets. An exact submission cutoff or group-specific deadline is not established here; check OPAL and your exercise group instructions.
 
-Exercise 4 includes a flower-segmentation coding task using logistic regression and gradient descent. Study it alongside [[03-supervised-learning-linear.pdf]] and [[Logistic Regression]].
+Exercise 4 includes a flower-segmentation coding task using logistic regression and gradient descent. Study it alongside [[03-supervised-learning-linear 1.pdf|Linear functions]] and [[ML Exercise 4|the exercise notes]].
 
-The files [[lp-01.pdf|Linear optimization — Part 1]] and [[lp-02.pdf|Linear optimization — Part 2]] are lecture slides stored in Exercises/Linear and Integer Optimization and linked from topic 12 above. Duplicate copies previously stored in Lectures/12 - Optimization and Partial Optimality were intentionally removed.
+The files [[lp-01.pdf|Linear optimization — Part 1]] and [[lp-02.pdf|Linear optimization — Part 2]] are lecture slides stored in Exercises/01&02 - Linear and Integer Optimization and linked from topic 12 above. Duplicate copies previously stored in Lectures/12 - Optimization and Partial Optimality were intentionally removed.
 
 ## Self-study
 
-Use the topic folders for explanations, worked examples, and open questions. Existing notes: [[Binary Decision Trees]], [[Logistic Regression]], and the shared [[Linear Programming]] note.
+Use the topic folders for explanations, worked examples, and open questions. Existing notes: [[Binary Decision Trees]], [[ML Exercise 4|Logistic regression exercise notes]], and the shared [[Linear Programming]] note.
 
 ## Final examination
 

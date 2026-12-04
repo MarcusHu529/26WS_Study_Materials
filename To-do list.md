@@ -41,6 +41,7 @@ Add tasks with `- [ ] Task`.
 - [ ] Exercise 5
 - [ ] Exercise 6
 - [ ] Exercise 7
+- [ ] Exercise 8
 - [ ] 20h Project
 ### Advanced Problem Solving and Search
 - [x] Review traditional search
@@ -67,6 +68,7 @@ Add tasks with `- [ ] Task`.
 	- [x] 1/2
 	- [x] 1/2
 - [ ] Distributed Transactions
+- [ ] Resource Discovery
 - [x] Seminar Practice Quiz - Foundations
 	- [x] 1/2
 	- [x] 1/2
@@ -80,17 +82,21 @@ Add tasks with `- [ ] Task`.
 	- [x] 1/2
 	- [ ] 1/2
 - [ ] Exercise 3
+
+### German
+- [ ] 10 mins Everyday
+
 #### Review
 - [ ] DS Architecture
 
 | Day            | Task 1                                            | Task 2                 | Task 3 |
 | -------------- | ------------------------------------------------- | ---------------------- | ------ |
 | **Thu, 3 Dec** | DS: **Communication**                             |                        |        |
-| **Fri, 4 Dec** | ML: **Exercise 4** 1/2                            | DV: **Exercise 2** 1/2 |        |
-| **Sat, 5 Dec** | DS: **Distributed System Architectures Exercise** |                        |        |
+| **Fri, 4 Dec** | ML: **Exercise 4** 1/2                            | DV: **Exercise 2** 1/2 | German |
+| **Sat, 5 Dec** | DS: **Distributed System Architectures Exercise** | ML: **Exercise 4** 1/2 | German |
 | **Sun, 6 Dec** |                                                   |                        |        |
 
-| Period                  | Approx. workdays | Capacity at 1.5 tasks/day |
-| ----------------------- | ---------------: | ------------------------: |
-| Dec 2nd–Christmas break |               30 |                  45 tasks |
+| Period                    | Approx. workdays | Capacity at 1.5 tasks/day |
+| ------------------------- | ---------------: | ------------------------: |
+| Dec 2nd - Christmas break |               30 |                  45 tasks |
 
