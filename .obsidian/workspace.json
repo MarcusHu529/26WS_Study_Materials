@@ -32,6 +32,18 @@
             }
           },
           {
+            "id": "5496ea1f3993f170",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "TUD 26WS/Data Visualization/Exercises/02 - Multivariate Data/DataVis-CW-A2.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "DataVis-CW-A2"
+            }
+          },
+          {
             "id": "9913d3b93f2b615c",
             "type": "leaf",
             "state": {
@@ -46,7 +58,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -263,24 +275,26 @@
       }
     ]
   },
-  "active": "9913d3b93f2b615c",
+  "active": "0b604da650e7395c",
   "lastOpenFiles": [
+    "TUD 26WS/Machine Learning/Exercises/04 - Deciding with linear functions Logistic regression/Exercise 4.pdf",
+    "To-do list.md",
+    "TUD 26WS/Data Visualization/Exercises/02 - Multivariate Data/Ex2 Notes.md",
+    "Screenshots/Pasted image 20261205000424.png",
+    "TUD 26WS/Data Visualization/Exercises/02 - Multivariate Data/DataVis-CW-A2.pdf",
+    "TUD 26WS/Machine Learning/Lectures/03 - Supervised Learning - Linear Functions/03-supervised-learning-linear 1.pdf",
     "TUD 26WS/Machine Learning/Exercises/04 - Deciding with linear functions Logistic regression/ML Exercise 4.md",
     "TUD 26WS/Machine Learning/Exercises/07 - Tiny Shakespeare/07.pdf",
     "TUD 26WS/Machine Learning/Exercises/08 - Partitioning/08.pdf",
     "TUD 26WS/Machine Learning/Exercises/08 - Partitioning",
     "TUD 26WS/Machine Learning/Exercises/07 - Tiny Shakespeare",
     "TUD 26WS/Machine Learning/Exercises/06 - Understanding GPT-2/06.pdf",
-    "To-do list.md",
     "TUD 26WS/Machine Learning/Exercises/06 - Understanding GPT-2",
     "TUD 26WS/Machine Learning/Exercises/05 - Deep Learning",
     "TUD 26WS/Machine Learning/Exercises/Untitled.md",
-    "TUD 26WS/Machine Learning/Exercises/05 - Deep Learning/05.pdf",
     "Screenshots/Pasted image 20261204205845.png",
     "Screenshots/Pasted image 20261204145231.png",
     "Screenshots/Pasted image 20261204124027.png",
-    "TUD 26WS/Distributed Systems/Lectures/05 - Resource Discovery/05_Resource_Discovery_newCD.pdf",
-    "TUD 26WS/Machine Learning/Exercises/04 - Deciding with linear functions Logistic regression/Exercise 4.pdf",
     "TUD 26WS/Computer Vision/Lectures/03 - Machine Learning for Computer Vision/Logistic Regression Notes.md",
     "Screenshots/Pasted image 20261203204712.png",
     "TUD 26WS/Distributed Systems/Lectures/02 - Communication/Communication Notes.md",
@@ -289,7 +303,6 @@
     "Screenshots/Pasted image 20261017141850.png",
     "Screenshots/Pasted image 20261017141921.png",
     "Screenshots/Pasted image 20261017153140.png",
-    "Screenshots/Pasted image 20261202193013.png",
     "Courses.md",
     "TUD 26WS/Computer Vision/Lectures/02 - Operators on Digital Images/Operators.md",
     "TUD 26WS/Computer Vision/Exercises/03 - Bilateral Filters and Harris Corner Detection/Bilateral Filters and Harris Corner Detection Exercise Notes.md",
@@ -309,7 +322,6 @@
     "TUD 26WS/Machine Learning/Exercises/03 - Binary Decision Trees/Notes.md",
     "TUD 26WS/Advanced Problem Solving and Search/Lectures/01 - Uninformed and Informed Search/Traditional Search Algorithms Notes.md",
     "TUD 26WS/Advanced Problem Solving and Search/Lectures/00 - Basic Concepts/APSS Introduction Notes.md",
-    "TUD 26WS/Data Visualization/Lectures/00 - Introduction/Data Visualization Introduction.md",
     "未命名.canvas",
     "未命名 1.canvas"
   ]

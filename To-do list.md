@@ -78,9 +78,9 @@ Add tasks with `- [ ] Task`.
 - [x] Perception and cognition
 - [x] Mapping to Visual variables
 - [x] Exercise 1
-- [ ] Exercise 2
+- [x] Exercise 2
 	- [x] 1/2
-	- [ ] 1/2
+	- [x] 1/2
 - [ ] Exercise 3
 
 ### German
@@ -89,14 +89,14 @@ Add tasks with `- [ ] Task`.
 #### Review
 - [ ] DS Architecture
 
-| Day            | Task 1                                            | Task 2                 | Task 3 |
-| -------------- | ------------------------------------------------- | ---------------------- | ------ |
-| **Thu, 3 Dec** | DS: **Communication**                             |                        |        |
-| **Fri, 4 Dec** | ML: **Exercise 4** 1/2                            | DV: **Exercise 2** 1/2 | German |
-| **Sat, 5 Dec** | DS: **Distributed System Architectures Exercise** | ML: **Exercise 4** 1/2 | German |
-| **Sun, 6 Dec** |                                                   |                        |        |
+| Day            | Task 1                                            | Task 2                   | Task 3 |
+| -------------- | ------------------------------------------------- | ------------------------ | ------ |
+| **Thu, 3 Dec** | DS: **Communication** ✅                           |                          |        |
+| **Fri, 4 Dec** | ML: **Exercise 4** 1/2 ✅                          | DV: **Exercise 2** 1/2 ✅ |        |
+| **Sat, 5 Dec** | DS: **Distributed System Architectures Exercise** | ML: **Exercise 4** 1/2   | German |
+| **Sun, 6 Dec** |                                                   |                          |        |
 
 | Period                    | Approx. workdays | Capacity at 1.5 tasks/day |
 | ------------------------- | ---------------: | ------------------------: |
-| Dec 2nd - Christmas break |               30 |                  45 tasks |
+| Dec 5th - Christmas break |               28 |                  42 tasks |
 
