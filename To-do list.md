@@ -35,9 +35,9 @@ Add tasks with `- [ ] Task`.
 	- [ ] Introduction
 	- [ ] Partitioning (of sets)
 - [x] Exercise 3
-- [ ] Exercise 4
+- [x] Exercise 4
 	- [x] 1/2
-	- [ ] 1/2
+	- [x] 1/2
 - [ ] Exercise 5
 - [ ] Exercise 6
 - [ ] Exercise 7
@@ -89,12 +89,26 @@ Add tasks with `- [ ] Task`.
 #### Review
 - [ ] DS Architecture
 
-| Day            | Task 1                                            | Task 2                   | Task 3 |
-| -------------- | ------------------------------------------------- | ------------------------ | ------ |
-| **Thu, 3 Dec** | DS: **Communication** ✅                           |                          |        |
-| **Fri, 4 Dec** | ML: **Exercise 4** 1/2 ✅                          | DV: **Exercise 2** 1/2 ✅ |        |
-| **Sat, 5 Dec** | DS: **Distributed System Architectures Exercise** | ML: **Exercise 4** 1/2   | German |
-| **Sun, 6 Dec** |                                                   |                          |        |
+| Day         | Task 1                                            | Task 2                   | Task 3 |
+| ----------- | ------------------------------------------------- | ------------------------ | ------ |
+| Thu, 3 Dec  | DS: **Communication** ✅                           | Break                    | Break  |
+| Fri, 4 Dec  | ML: **Exercise 4** 1/2 ✅                          | DV: **Exercise 2** 1/2 ✅ | Break  |
+| Sat, 5 Dec  | ML: **Exercise 4** 1/2 ✅                          | German                   | Break  |
+| Sun, 6 Dec  | DS: **Distributed System Architectures Exercise** | German                   | Break  |
+| Mon, 7 Dec  |                                                   |                          |        |
+| Tue, 8 Dec  |                                                   |                          |        |
+| Wed, 9 Dec  |                                                   |                          |        |
+| Thu, 10 Dec |                                                   |                          |        |
+| Fri, 11 Dec |                                                   |                          |        |
+| Sat, 12 Dec |                                                   |                          |        |
+| Sun, 13 Dec |                                                   |                          |        |
+| Mon,14 Dec  |                                                   |                          |        |
+| Tue, 15 Dec |                                                   |                          |        |
+| Wed,16 Dec  |                                                   |                          |        |
+| Thu, 17 Dec |                                                   |                          |        |
+| Fri, 18 Dec |                                                   |                          |        |
+| Sat, 19 Dec |                                                   |                          |        |
+|             |                                                   |                          |        |
 
 | Period                    | Approx. workdays | Capacity at 1.5 tasks/day |
 | ------------------------- | ---------------: | ------------------------: |

@@ -115,7 +115,112 @@ This is the gradient of the complete objective function.
 |Regularization gradient|Pulls weights towards zero|
 This is why L2 regularization is sometimes called _weight decay_.
 ## 4(d): Implement gradient descent
-## 1. Understand the data dimensions
+##### 1. Understanding the quesiton
+ Imagine an image containing flowers and a background. We want the computer to classify every relevant pixel:
+ - `1`: foreground (flower)
+ - `0`: background
+But how can a computer decide whether a pixel belongs to a flower?
+- We can examine the pixel's local neighborhood
+$$\text{Local image region} \longrightarrow \text{Logistic Regression} \longrightarrow \text{Foreground probability}$$
+This is called pixel-level classification.
+##### 2. How does logistic regression fit into this?
+For one training example $s$, we have:
+- $x_s$: the input feature vector.
+- $y_s$: the correct label, either 0 or 1.
+- $\theta$: the model parameters (weights).
+The model first computes a linear score:$$r_s=f_\theta(x_s)=\theta^Tx_s$$
+Then it applies the sigmoid function:$$\hat y_s=\sigma(r_s)=\frac{1}{1+e^{-r_s}}$$
+The model learns the weights $\theta$ from labeled training data. It does this by minimizing the logistic regression objective.
+For this exercise, the regularization term is ignored because $\sigma\to\infty$.
+$$\phi(\theta)= \sum_{s\in S} \left[ -y_s\theta^Tx_s+ \ln(1+e^{\theta^Tx_s}) \right]$$
+The code needs to calculate this objective's predictions, loss, and gradient, then update $\theta$ using gradient descent.
+##### 3. Starter code overview
+The code is organized into four stages:
+1. Load and preprocess image data.
+2. Convert local image regions into feature vectors.
+3. Train logistic regression using gradient descent.
+4. Predict labels and visualize the results.
+###### 1: Load the training image
+`X_train, y_train = load_train_data()`
+The function load two files:
+- `flowers.png`: the original RGB image.
+- `flowers_labels.png`: the correct segmentation mask
+The image is converted from:
+$$(H,W,C)\longrightarrow(C,H,W)$$
+This is simply a change in array dimension order.
+###### 2: Prepare the input features
+`X_windows = preprocess_x(X_train, kernel_size)`
+The function does two things:
+1. *Normalize the image*
+	- `z_normalize()` normalizes each color channel independently.
+	- Why? Because the original RGB pixel values are usually in the range 0–255. Normalization puts the values on a more comparable scale, which can make gradient-based optimization easier.
+2. Extract local windows
+	- `window_X_data()` extracts a 5×5 neighborhood around every valid pixel.
+###### 3. Prepare the correct labels
+`y_windows = preprocess_y(y_train, kernel_size)`
+The label image is also transformed so that its samples correspond exactly to the extracted image windows.
+There are two operations:
+1. Divide the label values by 255, converting the assumed values 0 and 255 into 0 and 1.
+2. Remove the outer two rows and columns, because those pixels do not have complete $5\times5$ neighborhoods.
+Then the remaining 2D label image is flattened into a vector:
+$$y_{\text{windows}}\in\mathbb R^N$$
+
+|Array|Shape|Meaning|
+|---|---|---|
+|`X_windows`|`(N, 75)`|Input features|
+|`y_windows`|`(N,)`|Correct labels|
+*This correspondence is essential*: row s of `X_windows` and element s of `y_windows` describe the same center pixel.
+###### 4. Initialize the model
+`theta = np.random.randn(kernel_size*kernel_size*channels)`
+The code initializes the model weights randomly.
+With a 5×5 RGB window:$$\theta\in\mathbb R^{75}$$
+There is one weight for each input feature.
+At this point, the model has not learned anything useful yet. Its predictions are based on random weights.
+###### 5. Train the model
+```
+theta = train_fixed_lr(
+    X_windows, y_windows, theta, lr, steps, log_step
+)
+```
+This is the central part of the exercise.
+The function receives:
+- `X_windows`: all training inputs.
+- `y_windows`: all correct labels.
+- `theta`: initial model weights.
+- `lr`: learning rate, here `0.00003`.
+- `steps`: number of gradient updates, here `200`.
+- `log_step`: logging interval, here `20`.
+Your task is to implement the training loop.
+At each iteration:
+1. Calculate predictions using the current $\theta$.
+2. Calculate the gradient of the loss
+3. Update $\theta$ using the gradient descent rule.
+$$\theta^{(t+1)} = \theta^{(t)}-\lambda\nabla_\theta\phi(\theta^{(t)})$$
+Notice that the gradient is calculated using the current parameters, before updating them.
+After 200 updates, the function returns the learned parameters.
+###### 6. Evaluate the trained model
+`plot(X_train, theta, labels=y_train, kernel_size=kernel_size)`
+Then it loads the test image and calls `plot()` again without labels.
+Inside `plot()`, the function calls `predict()`.
+`predict()` performs these operations:
+1. Extract local windows from the image.
+2. Pass the windows and learned weights to `y_theta()`.
+3. Obtain one probability for each valid pixel.
+4. Reshape the probability vector into a 2D image.
+For example, a model produces:$$[0.95,\ 0.12,\ 0.81,\ 0.23]$$After reshaping, these probabilities form part of a probability map.
+The plot displays two versions:
+- *Fractional predictions*: the actual probabilities.
+- *Rounded predictions*: probabilities converted into binary labels using a 0.5 threshold.
+This allows you to visually inspect how well the mode
+l separates flowers from the background.
+##### 4. Before coding
+|Exercise|Mathematical task|Python implementation|
+|---|---|---|
+|(a)|Derive the logistic regression objective|No code|
+|(b)|Prove convexity|No code|
+|(c)|Derive the gradient|No code|
+|(d)|Implement logistic regression and gradient descent|Five incomplete functions|
+![[Pasted image 20261205224819.png]]
 
 # Recap
 ## 1. Supervised learning: The basic setup
