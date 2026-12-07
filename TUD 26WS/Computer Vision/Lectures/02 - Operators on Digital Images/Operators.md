@@ -196,7 +196,7 @@ Continuing from your $2 \times 2$ image $f = \begin{pmatrix} 1 & 2 \\ 1 & 3 \end
 ### Definition:
 A Gaussian filter blurs images by calculating a weighted average of neighboring pixels in a way that it gives more weight to pixels near the center.
 ### Formula:
-[[01-operators.pdf#page=15|01-operators, page 15]]
+[[CV operators.pdf#page=15|01-operators, page 15]]
 *Gaussian weight function*
 $$w(t)=e^{-\frac{t^2}{2\sigma^2}}$$
 	- $w(t)$: weight at distance $t$ from the center
@@ -221,7 +221,7 @@ $$f+(f-\text{blurred }f)$$
 **Remember**: Gaussian blurring suppresses local variation; this sharpening operation enhances it.
 ## Discrete Derivatives and Gradients
 
-[[01-operators.pdf#page=19|Lecture slides 16–18, starting at PDF page 19]]
+[[CV operators.pdf#page=19|Lecture slides 16–18, starting at PDF page 19]]
 
 ### Definition and intuition
 
@@ -302,7 +302,7 @@ An operator is nonlinear when it does not satisfy the linearity rules given earl
 
 ### Bilateral Filter
 
-[[01-operators.pdf#page=22|Lecture slides 19–20, starting at PDF page 22]]
+[[CV operators.pdf#page=22|Lecture slides 19–20, starting at PDF page 22]]
 
 #### Definition and intuition
 
@@ -386,7 +386,7 @@ The very different value $200$ contributes little. An unweighted average would b
 
 ### Median Operator
 
-[[01-operators.pdf#page=24|Lecture slides 21–22, starting at PDF page 24]]
+[[CV operators.pdf#page=24|Lecture slides 21–22, starting at PDF page 24]]
 
 #### Definition
 
@@ -414,7 +414,7 @@ The mean is $60.2$, pulled upward by the outlier $255$. The median is less affec
 
 ### Morphological Operators
 
-[[01-operators.pdf#page=26|Lecture slides 23–29, starting at PDF page 26]]
+[[CV operators.pdf#page=26|Lecture slides 23–29, starting at PDF page 26]]
 
 #### Binary images as sets
 
@@ -502,7 +502,7 @@ First expand the foreground; then erode it again.
 
 ### Connected Components Operator
 
-[[01-operators.pdf#page=33|Lecture slides 30–32, starting at PDF page 33]]
+[[CV operators.pdf#page=33|Lecture slides 30–32, starting at PDF page 33]]
 
 #### Definition and connectivity
 
@@ -540,7 +540,7 @@ The two zero-valued pixels are two separate components under 4-connectivity. The
 
 ### Distance Operator
 
-[[01-operators.pdf#page=36|Lecture slides 33–35, starting at PDF page 36]]
+[[CV operators.pdf#page=36|Lecture slides 33–35, starting at PDF page 36]]
 
 #### Definition
 
@@ -575,7 +575,7 @@ $$
 
 ### Non-Maximum Suppression (NMS)
 
-[[01-operators.pdf#page=39|Lecture slide 36, PDF page 39]]
+[[CV operators.pdf#page=39|Lecture slide 36, PDF page 39]]
 
 #### Definition
 
@@ -609,7 +609,7 @@ Both $5$ and $7$ survive because they are **local** maxima. Keeping only the glo
 
 ## Canny Edge Detection
 
-[[01-operators.pdf#page=41|Lecture slide 38, PDF page 41]]
+[[CV operators.pdf#page=41|Lecture slide 38, PDF page 41]]
 
 ### Purpose and pipeline
 
@@ -698,7 +698,7 @@ $$
 
 ## Structure Tensor
 
-[[01-operators.pdf#page=43|Lecture slides 40–42, starting at PDF page 43]]
+[[CV operators.pdf#page=43|Lecture slides 40–42, starting at PDF page 43]]
 
 ### Why one gradient is not enough
 
@@ -789,7 +789,7 @@ This asks: **How much brightness change does the neighborhood contain along a ch
 
 ## Eigenvalues and Harris Corner Detection
 
-[[01-operators.pdf#page=44|Lecture slides 41–43, starting at PDF page 44]]
+[[CV operators.pdf#page=44|Lecture slides 41–43, starting at PDF page 44]]
 
 ### What the eigenvalues mean
 
@@ -932,7 +932,7 @@ with a chosen parameter $\kappa$. This is a different response formula; keep the
 
 ### Sources and notation
 
-- Lecture definitions and topic order: [[01-operators.pdf]]. PDF page links above account for repeated slides; for example, numbered slide 43 is PDF page 46.
+- Lecture definitions and topic order: [[CV operators.pdf]]. PDF page links above account for repeated slides; for example, numbered slide 43 is PDF page 46.
 - Canny explanations, structure-tensor examples, and checkpoint answers: [Review Study Materials conversation](chatgpt-conversation://6aef5015-36a4-83ed-a23e-6bb1a1eba1f5).
 - Supplementary terminology comparisons are linked next to the relevant Canny and Harris paragraphs.
 - Inline formulas use dollar delimiters; displayed formulas use double-dollar delimiters, matching this Obsidian note.

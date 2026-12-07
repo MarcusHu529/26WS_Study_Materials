@@ -40,7 +40,7 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 
 #### 01 — Introduction
 
-- Local slides: [[01-supervised-learning-introduction 1.pdf|Introduction]]
+- Local slides: [[Supervised Learning Introduction.pdf|Introduction]]
 - [Online slides](https://mlcv.cs.tu-dresden.de/courses/26-winter/ml1/01-supervised-learning-introduction.pdf)
 
 #### 02 — Binary Decision Trees
@@ -48,7 +48,7 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 - Hardness
 - Local search algorithm
 - Notes: [[Binary Decision Trees]]
-- Local slides: [[02-supervised-learning-bdts.pdf|Binary decision trees]]
+- Local slides: [[ML Binary Decision Trees.pdf|Binary decision trees]]
 - [Online slides](https://mlcv.cs.tu-dresden.de/courses/26-winter/ml1/02-supervised-learning-bdts.pdf)
 - Related exercise: [[Exercise 3.pdf]]
 
@@ -59,7 +59,7 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 - Gradient descent algorithm
 - Support vector machines
 - Exercise notes: [[ML Exercise 4|Logistic regression exercise notes]]
-- Local slides: [[03-supervised-learning-linear 1.pdf|Linear functions]]
+- Local slides: [[ML Linear Functions.pdf|Linear functions]]
 - [Online slides](https://mlcv.cs.tu-dresden.de/courses/26-winter/ml1/03-supervised-learning-linear.pdf)
 
 #### 04 — Deep Learning
@@ -68,7 +68,7 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 - Artificial neural networks
 - Non-convexity
 - Forward propagation algorithm and backward propagation algorithm
-- Local slides: [[04-deep-learning-1.pdf]]
+- Local slides: [[ML Deep Learning.pdf]]
 - [Online slides](https://mlcv.cs.tu-dresden.de/courses/26-winter/ml1/04-deep-learning-1.pdf)
 
 #### 05 — Attention and Transformers
@@ -132,7 +132,7 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 
 The ranges above are printed as “due” on the sheets. An exact submission cutoff or group-specific deadline is not established here; check OPAL and your exercise group instructions.
 
-Exercise 4 includes a flower-segmentation coding task using logistic regression and gradient descent. Study it alongside [[03-supervised-learning-linear 1.pdf|Linear functions]] and [[ML Exercise 4|the exercise notes]].
+Exercise 4 includes a flower-segmentation coding task using logistic regression and gradient descent. Study it alongside [[ML Linear Functions.pdf|Linear functions]] and [[ML Exercise 4|the exercise notes]].
 
 The files [[lp-01.pdf|Linear optimization — Part 1]] and [[lp-02.pdf|Linear optimization — Part 2]] are lecture slides stored in Exercises/01&02 - Linear and Integer Optimization and linked from topic 12 above. Duplicate copies previously stored in Lectures/12 - Optimization and Partial Optimality were intentionally removed.
 

@@ -4,39 +4,22 @@
     "type": "split",
     "children": [
       {
-        "id": "6ff375ef0418f80d",
+        "id": "d166ddfc65b7278e",
         "type": "tabs",
         "children": [
           {
-            "id": "9913d3b93f2b615c",
+            "id": "3df0caf41b01614a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "TUD 26WS/Deutsch A1.1/Study Materials/Wortschätze und Grammatiken.md",
-                "mode": "source",
-                "source": false
+                "file": "TUD 26WS/Computer Vision/Lectures/03 - Machine Learning for Computer Vision/CV Attention and transformers.pdf"
               },
-              "icon": "lucide-file",
-              "title": "Wortschätze und Grammatiken"
-            }
-          },
-          {
-            "id": "953aa38dce9fa611",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "To-do list.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "To-do list"
+              "icon": "lucide-file-text",
+              "title": "CV Attention and transformers"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -70,8 +53,8 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
-                "matchingCase": false,
+                "query": "hidden nodes",
+                "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -202,33 +185,38 @@
       "pdf-notes:PDF.notes (New blank file)": false
     }
   },
-  "active": "953aa38dce9fa611",
+  "active": "3df0caf41b01614a",
   "lastOpenFiles": [
+    "TUD 26WS/Computer Vision/Lectures/03 - Machine Learning for Computer Vision/ML for CV Notes.md",
+    "To-do list.md",
+    "TUD 26WS/Computer Vision/Lectures/03 - Machine Learning for Computer Vision/CV Attention and transformers.pdf",
+    "Coding Notes.md",
+    "TUD 26WS/Computer Vision/Computer Vision Overview.md",
+    "TUD 26WS/Computer Vision/Exercises/02 - Convolution and Image Filters/Convolution and Image Filters - Exercise 02.pdf",
+    "TUD 26WS/Machine Learning/Machine Learning Overview.md",
+    "TUD 26WS/Data Visualization/Exercises/03 - Networks",
+    "TUD 26WS/Data Visualization/Exercises/03 - Networks/DataVis-CW-A3.pdf",
+    "TUD 26WS/Machine Learning/Lectures/04 - Supervised - Deep Learning/ML Deep Learning.pdf",
+    "TUD 26WS/Advanced Problem Solving and Search/Lectures/05 - Answer Set Programming/ASP II.pdf",
+    "TUD 26WS/Advanced Problem Solving and Search/Exercises/Mock Exam",
+    "TUD 26WS/Advanced Problem Solving and Search/Exercises/Mock Exam/KlausurWS202425.pdf",
+    "TUD 26WS/Machine Learning/Lectures/07 - Unsupervised - Partitioning/ML Partitioning.pdf",
+    "TUD 26WS/Machine Learning/Lectures/06 - Unsupervised  - Introduction/ML Unsupervised learning.pdf",
+    "TUD 26WS/Machine Learning/Lectures/02 - Supervised - Binary Decision Trees/Binary Decision Trees.md",
+    "TUD 26WS/Machine Learning/Exercises/05 - Deep Learning/ML Exercise 5.md",
+    "Courses.md",
+    "TUD 26WS/Machine Learning/Exercises/03 - Binary Decision Trees/Notes.md",
     "TUD 26WS/Deutsch A1.1/Study Materials/Wortschätze und Grammatiken.md",
     "TUD 26WS/Deutsch A1.1/Study Materials/Lecture Notes.md",
-    "TUD 26WS/Deutsch A1.1/Study Materials/spektrum_a1_wort_en.pdf",
-    "TUD 26WS/Deutsch A1.1/Vom Wort zum Satz Buch/heft_1.pdf",
-    "TUD 26WS/Deutsch A1.1/Vom Wort zum Satz Buch/heft_2.pdf",
-    "TUD 26WS/Deutsch A1.1/Deutsch A1.1 Book.pdf",
     "TUD 26WS/Deutsch A1.1/Deutsch A1.1 Overview.md",
-    "To-do list.md",
-    "TUD 26WS/Machine Learning/Exercises/04 - Deciding with linear functions Logistic regression/Exercise 4.pdf",
     "TUD 26WS/Machine Learning/Exercises/04 - Deciding with linear functions Logistic regression/ML Exercise 4.md",
-    "Coding Notes.md",
-    "TUD 26WS/Machine Learning/Lectures/03 - Supervised Learning - Linear Functions/03-supervised-learning-linear 1.pdf",
-    "Pasted image 20261205224819.png",
-    "TUD 26WS/Data Visualization/Exercises/02 - Multivariate Data/DataVis-CW-A2.pdf",
-    "Courses.md",
+    "Screenshots/Pasted image 20261205224819.png",
     "TUD 26WS/Data Visualization/Exercises/02 - Multivariate Data/Ex2 Notes.md",
     "Screenshots/Pasted image 20261205000424.png",
-    "TUD 26WS/Machine Learning/Exercises/07 - Tiny Shakespeare/07.pdf",
-    "TUD 26WS/Machine Learning/Exercises/08 - Partitioning/08.pdf",
-    "TUD 26WS/Machine Learning/Exercises/08 - Partitioning",
     "TUD 26WS/Machine Learning/Exercises/Untitled.md",
     "Screenshots/Pasted image 20261204205845.png",
     "Screenshots/Pasted image 20261204145231.png",
     "Screenshots/Pasted image 20261204124027.png",
-    "TUD 26WS/Computer Vision/Lectures/03 - Machine Learning for Computer Vision/Logistic Regression Notes.md",
     "Screenshots/Pasted image 20261203204712.png",
     "TUD 26WS/Distributed Systems/Lectures/02 - Communication/Communication Notes.md",
     "Screenshots/Pasted image 20261203210450.png",
@@ -244,12 +232,6 @@
     "TUD 26WS/Distributed Systems/Lectures/00 - Foundations/Fundations of Distributed Systems.md",
     "TUD 26WS/Distributed Systems/Distributed Systems Overview.md",
     "TUD 26WS/Distributed Systems/Lectures/01 - Distributed System Architectures/Architectural Patterns.md",
-    "TUD 26WS/Advanced Problem Solving and Search/Exercises/02 - Local Search/APSS Exercise 2.md",
-    "Architecture Notes.md",
-    "TUD 26WS/Advanced Problem Solving and Search/Lectures/02 - Local Search and Simulated Annealing/Local Search Notes.md",
-    "TUD 26WS/Advanced Problem Solving and Search/Exercises/01 - Traditional Search/Solutions.md",
-    "TUD 26WS/Machine Learning/Exercises/03 - Binary Decision Trees/Notes.md",
-    "TUD 26WS/Advanced Problem Solving and Search/Lectures/01 - Uninformed and Informed Search/Traditional Search Algorithms Notes.md",
     "未命名.canvas",
     "未命名 1.canvas"
   ]

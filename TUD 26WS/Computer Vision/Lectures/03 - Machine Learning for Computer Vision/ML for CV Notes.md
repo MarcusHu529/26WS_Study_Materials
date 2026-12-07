@@ -10,7 +10,6 @@
 | Predicted label $\hat y$ | Chooses the more probable class |
 
 During training, we learn the weights $\theta$. During inference, we use those weights to classify new images.
-
 ## 2. Essential mathematical notation
 
 | Symbol | Meaning |
@@ -361,7 +360,7 @@ Use these for future revision, without immediately looking up the answers.
 ## Sources
 
 - [Study Transcript conversation](chatgpt-conversation://6af1eb0d-fd10-83eb-a71b-66c8f259baa1): final study notes, worked examination example, and feedback on optimization versus generalization.
-- [[01- Logistic Regression I.pdf|Computer Vision I — Logistic Regression lecture slides]].
+- [[CV Logistic regression.pdf|Computer Vision I — Logistic Regression lecture slides]].
 
 ---
 
@@ -369,7 +368,7 @@ Use these for future revision, without immediately looking up the answers.
 
 TU Dresden · Computer Vision I · Machine Learning for Computer Vision (2/3), slides 3–13
 
-Lecture material: [[02- Lgostic Regression II.pdf|Neural networks and backpropagation slides]]. This section continues the logistic regression study with neural-network score functions.
+Lecture material: [[CV Deep Learning.pdf|Neural networks and backpropagation slides]]. This section continues the logistic regression study with neural-network score functions.
 
 ### 1. Artificial Neural Networks (Slides 3–5)
 
@@ -505,136 +504,58 @@ $$
 $$
 
 Zero is a valid derivative: changes in $u$ cannot influence $w$. It does not mean backpropagation cannot calculate the result. Conversely, a path can exist and still have zero sensitivity at a particular input, for example because a local derivative is zero.
-
 #### Processing order
-
 Backpropagation uses a **reverse topological order**.
-
 Children must be processed before their parents because a parent's sensitivity depends on its children's sensitivities.
-
 A practical reading of the algorithm is:
-
 1. Run forward propagation and retain the activations needed for local derivatives.
 2. Set $\Delta_{ww}=1$; assign $0$ to nodes with no path to $w$.
 3. Visit the remaining relevant nodes in reverse topological order.
 4. At each node, multiply each local derivative by the child's already-computed sensitivity and add the contributions.
-
-For two independent children $v_1,v_2$ between $u$ and $w$, both orders $w,v_1,v_2,u$ and $w,v_2,v_1,u$ work.
-
-$$
-\text{Output}\rightarrow\text{Hidden}\rightarrow\text{Input}
-$$
-
+For two independent children $v_1,v_2$ between $u$ and $w$, both orders $w,v_1,v_2,u$ and $w,v_2,v_1,u$ work.$$\text{Output}\rightarrow\text{Hidden}\rightarrow\text{Input}$$
 ### 5. Connected Worked Example
-
-Use the following fixed-input example, with other parameters held fixed and $f_\theta(x)=\alpha_{v_4}$:
-
-$$
-\alpha_{v_3}=2+4\theta_0
-$$
-
-$$
-\alpha_{v_4}=1+\alpha_{v_3}^2
-$$
-
+Use the following fixed-input example, with other parameters held fixed and $f_\theta(x)=\alpha_{v_4}$:$$\alpha_{v_3}=2+4\theta_0$$
+$$\alpha_{v_4}=1+\alpha_{v_3}^2$$
 At $\theta_0=1$:
-
-**Step 1 — Forward propagation**
-
-$$
-\alpha_{v_3}=2+4(1)=6
-$$
-
-$$
-\alpha_{v_4}=1+6^2=37
-$$
-
+**Step 1 — Forward propagation**$$\alpha_{v_3}=2+4(1)=6$$
+$$\alpha_{v_4}=1+6^2=37$$
 **Step 2 — Backward propagation**
-
-Start from the output:
-
-$$
-\Delta_{v_4v_4}=1
-$$
-
-Calculate hidden-node sensitivity:
-
-$$
-\Delta_{v_3v_4}=2(6)\cdot1=12
-$$
-
-Find the direct effect of $\theta_0$ on $v_3$:
-
-$$
-\frac{\partial\alpha_{v_3}}{\partial\theta_0}=4
-$$
-
-Apply the chain rule:
-
-$$
-\boxed{
-\frac{\partial f_\theta(x)}{\partial\theta_0}
-=12\cdot4=48
-}
-$$
-
+Start from the output:$$\Delta_{v_4v_4}=1$$
+Calculate hidden-node sensitivity:$$\Delta_{v_3v_4}=2(6)\cdot1=12$$
+Find the direct effect of $\theta_0$ on $v_3$:$$\frac{\partial\alpha_{v_3}}{\partial\theta_0}=4$$
+Apply the chain rule:$$\boxed{\frac{\partial f_\theta(x)}{\partial\theta_0}=12\cdot4=48}$$
 **Interpretation:** Near $\theta_0=1$, increasing $\theta_0$ by 0.01 increases the output by approximately 0.48.
-
 This is the derivative of the **network output**, not yet the derivative of the training objective. Training also accounts for logistic loss and regularization.
-
 Although the formula for $v_4$ does not explicitly mention $\theta_0$, it depends on $\theta_0$ through $\alpha_{v_3}$. Its direct local parameter derivative, holding parent activations fixed, is $0$; the derivative through the full computation is $48$.
-
-For two branches with local derivatives $2$ and $4$ from $u$, and child-to-target sensitivities $3$ and $5$, the chain rule gives:
-
-$$
-\Delta_{uw}=2(3)+4(5)=26
-$$
-
+For two branches with local derivatives $2$ and $4$ from $u$, and child-to-target sensitivities $3$ and $5$, the chain rule gives:$$\Delta_{uw}=2(3)+4(5)=26$$
 ### 6. Complete Neural Network Training Process
-
-| Stage | Action |
-| --- | --- |
-| 1. Forward propagation | Calculate network scores $f_\theta(x_s)$ |
-| 2. Objective calculation | Combine logistic losses and regularization |
-| 3. Backward propagation | Compute derivatives through the network and assemble the objective gradient |
-| 4. Gradient descent | Use that gradient to update parameters |
+| Stage                    | Action                                                                      |
+| ------------------------ | --------------------------------------------------------------------------- |
+| 1. Forward propagation   | Calculate network scores $f_\theta(x_s)$                                    |
+| 2. Objective calculation | Combine logistic losses and regularization                                  |
+| 3. Backward propagation  | Compute derivatives through the network and assemble the objective gradient |
+| 4. Gradient descent      | Use that gradient to update parameters                                      
 
 Repeat until the stopping criterion is met.
-
-Gradient descent updates parameters:
-
-$$
-\boxed{\theta\leftarrow\theta-\eta\nabla\phi(\theta)}
-$$
-
-Here, $\eta>0$ is the learning rate and $\nabla\phi(\theta)$ is the gradient of the complete objective. The second lecture uses a fixed step size; a step size that is too large can increase the objective.
-
+Gradient descent updates parameters:$$\boxed{\theta\leftarrow\theta-\eta\nabla\phi(\theta)}$$Here, $\eta>0$ is the learning rate and $\nabla\phi(\theta)$ is the gradient of the complete objective. The second lecture uses a fixed step size; a step size that is too large can increase the objective.
 ### 7. Common Exam Mistakes
-
-| Mistake | Correct understanding |
-|--------|--------|
-| Backpropagation updates parameters | Backpropagation computes derivatives; gradient descent updates parameters |
-| $\Delta_{uw}=0$ means the algorithm cannot calculate it | Zero is the correct sensitivity when no path exists |
-| Multiply all sensitivities together | Multiply along paths, add contributions across paths |
-| Start backpropagation at input nodes | Process children before parents |
-| An output derivative is the same as the loss gradient | The loss gradient also depends on the loss function and regularization |
-| Neural networks always have non-convex objectives | Non-convexity is possible, not inevitable |
-
----
+| Mistake                                                 | Correct understanding                                                     |
+| ------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Backpropagation updates parameters                      | Backpropagation computes derivatives; gradient descent updates parameters |
+| $\Delta_{uw}=0$ means the algorithm cannot calculate it | Zero is the correct sensitivity when no path exists                       |
+| Multiply all sensitivities together                     | Multiply along paths, add contributions across paths                      |
+| Start backpropagation at input nodes                    | Process children before parents                                           |
+| An output derivative is the same as the loss gradient   | The loss gradient also depends on the loss function and regularization    |
+| Neural networks always have non-convex objectives       | Non-convexity is possible, not inevitable                                 
 
 ### 8. What to Remember for the Exam
-
 Focus on these five abilities:
-
 1. **Recognize** input, hidden, and output nodes and identify parents, children, and paths.
 2. **Compute** activations through forward propagation.
 3. **Explain** why a neural network can use the same logistic loss as linear logistic regression.
 4. **Apply** the chain rule and the lecturer's backpropagation recurrence to calculate sensitivities.
 5. **Explain** how forward propagation, loss, backpropagation, and gradient descent work together.
-
 **Central takeaway:** A neural network is a composition of functions. Forward propagation evaluates those functions; backward propagation efficiently differentiates them; gradient descent uses the resulting objective gradient to learn better parameters.
-
 ### Sources for this section
-
 - [Continue Neural Networks Study conversation](chatgpt-conversation://6af8cebc-17f4-83eb-aeb9-a9e092dd91f9): study notes, worked examples, and checkpoint corrections.
-- [[02- Lgostic Regression II.pdf|Machine Learning for Computer Vision (2/3) lecture slides]].
+- [[CV Deep Learning.pdf|Machine Learning for Computer Vision (2/3) lecture slides]].

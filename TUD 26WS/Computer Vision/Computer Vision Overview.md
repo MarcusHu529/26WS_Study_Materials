@@ -48,12 +48,12 @@ Existing note titles are preserved. Future topic folders are prepared but empty;
 - Linear operators, including convolution
 - Non-linear operators, including edge and corner detection
 - Notes: [[Digital Images]] · [[Operators]]
-- Local material: [[01-operators.pdf|Lecture slides]]
+- Local material: [[CV operators.pdf|Lecture slides]]
 
 ### 03 — Machine Learning for Computer Vision
 
-- Notes: [[Logistic Regression Notes|Logistic Regression]]
-- Local slides: [[01- Logistic Regression I.pdf|Logistic regression]] · [[02- Lgostic Regression II.pdf|Deep learning for computer vision]]
+- Notes: [[ML for CV Notes|Logistic Regression]]
+- Local slides: [[CV Logistic regression.pdf|Logistic regression]] · [[CV Deep Learning.pdf|Deep learning for computer vision]]
 - Attention and transformers for computer vision
 
 ### 04 — Classification of Digital Images
@@ -84,10 +84,10 @@ Existing note titles are preserved. Future topic folders are prepared but empty;
 
 ## Exercises
 
-| Exercise | Topic | Sheet | Supplied code |
-| --- | --- | --- | --- |
-| 01 | Point operators and histogram equalization | [[Point Operators and Histogram Equalization - Exercise 01.pdf]] | [[Point Operators and Histogram Equalization - Exercise 01 Code.zip]] |
-| 02 | Convolution and image filters | [[Convolution and Image Filters - Exercise 02.pdf]] | Not present in the vault |
+| Exercise | Topic                                      | Sheet                                                            | Supplied code                                                         |
+| -------- | ------------------------------------------ | ---------------------------------------------------------------- | --------------------------------------------------------------------- |
+| 01       | Point operators and histogram equalization | [[Point Operators and Histogram Equalization - Exercise 01.pdf]] | [[Point Operators and Histogram Equalization - Exercise 01 Code.zip]] |
+| 02       | Convolution and image filters              | [[Convolution and Image Filters - Exercise 02.pdf]]              | [[CV 02 — C++ & OpenCV Programming Notes]]                            |
 
 Exercise 1 is dated 26–30 October 2026 and Exercise 2 is dated 2–6 November 2026. These are the ranges printed on the sheets, not confirmed submission cutoffs. Exercise 1 uses C++ and OpenCV; its archive includes a CMake project, starter code, and two input images.
 

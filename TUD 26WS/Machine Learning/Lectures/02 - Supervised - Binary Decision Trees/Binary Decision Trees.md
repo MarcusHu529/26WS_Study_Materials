@@ -37,7 +37,7 @@ We convert an X3C problem into a BDT classification problem.
 - Without it, every training sample would be labeled 1. A single leaf predicting 1 would solve the classification problem trivially. The special sample prevents this.
 ## Forward Proof: Exact Cover → BDT
 Assume an exact cover exists.
-- Construct a chain-shaped BDT using the \(n\) selected subsets as feature tests.
+- Construct a chain-shaped BDT using the $n$ selected subsets as feature tests.
 - If a feature equals 1, predict 1. Otherwise, continue to the next test.
 - Every positive sample belongs to a selected subset, so it eventually receives prediction 1.
 - The special all-zero sample always follows the 0-branches and receives prediction 0.
