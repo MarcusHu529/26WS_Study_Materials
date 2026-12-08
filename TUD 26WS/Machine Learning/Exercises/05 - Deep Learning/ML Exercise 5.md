@@ -1,4 +1,4 @@
-## Computation
+## a) Computation
 ### 1. Understanding the compute graph
 - Input nodes: $V=\{v_1,v_2,v_3\}$
 - Hidden nodes: $D=\{v_4,v_5\}$
@@ -86,7 +86,7 @@ $\theta_3$:$$\frac{\partial \alpha_{v_5}}{\partial \theta_3} = x_{v_2}x_{v_{3}}$
 $$\frac{\partial f_\theta(x)}{\partial\theta_3} = \Delta_{v_5v_6} \cdot \frac{\partial\alpha_{v_5}}{\partial\theta_3}\\= \Delta_{v_5v_6} \cdot x_{v_{2}}x_{v_{3}} \\=5 \cdot 2\cdot (-1) = -10$$
 **Important observation:** All three gradients are negative. Increasing any of these parameters slightly would decrease the output locally, with the other parameters fixed.
 
-## Complexity
+## b) Complexity
 ### 1. Understand the compute graph structure
 The exercise introduces three groups of nodes:
 - $V$: Input nodes
@@ -140,3 +140,56 @@ For large $n$, the dominant terms are:$$S\approx\frac{2n^2}{8n}$$Therefore:$$\bo
 This tells us that the speed-up grows approximately linearly with the number of input nodes.
 
 **Key conclusion:** Backward recursion becomes increasingly efficient compared with forward recursion as the network size increases.
+## c) Implementation
+### 1. Understand the classification task
+The code uses `target_class = 7`.
+This is a *binary classification* problem:
+- Label `1`: the image contains digit 7.
+- Label `0`: the image contains any other digit.
+`BalancedDataset` constructs a training dataset with equal numbers of positive and negative samples. The test dataset, however, contains all 10 MNIST classes.
+The model therefore needs to output *one scalar per image*, representing the prediction score for whether the image is a 7.
+### 2. Understand the required architecture
+| Layer                   | Input shape         | Output shape        |
+| ----------------------- | ------------------- | ------------------- |
+| Input                   | —                   | $1\times28\times28$ |
+| Conv2D + MaxPool + ReLU | $1\times28\times28$ | $8\times14\times14$ |
+| Conv2D + MaxPool + ReLU | $8\times14\times14$ | $16\times7\times7$  |
+| Flatten                 | $16\times7\times7$  | $784$               |
+| Linear                  | $784$               | $1$                 |
+The key idea is that convolutional layers extract spatial features, pooling reduces spatial resolution, and the final linear layer maps the extracted features to one prediction score.
+##### Knowledge checks
+In PyTorch, an image tensor is represented using the order `(C, H, W)`:
+- `C`: number of channels.
+- `H`: image height.
+- `W`: image width.
+`(1, 28, 28)` represents a grayscale image with one channel and spatial dimensions of 28 × 28 pixels.
+### 3. First convolutional block
+The required transformation is:
+`1 × 28 × 28 → 8 × 14 × 14`
+It consists of three operations:
+1. *Conv2D*: Takes one input channel and produces eight feature maps. Each output channel is computed using a learnable convolution kernel.
+2. *MaxPool*: Reduces the spatial dimensions from 28 × 28 to 14 × 14, typically using a 2 × 2 pooling window with stride 2.
+3. *ReLU*: Applies the element-wise function `max(0, x)`, introducing non-linearity.
+###### Understanding the PyTorch layer
+The important constructor is:
+`Conv2d(in_channels, out_channels, kernel_size, ...)`
+For this first layer:
+- `in_channels`: 1, because the input is grayscale.
+- `out_channels`: 8, because we want eight feature maps.
+- `kernel_size`: determines the spatial size of each learnable filter.
+Using 8 output channels allows the network to learn *8 distinct filters in parallel*, capturing multiple complementary features simultaneously.
+- *Multiple filters:* Each filter learns different patterns, such as horizontal edges, vertical edges, curves, or textures.
+- *Multiple feature maps:* Each filter produces its own feature map, preserving information about where its detected patterns occur.
+- *Pooling*: Reduces spatial resolution, not the number of feature channels. It trades some spatial detail for computational efficiency.
+### 4. Calculate the output dimensions
+*Output-size formula*$$H_{\text{out}} = \left\lfloor \frac{H_{\text{in}}+2P-K}{S} \right\rfloor+1$$
+Where:
+- $H_{\text{in}}$: input height
+- $P$: padding
+- $K$: kernel size
+- $S$: stride
+Suppose we use:
+- Input height: 28
+- Padding: 1
+- Kernel size: 3
+- Stride: 1

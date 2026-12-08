@@ -18,13 +18,13 @@
 
 ### Sich vorstellen（介绍自己）
 
-| 问题 | 回答模板 | 示例 |
-| --- | --- | --- |
-| Wie heißen Sie? / Wie heißt du? | Ich heiße … | Ich heiße Weihang. |
-| Woher kommen Sie? / Woher kommst du? | Ich komme aus … | Ich komme aus China. |
-| Wo wohnen Sie? / Wo wohnst du? | Ich wohne in … | Ich wohne in Dresden. |
-| Welche Sprachen sprechen Sie? / Welche Sprachen sprichst du? | Ich spreche … | Ich spreche Chinesisch und Englisch. |
-| Was machen Sie gern? / Was machst du gern? | Ich … gern. | Ich spiele gern Videospiele. |
+| 问题                                                           | 回答模板            | 示例                                   |
+| ------------------------------------------------------------ | --------------- | ------------------------------------ |
+| Wie heißen Sie? / Wie heißt du?                              | Ich heiße …     | Ich heiße Weihang.                   |
+| Woher kommen Sie? / Woher kommst du?                         | Ich komme aus … | Ich komme aus China.                 |
+| Wo wohnen Sie? / Wo wohnst du?                               | Ich wohne in …  | Ich wohne in Dresden.                |
+| Welche Sprachen sprechen Sie? / Welche Sprachen sprichst du? | Ich spreche …   | Ich spreche Chinesisch und Englisch. |
+| Was machen Sie gern? / Was machst du gern?                   | Ich … gern.     | Ich spiele gern Videospiele.         |
 
 **追问：** *Und Sie?*（您呢？）／*Und du?*（你呢？）
 
