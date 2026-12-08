@@ -94,26 +94,26 @@ Add tasks with `- [ ] Task`.
 ### German
 - [ ] 10 mins Everyday
 
-| Day         | Task 1                              | Task 2               | Task 3 |
-| ----------- | ----------------------------------- | -------------------- | ------ |
-| Thu, 3 Dec  | DS: Communication ✅                 | Break                | Break  |
-| Fri, 4 Dec  | ML: Exercise 4 1/2 ✅                | DV: Exercise 2 1/2 ✅ | Break  |
-| Sat, 5 Dec  | ML: Exercise 4 1/2 ✅                | German ✅             | Break  |
-| Sun, 6 Dec  | ML: Exercise 5a ✅                   | German ✅             | Break  |
-| Mon, 7 Dec  | CV & ML: Attention and transformers | ML: Exercise 5b ✅    | German |
-| Tue, 8 Dec  | ML: Exercise 5c                     | DV: Exercise 3       | German |
-| Wed, 9 Dec  |                                     |                      |        |
-| Thu, 10 Dec |                                     |                      |        |
-| Fri, 11 Dec |                                     |                      |        |
-| Sat, 12 Dec |                                     |                      |        |
-| Sun, 13 Dec |                                     |                      |        |
-| Mon,14 Dec  |                                     |                      |        |
-| Tue, 15 Dec |                                     |                      |        |
-| Wed,16 Dec  |                                     |                      |        |
-| Thu, 17 Dec |                                     |                      |        |
-| Fri, 18 Dec |                                     |                      |        |
-| Sat, 19 Dec |                                     |                      |        |
-|             |                                     |                      |        |
+| Day         | Task 1                              | Task 2               | Task 3  |
+| ----------- | ----------------------------------- | -------------------- | ------- |
+| Thu, 3 Dec  | DS: Communication ✅                 | Break                | Break   |
+| Fri, 4 Dec  | ML: Exercise 4 1/2 ✅                | DV: Exercise 2 1/2 ✅ | Break   |
+| Sat, 5 Dec  | ML: Exercise 4 1/2 ✅                | German ✅             | Break   |
+| Sun, 6 Dec  | ML: Exercise 5a ✅                   | German ✅             | Break   |
+| Mon, 7 Dec  | Break                               | ML: Exercise 5b ✅    | German✅ |
+| Tue, 8 Dec  | ML: Exercise 5c                     | DV: Exercise 3       | German✅ |
+| Wed, 9 Dec  | CV & ML: Attention and transformers |                      |         |
+| Thu, 10 Dec |                                     |                      |         |
+| Fri, 11 Dec |                                     |                      |         |
+| Sat, 12 Dec |                                     |                      |         |
+| Sun, 13 Dec |                                     |                      |         |
+| Mon,14 Dec  |                                     |                      |         |
+| Tue, 15 Dec |                                     |                      |         |
+| Wed,16 Dec  |                                     |                      |         |
+| Thu, 17 Dec |                                     |                      |         |
+| Fri, 18 Dec |                                     |                      |         |
+| Sat, 19 Dec |                                     |                      |         |
+|             |                                     |                      |         |
 
 | Period                 | Approx. workdays | Capacity at 1.5 tasks/day |
 | ---------------------- | ---------------: | ------------------------: |

@@ -132,3 +132,4 @@
 - **_studieren_ vs. _lernen_:** Use **studieren** specifically for university majors/subjects (_Ökonomie, Chemie, Psychologie_); use **lernen** for general study and skill acquisition (_Vokabeln, Grammatik_).
 - **Basic Negation with _nicht_:** Place **nicht** directly after the conjugated verb when negating the verb itself without an object:
     - _Der Apfelkuchen schmeckt **nicht**._
+
