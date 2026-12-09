@@ -2,10 +2,10 @@ Add tasks with `- [ ] Task`.
 ### Computer Vision 
 - [x] Operators on digital images
 - [x] Linear programming Slides
-- [ ] Machine learning for computer science
+- [x] Machine learning for computer science
 	- [x] Logistic regression
 	- [x] Deep Learning
-	- [ ] Attention and transformers 
+	- [x] Attention and transformers 
 - [ ] Classification of digital images
 - [ ] Segmentation of digital images
 - [x] Exercise 1
@@ -25,12 +25,12 @@ Add tasks with `- [ ] Task`.
 	- [ ] 1/2
 - [ ] 20h Project
 ### Machine Learning
-- [ ] Supervised learning
+- [x] Supervised learning
 	- [x] Introduction
 	- [x] Binary decision trees
 	- [x] Linear functions
 	- [x] Composite functions (deep learning)
-	- [ ] Attention and transformers
+	- [x] Attention and transformers
 - [ ] Unsupervised learning and transductive learning
 	- [ ] Introduction
 	- [ ] Partitioning (of sets)
@@ -94,26 +94,26 @@ Add tasks with `- [ ] Task`.
 ### German
 - [ ] 10 mins Everyday
 
-| Day         | Task 1                           | Task 2                              | Task 3  |
-| ----------- | -------------------------------- | ----------------------------------- | ------- |
-| Thu, 3 Dec  | DS: Communication ✅              | Break                               | Break   |
-| Fri, 4 Dec  | ML: Exercise 4 1/2 ✅             | DV: Exercise 2 1/2 ✅                | Break   |
-| Sat, 5 Dec  | ML: Exercise 4 1/2 ✅             | German ✅                            | Break   |
-| Sun, 6 Dec  | ML: Exercise 5a ✅                | German ✅                            | Break   |
-| Mon, 7 Dec  | Break                            | ML: Exercise 5b ✅                   | German✅ |
-| Tue, 8 Dec  | ML: Exercise 5c                  | CV & ML: Attention and transformers | German✅ |
-| Wed, 9 Dec  | DV: Exercise 3                   | CV: Exercise 4 1/2                  | German  |
-| Thu, 10 Dec | CV: Exercise 4 1/2               | APSS: Tabu Search                   | German  |
-| Fri, 11 Dec | APSS: Tutorial 3                 | Distributed Transactions            | German  |
-| Sat, 12 Dec | Classification of digital images | Segmentation of digital images      | German  |
-| Sun, 13 Dec |                                  |                                     | German  |
-| Mon,14 Dec  |                                  |                                     | German  |
-| Tue, 15 Dec |                                  |                                     | German  |
-| Wed,16 Dec  |                                  |                                     | German  |
-| Thu, 17 Dec |                                  |                                     | German  |
-| Fri, 18 Dec |                                  |                                     | German  |
-| Sat, 19 Dec |                                  |                                     | German  |
-|             |                                  |                                     | German  |
+| Day         | Task 1                                | Task 2                         | Task 3  |
+| ----------- | ------------------------------------- | ------------------------------ | ------- |
+| Thu, 3 Dec  | DS: Communication ✅                   | Break                          | Break   |
+| Fri, 4 Dec  | ML: Exercise 4 1/2 ✅                  | DV: Exercise 2 1/2 ✅           | Break   |
+| Sat, 5 Dec  | ML: Exercise 4 1/2 ✅                  | German ✅                       | Break   |
+| Sun, 6 Dec  | ML: Exercise 5a ✅                     | German ✅                       | Break   |
+| Mon, 7 Dec  | Break                                 | ML: Exercise 5b ✅              | German✅ |
+| Tue, 8 Dec  | ML: Exercise 5c ✅                     | Break                          | German✅ |
+| Wed, 9 Dec  | CV & ML: Attention and transformers ✅ | CV: Exercise 4 1/2             | German  |
+| Thu, 10 Dec | CV: Exercise 4 1/2                    | APSS: Tabu Search              | German  |
+| Fri, 11 Dec | APSS: Tutorial 3                      | Distributed Transactions       | German  |
+| Sat, 12 Dec | Classification of digital images      | Segmentation of digital images | German  |
+| Sun, 13 Dec | DV: Exercise 3                        |                                | German  |
+| Mon,14 Dec  |                                       |                                | German  |
+| Tue, 15 Dec |                                       |                                | German  |
+| Wed,16 Dec  |                                       |                                | German  |
+| Thu, 17 Dec |                                       |                                | German  |
+| Fri, 18 Dec |                                       |                                | German  |
+| Sat, 19 Dec |                                       |                                | German  |
+|             |                                       |                                | German  |
 
 | Period                 | Approx. workdays | Capacity at 1.5 tasks/day |
 | ---------------------- | ---------------: | ------------------------: |

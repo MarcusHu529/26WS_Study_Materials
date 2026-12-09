@@ -182,14 +182,90 @@ Using 8 output channels allows the network to learn *8 distinct filters in paral
 - *Multiple feature maps:* Each filter produces its own feature map, preserving information about where its detected patterns occur.
 - *Pooling*: Reduces spatial resolution, not the number of feature channels. It trades some spatial detail for computational efficiency.
 ### 4. Calculate the output dimensions
-*Output-size formula*$$H_{\text{out}} = \left\lfloor \frac{H_{\text{in}}+2P-K}{S} \right\rfloor+1$$
-Where:
-- $H_{\text{in}}$: input height
-- $P$: padding
-- $K$: kernel size
-- $S$: stride
-Suppose we use:
-- Input height: 28
-- Padding: 1
-- Kernel size: 3
-- Stride: 1
+###### Core idea
+When passing an image through a CNN (Convolutional Neural Network), each layer transforms the input tensor's dimensions.
+We need to calculate the output dimensions after each layer to:
+- Understand how the image's spatial resolution changes.
+- Determine the input size required by the next layer.
+- Calculate the correct number of input features for a Linear layer.
+For a PyTorch image tensor, the shape is:$$(B,C,H,W)$$
+
+| Symbol | Meaning                       |
+| ------ | ----------------------------- |
+| $B$    | Batch size (number of images) |
+| $C$    | Number of channels            |
+| $H$    | Height                        |
+| $W$    | Width                         |
+For example, `(64, 1, 28, 28)` means 64 grayscale images, each with a resolution of 28 × 28.
+###### Convolutional layer
+$$\boxed{ O=\left\lfloor \frac{I+2P-D(K-1)-1}{S}+1 \right\rfloor }$$
+
+| Symbol                  | Meaning                           |
+| ----------------------- | --------------------------------- |
+| $I$                     | Input dimension (height or width) |
+| $O$                     | Output dimension                  |
+| $K$                     | Kernel size                       |
+| $P$                     | Padding                           |
+| $S$                     | Stride                            |
+| $D$                     | Dilation (normally 1)             |
+| $\lfloor \cdot \rfloor$ | Round down to the nearest integer |
+For the usual case where dilation is 1:$$O=\left\lfloor\frac{I+2P-K}{S}\right\rfloor+1$$
+**Important:** The output channel count is determined by `out_channels`, not by the output dimension formula.
+```
+Conv2d(
+    in_channels=1,
+    out_channels=8,
+    kernel_size=3,
+    stride=1,
+    padding=1
+)
+```
+Input:$$(1,28,28)$$
+Calculate the output height:$$O=\frac{28+2(1)-3}{1}+1=28$$
+The output channels are 8.$$\boxed{(1,28,28)\rightarrow(8,28,28)}$$
+*Why does padding preserve the dimensions here?*
+The 3 × 3 kernel needs a one-pixel border to cover the image boundaries. Padding of 1 adds that border, allowing the output to retain the original spatial dimensions when stride is 1.
+###### MaxPool2d
+Max pooling reduces spatial dimensions by selecting the maximum value within each local window.
+`MaxPool2d(kernel_size=2, stride=2)`
+Using the same output formula, with no padding and dilation 1:$$O=\left\lfloor\frac{I-K}{S}\right\rfloor+1$$
+For an input dimension of 28:$$O=\frac{28-2}{2}+1=14$$
+Pooling does not change the number of channels.$$\boxed{(8,28,28)\rightarrow(8,14,14)}$$
+**Intuition:** Each 2 × 2 region becomes one output value. With stride 2, the pooling windows move two pixels at a time, halving the spatial dimensions.
+###### ReLU
+`ReLU()`
+ReLU applies the element-wise operation:$$f(x)=\max(0,x)$$It changes *negative values to zero and preserves positive values*.
+It does not change tensor dimensions.$$(B,C,H,W)\rightarrow(B,C,H,W)$$
+###### Flatten
+Flatten converts a multi-dimensional feature map into a one-dimensional feature vector for a Linear layer.
+`Flatten()`
+The number of features per image is:$$N=C\times H\times W$$
+Example:$$N=16\times7\times7=784$$
+Therefore:$$(B,16,7,7)\rightarrow(B,784)$$
+The batch dimension remains unchanged.
+###### Linear layer
+A Linear layer transforms the input feature vector into an output vector.
+`Linear(in_features=784, out_features=1)`
+The output shape is:$$(B,784)\rightarrow(B,1)$$
+Here, one output is sufficient because this exercise uses binary classification:
+- 1: target digit (7).
+- 0: any other digit.
+The output is a raw logit, not a probability.
+##### Complete Architecture
+|Layer|Output shape|
+|---|---|
+|Input|`(64, 1, 28, 28)`|
+|Conv2D 1|`(64, 8, 28, 28)`|
+|MaxPool 1|`(64, 8, 14, 14)`|
+|ReLU 1|`(64, 8, 14, 14)`|
+|Conv2D 2|`(64, 16, 14, 14)`|
+|MaxPool 2|`(64, 16, 7, 7)`|
+|ReLU 2|`(64, 16, 7, 7)`|
+|Flatten|`(64, 784)`|
+|Linear|`(64, 1)`|
+##### Common mistakes
+1. *Confusing channels with spatial dimensions:* `out_channels=16` means 16 feature maps, not a 16 × 16 image.
+2. *Assuming convolution always reduces image dimensions:* padding and stride determine the spatial output size.
+3. *Thinking ReLU changes dimensions:* it only changes values.
+4. *Forgetting channels when flattening:* use $C\times H\times W$, not just $H\times W$.
+5. *Forgetting the batch dimension:* Flatten normally preserves it.
