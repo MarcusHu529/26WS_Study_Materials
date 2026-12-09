@@ -62,7 +62,7 @@ Add tasks with `- [ ] Task`.
 - [ ] Tutorial 4
 - [ ] Tutorial 5
 - [x] Local Search
-- [ ] Tabu Search
+- [x] Tabu Search
 - [ ] EA
 - [ ] APS I
 	- [ ] Part 1
@@ -102,8 +102,8 @@ Add tasks with `- [ ] Task`.
 | Sun, 6 Dec  | ML: Exercise 5a ✅                     | German ✅                       | Break   |
 | Mon, 7 Dec  | Break                                 | ML: Exercise 5b ✅              | German✅ |
 | Tue, 8 Dec  | ML: Exercise 5c ✅                     | Break                          | German✅ |
-| Wed, 9 Dec  | CV & ML: Attention and transformers ✅ | CV: Exercise 4 1/2             | German  |
-| Thu, 10 Dec | CV: Exercise 4 1/2                    | APSS: Tabu Search              | German  |
+| Wed, 9 Dec  | CV & ML: Attention and transformers ✅ | APSS: Tabu Search ✅            | German  |
+| Thu, 10 Dec | CV: Exercise 4 1/2                    | CV: Exercise 4 1/2             | German  |
 | Fri, 11 Dec | APSS: Tutorial 3                      | Distributed Transactions       | German  |
 | Sat, 12 Dec | Classification of digital images      | Segmentation of digital images | German  |
 | Sun, 13 Dec | DV: Exercise 3                        |                                | German  |
@@ -113,9 +113,9 @@ Add tasks with `- [ ] Task`.
 | Thu, 17 Dec |                                       |                                | German  |
 | Fri, 18 Dec |                                       |                                | German  |
 | Sat, 19 Dec |                                       |                                | German  |
-|             |                                       |                                | German  |
+| Sun, 20 Dec | Break                                 | Break                          | German  |
 
 | Period                 | Approx. workdays | Capacity at 1.5 tasks/day |
 | ---------------------- | ---------------: | ------------------------: |
-| Dec 6th - End of break |               27 |                  42 tasks |
+| Dec 9th - End of break |               24 |                  36 tasks |
 

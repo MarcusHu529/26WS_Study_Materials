@@ -4,25 +4,37 @@
     "type": "split",
     "children": [
       {
-        "id": "9fd87655a2f5ea2f",
+        "id": "0d1280cc0687d9b8",
         "type": "tabs",
         "children": [
           {
-            "id": "3230e174d0edc143",
+            "id": "0e58fd0b04e40b91",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "TUD 26WS/Advanced Problem Solving and Search/Lectures/03 - Tabu Search/APSS_Lecture4.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "APSS_Lecture4"
+            }
+          },
+          {
+            "id": "aff5b052f08ca5eb",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "TUD 26WS/Machine Learning/Lectures/05 - Supervised - Attention and Transformers/Attention and Transformers Notes.md",
+                "file": "TUD 26WS/Advanced Problem Solving and Search/Lectures/03 - Tabu Search/Tabu Search Notes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Attention and Transformers Notes"
+              "title": "Tabu Search Notes"
             }
           },
           {
-            "id": "dd77d5f9545f45c1",
+            "id": "f543170a0131df25",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -35,7 +47,8 @@
               "title": "To-do list"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -202,12 +215,17 @@
       "local-dictation:Speech Kit — start dictation": false
     }
   },
-  "active": "3230e174d0edc143",
+  "active": "f543170a0131df25",
   "lastOpenFiles": [
+    "TUD 26WS/Advanced Problem Solving and Search/Lectures/03 - Tabu Search/Tabu Search Notes.md",
+    "TUD 26WS/Advanced Problem Solving and Search/Lectures/03 - Tabu Search/APSS_Lecture4.pdf",
+    "Pasted image 20261209214649.png",
+    "Pasted image 20261209214613.png",
     "To-do list.md",
-    "TUD 26WS/Machine Learning/Lectures/05 - Supervised - Attention and Transformers/Attention and Transformers Notes.md",
-    "TUD 26WS/Computer Vision/Exercises/04 - Logistic  Regression/CV_Ex_4.pdf",
+    "TUD 26WS/Machine Learning/Lectures/05 - Supervised - Attention and Transformers/Attention and Transformers — Machine Learning.md",
+    "TUD 26WS/Computer Vision/Lectures/03 - Machine Learning for Computer Vision/Attention and Transformers — Computer Vision.md",
     "TUD 26WS/Machine Learning/Lectures/05 - Supervised - Attention and Transformers/ML Attention and transformers.pdf",
+    "TUD 26WS/Computer Vision/Exercises/04 - Logistic  Regression/CV_Ex_4.pdf",
     "TUD 26WS/Machine Learning/Exercises/05 - Deep Learning/05.pdf",
     "TUD 26WS/Machine Learning/Exercises/05 - Deep Learning/ML Exercise 5.md",
     "TUD 26WS/Data Visualization/Exercises/03 - Networks/DataVis-CW-A3.pdf",
@@ -223,7 +241,6 @@
     "TUD 26WS/Computer Vision/Exercises/02 - Convolution and Image Filters/Convolution and Image Filters - Exercise 02.pdf",
     "TUD 26WS/Machine Learning/Machine Learning Overview.md",
     "TUD 26WS/Data Visualization/Exercises/03 - Networks",
-    "TUD 26WS/Machine Learning/Lectures/04 - Supervised - Deep Learning/ML Deep Learning.pdf",
     "TUD 26WS/Machine Learning/Lectures/02 - Supervised - Binary Decision Trees/Binary Decision Trees.md",
     "TUD 26WS/Machine Learning/Exercises/03 - Binary Decision Trees/Notes.md",
     "TUD 26WS/Deutsch A1.1/Study Materials/Lecture Notes.md",
@@ -240,15 +257,11 @@
     "TUD 26WS/Distributed Systems/Lectures/02 - Communication/Communication Notes.md",
     "Screenshots/Pasted image 20261203210450.png",
     "Screenshots/Pasted image 20261203210441.png",
-    "Screenshots/Pasted image 20261017141850.png",
-    "Screenshots/Pasted image 20261017141921.png",
     "TUD 26WS/Computer Vision/Lectures/02 - Operators on Digital Images/Operators.md",
     "TUD 26WS/Computer Vision/Exercises/03 - Bilateral Filters and Harris Corner Detection/Bilateral Filters and Harris Corner Detection Exercise Notes.md",
     "TUD 26WS/Computer Vision/Exercises/01 - Point Operators and Histogram Equalization/Point Operators Exercise Notes.md",
     "TUD 26WS/Computer Vision/Exercises/02 - Convolution and Image Filters/CV 02 — C++ & OpenCV Programming Notes.md",
     "TUD 26WS/Distributed Systems/Lectures/00 - Foundations/Seminar Exercise Notes.md",
-    "TUD 26WS/Computer Vision/Lectures/01 - Linear and Integer Optimization/Linear Programming.md",
-    "TUD 26WS/Distributed Systems/Lectures/00 - Foundations/Fundations of Distributed Systems.md",
     "未命名.canvas",
     "未命名 1.canvas"
   ]
