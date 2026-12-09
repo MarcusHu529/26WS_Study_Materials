@@ -378,3 +378,168 @@
 - [ ] 我能读写并听辨 0–100 的常见数字。
 - [ ] 我能用 `sein-` 和 `ihr-` 说出简单的家庭关系。
 - [ ] 我能写出一段包含职业、语言和家庭信息的简短介绍。
+
+
+# Kapitel 3 — Im Café und in der Stadt
+
+> **本章目标：** 能在咖啡馆礼貌点单；能表达“想要／想做什么”；能在城市中寻找合适的地点；开始正确使用宾格中的不定冠词。
+
+## 1. Im Café: etwas bestellen（在咖啡馆点单）
+
+### 基本对话
+
+| 服务员 | 顾客 |
+| --- | --- |
+| Was nehmen Sie?（您要点什么？） | Ich nehme eine Suppe. |
+| Und was nehmen Sie?（那您还要什么？） | Ich nehme einen Kaffee mit Zucker. |
+| Was möchten Sie?（您想要什么？） | Ich möchte ein Wasser, bitte. |
+
+`nehmen` 在点餐时很常用，意思是“要、点”。`möchten` 更礼貌，意思是“想要”。
+
+### 本章食物与饮料
+
+| 名词（主格） | 宾格中说“我要……” | 中文 |
+| --- | --- | --- |
+| die Suppe | Ich nehme **eine Suppe**. | 汤 |
+| der Kaffee | Ich nehme **einen Kaffee**. | 咖啡 |
+| der Orangensaft | Ich nehme **einen Orangensaft**. | 橙汁 |
+| das Wasser | Ich nehme **ein Wasser**. | 水 |
+| der Tee | Ich nehme **einen Tee**. | 茶 |
+| das Brötchen | Ich nehme **ein Brötchen** mit Käse. | 小面包 |
+| das Stück Kuchen | Ich nehme **ein Stück Kuchen**. | 一块蛋糕 |
+| das Bier | Ich nehme **ein Bier**. | 啤酒 |
+| die Cola | Ich nehme **eine Cola**. | 可乐 |
+
+更多高频词：`der Zucker`（糖）、`der Käse`（奶酪）。`mit + Dativ`（如 *mit Zucker*, *mit Käse*）先把它当作固定搭配记；格的系统规则以后会专门学习。
+
+## 2. 不定冠词：主格与宾格（ein-）
+
+第一、二章中常见的是主格，如 *Das ist **ein** Hotel.*。当名词是动词的直接对象时，常用**宾格**：*Ich suche **ein** Hotel.*
+
+| 名词词性 | 主格：这是…… | 宾格：我找／要…… | 例句 |
+| --- | --- | --- | --- |
+| 阳性 `der` | ein | **einen** | Ich nehme **einen** Kaffee. |
+| 阴性 `die` | eine | **eine** | Ich nehme **eine** Suppe. |
+| 中性 `das` | ein | **ein** | Ich suche **ein** Kino. |
+| 复数 `die` | — | — | Ich kaufe Bücher. |
+
+**本章最重要的变化：只有阳性单数的 `ein` 在宾格变成 `einen`。**
+
+- *der Tee → Ich nehme **einen** Tee.*
+- *die Cola → Ich nehme **eine** Cola.*
+- *das Bier → Ich nehme **ein** Bier.*
+
+同一原则也会出现在以后学到的 `der → den`、`mein → meinen` 等形式中。
+
+## 3. `möchten`：礼貌表达愿望
+
+`möchten` 用来礼貌地说“想要／想做”。句子中它是变位动词；如果还有另一个动词，另一个动词的不定式放在**句末**。
+
+| 人称 | möchten |
+| --- | --- |
+| ich | möchte |
+| du | möchtest |
+| er / sie / es | möchte |
+| wir | möchten |
+| ihr | möchtet |
+| sie / Sie | möchten |
+
+### 句型
+
+- Ich **möchte** einen Kaffee **trinken**.
+- Peter **möchte** auch einen Kaffee **trinken**.
+- Die Kinder **möchten** eine Cola **trinken**.
+- Ich **möchte** ins Museum **gehen**.
+
+### 问句
+
+- Was **möchtest** du **essen**?
+- **Möchten** Sie einen Kaffee **trinken**?
+- **Möchte** Peter auch einen Kaffee **trinken**?
+- **Möchtet** ihr etwas **essen**?
+- **Möchtest** du ein Stück Kuchen?
+
+最后一句没有第二个动词，因此宾语直接接在 `möchtest` 后面。`Was` 问句中，`was` 在第 1 位、变位动词仍在第 2 位。
+
+## 4. In der Stadt（在城市里）
+
+### 地点词汇：词性与常见用途
+
+| 名词 | 中文 | 常见目的 |
+| --- | --- | --- |
+| das Hotel | 酒店 | übernachten（过夜） |
+| der Parkplatz | 停车场 | das Auto parken |
+| das Kino | 电影院 | einen Film sehen |
+| das Café | 咖啡馆 | einen Kaffee trinken |
+| das Restaurant | 餐厅 | eine Suppe essen |
+| die Bank | 银行 | Geld abheben（取钱） |
+| die Apotheke | 药店 | Medikamente kaufen |
+| der Supermarkt | 超市 | Wasser / Lebensmittel kaufen |
+| die Touristeninformation | 游客信息中心 | Informationen über die Stadt bekommen |
+
+### `suchen`：找……
+
+`suchen` 后面接宾格，因此练习中的冠词正好复习 `einen/eine/ein`：
+
+- Susanne sucht **ein Kino**.
+- Paul sucht **eine Apotheke**.
+- Emma sucht **ein Restaurant**.
+- Leonie sucht **ein Café**.
+- Michael sucht **ein Hotel**.
+- Sina sucht **einen Parkplatz**.
+- Birgit sucht **eine Bank**.
+- Oskar sucht **eine Touristeninformation**.
+- Jan sucht **einen Supermarkt**.
+
+注意：*ein Restaurant / ein Hotel / ein Kino* 都是中性；*einen Parkplatz / einen Supermarkt* 是阳性。
+
+## 5. Treffen auf der Straße（街头相遇）
+
+### 句子与新表达
+
+| 句子 | 要点 |
+| --- | --- |
+| Andreas besucht **eine Konferenz** in Frankfurt. | `die Konferenz` 阴性；`besuchen + Akk.` |
+| Er präsentiert **ein Projekt**. | `das Projekt` 中性；`präsentieren + Akk.` |
+| Er hat **einen Sohn**. | `der Sohn` 阳性，所以宾格 `einen` |
+| Er möchte gern **ins Museum gehen**. | `ins = in das`；表示“去进某处”，用方向表达 |
+| Sein Lieblingsmaler ist Claude Monet. | `der Lieblingsmaler`；`sein` 表“他的” |
+| Petra war noch nie in Basel. | `war` 是 `sein` 的过去式；`noch nie` = 从未 |
+| Sie arbeitet als Datenanalystin. | 职业前常不加冠词 |
+| Sie ist Single. | Single = 单身 |
+
+### 需要一起记的名词
+
+- die Konferenz, die Konferenzen — 会议
+- das Projekt, die Projekte — 项目
+- der Sohn, die Söhne — 儿子
+- das Museum, die Museen — 博物馆
+- der Lieblingsmaler, die Lieblingsmaler — 最喜欢的画家
+- die Datenanalystin, die Datenanalystinnen — 女数据分析师
+
+`ins Museum gehen` 与 *im Museum sein* 不同：`ins` 表示移动的目的地（走进博物馆），`im` 表示已经在里面。这一章先掌握固定表达 *ins Museum gehen*。
+
+## 6. 本章易错点与自查
+
+- *Ich nehme **einen** Kaffee*，因为 `Kaffee` 是阳性；不是 `ein Kaffee`。
+- *Ich suche **ein** Hotel*，因为 `Hotel` 是中性；不是 `einen Hotel`。
+- *Ich möchte einen Kaffee **trinken***：`trinken` 放在句尾。
+- *Möchten Sie …?*：是／否问句把变位动词放在第 1 位。
+- *Was möchtest du essen?*：`was` 在第 1 位，`möchtest` 在第 2 位。
+- `Restaurant`, `Café`, `Kino`, `Hotel` 都是中性；`Bank`, `Apotheke`, `Touristeninformation` 都是阴性。
+- *ein Stück Kuchen*：冠词配 `Stück`（中性），不是配 `Kuchen`（阳性）。
+- *Ich möchte gern …* 与 *Ich möchte … gern* 都能表达“我很想……”。
+
+## 7. 一分钟口头复习
+
+在不看笔记的情况下说一段小对话：先在咖啡馆点一杯饮料和一种食物，再说你想去城市里的哪个地方。
+
+**示范：** *Guten Tag. Ich möchte einen Kaffee und ein Stück Kuchen, bitte. Danach möchte ich ins Museum gehen. Ich suche ein Museum in der Stadt.*
+
+## 8. 本章掌握标准
+
+- [ ] 我能在咖啡馆用 *Ich nehme …* 或 *Ich möchte …, bitte* 点单。
+- [ ] 我能根据名词词性正确选 `einen / eine / ein`。
+- [ ] 我能正确变位 `möchten`，并把第二个动词放在句末。
+- [ ] 我能说出至少六个城市地点及其用途。
+- [ ] 我能用 *Ich suche …* 和 *Ich möchte ins Museum gehen* 造句。
