@@ -13,10 +13,9 @@ Add tasks with `- [ ] Task`.
 - [x] Exercise 3
 	- [x] 1/2
 	- [x] 1/2
-	- [ ] Need to understand Harris and match filter code (review session)
-- [ ] Exercise 4
-	- [ ] 1/2
-	- [ ] 1/2
+- [x] Exercise 4
+	- [x] 1/2
+	- [x] 1/2
 - [ ] Exercise 5
 	- [ ] 1/2
 	- [ ] 1/2
@@ -38,10 +37,10 @@ Add tasks with `- [ ] Task`.
 - [x] Exercise 4
 	- [x] 1/2
 	- [x] 1/2
-- [ ] Exercise 5
+- [x] Exercise 5
 	- [x] a
 	- [x] b
-	- [ ] c
+	- [x] c
 - [ ] Exercise 6
 	- [ ] 1/2
 	- [ ] 1/2
@@ -81,7 +80,6 @@ Add tasks with `- [ ] Task`.
 - [x] Seminar Practice Quiz - Foundations
 	- [x] 1/2
 	- [x] 1/2
-	- [ ] Need to ask some questions (No need to go back recently)
 - [ ] Seminar Practice Quiz - Distributed System Architectures
 ### Data Visualization
 - [x] Perception and cognition
@@ -93,6 +91,10 @@ Add tasks with `- [ ] Task`.
 - [ ] Exercise 3
 ### German
 - [ ] 10 mins Everyday
+#### Review
+- [ ] CV Exercise 3 Harris and match filter code
+- [ ] CV Exercise 4
+- [ ] DS Seminar 1
 
 | Day         | Task 1                                | Task 2                         | Task 3  |
 | ----------- | ------------------------------------- | ------------------------------ | ------- |
@@ -102,8 +104,8 @@ Add tasks with `- [ ] Task`.
 | Sun, 6 Dec  | ML: Exercise 5a ✅                     | German ✅                       | Break   |
 | Mon, 7 Dec  | Break                                 | ML: Exercise 5b ✅              | German✅ |
 | Tue, 8 Dec  | ML: Exercise 5c ✅                     | Break                          | German✅ |
-| Wed, 9 Dec  | CV & ML: Attention and transformers ✅ | APSS: Tabu Search ✅            | German  |
-| Thu, 10 Dec | CV: Exercise 4 1/2                    | CV: Exercise 4 1/2             | German  |
+| Wed, 9 Dec  | CV & ML: Attention and transformers ✅ | APSS: Tabu Search ✅            | German✅ |
+| Thu, 10 Dec | CV: Exercise 4 1/2 ✅                  | CV: Exercise 4 1/2 ✅           | German✅ |
 | Fri, 11 Dec | APSS: Tutorial 3                      | Distributed Transactions       | German  |
 | Sat, 12 Dec | Classification of digital images      | Segmentation of digital images | German  |
 | Sun, 13 Dec | DV: Exercise 3                        |                                | German  |

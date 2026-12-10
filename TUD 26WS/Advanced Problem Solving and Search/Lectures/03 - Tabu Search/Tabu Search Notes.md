@@ -233,3 +233,49 @@ If a TSP has 8 cities, how many possible two-city swaps are there?$$\binom{n}{2}
 |Recency $M$|Last flip iteration for each variable|Last swap iteration for each city pair|
 |Frequency $H$|Number of flips per variable|Number of swaps per city pair|
 For TSP, the lecture represents these memories using **upper triangular matrices**. This avoids storing both $(i,j)$ and $(j,i)$, since they represent the same swap.
+### 1. TSP Memory update
+Apply recency and frequency memory to TSP:
+- **Recency memory:** records when a particular city pair was last swapped.
+- **Frequency memory:** records how often that pair was swapped within the memory horizon.
+### 2. A specific TSP implementation
+The lecture introduces a particular implementation based on **2-interchange moves** (Knox, 1994).
+- A tour is considered tabu if **both added edges of the interchange are on the tabu list**.
+- This differs from simply marking the swapped city pair as tabu.
+- A 2-interchange removes two edges and adds two new edges. The implementation records the added edges as tabu. A candidate tour is considered tabu when **both of its added edges are on the tabu list**.
+**Exact mechanism**
+1. Perform a 2-interchange.
+2. Add the two newly created edges to the tabu list.
+3. Ignore the deleted edges when updating the list.
+4. A candidate tour is tabu if **both of its added edges are already on the tabu list**.
+The tabu list has a fixed size. When it is full, the oldest entry is replaced.
+
+The lecture also introduces an aspiration list:
+- Initially, aspiration values are set to large values.
+- A candidate can override its tabu status if both added edges pass the aspiration test.
+- The candidate tour's length must be better than both corresponding aspiration values.
+## 8. Simulated Annealing vs. Tabu Search
+| Dimension        | Simulated Annealing                   | Tabu Search                                          |
+| ---------------- | ------------------------------------- | ---------------------------------------------------- |
+| Escape mechanism | Probabilistically accepts worse moves | Deterministically accepts worse moves when necessary |
+| Determinism      | Stochastic                            | Deterministic                                        |
+| Memory           | No explicit search memory             | Tabu list and optional frequency memory              |
+| Uphill moves     | Possible at any time                  | Used when no improving admissible move exists        |
+Both algorithms:
+- Work with complete solutions.
+- Can be stopped at any iteration and return a feasible solution.
+- Require parameter tuning.
+- Do not guarantee finding the global optimum.
+#### Computation comparison
+|Algorithm|Evaluation calls per iteration|
+|---|---|
+|SA|$O(1)$|
+|Tabu Search|$O(\|N(x)\|)$|
+For example, in TSP with 1,000 cities:$$|N(x)|=\binom{1000}{2}=499,500$$Tabu Search may therefore evaluate approximately 500,000 candidate tours in one iteration, while SA evaluates just one.
+
+| Aspect             | Simulated Annealing       | Tabu Search                          |
+| ------------------ | ------------------------- | ------------------------------------ |
+| Move selection     | Random neighbor           | Best admissible neighbor             |
+| Worse moves        | Probabilistically         | When necessary, deterministically    |
+| Memory             | No explicit search memory | Tabu list; optional frequency memory |
+| Nature             | Stochastic                | Deterministic, given tie-breaking    |
+| Cost per iteration | $O(1)$ evaluations        | $O(\|N(x)\|)$ evaluations            |
