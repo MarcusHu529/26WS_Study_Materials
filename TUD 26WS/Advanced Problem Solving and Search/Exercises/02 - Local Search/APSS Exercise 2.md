@@ -1,4 +1,5 @@
 ## Problem 1
+![[Pasted image 20261122134117.png]]
 ### a) Representing a solution
 Simulated Annealing (SA) works with a candiate solution and repeatedly modifies it.
 This can represent the candiate solution: $$s=(v_0,v_1,\ldots,v_k)$$

@@ -8,6 +8,9 @@ Add tasks with `- [ ] Task`.
 	- [x] Attention and transformers 
 - [ ] Classification of digital images
 - [ ] Segmentation of digital images
+- [ ] Object Recognition
+- [ ] Algorithm for Single Object Recognition
+- [ ] Object Tracking
 - [x] Exercise 1
 - [x] Exercise 2
 - [x] Exercise 3
@@ -20,6 +23,9 @@ Add tasks with `- [ ] Task`.
 	- [ ] 1/2
 	- [ ] 1/2
 - [ ] Exercise 6
+	- [ ] 1/2
+	- [ ] 1/2
+- [ ] Exercise 7
 	- [ ] 1/2
 	- [ ] 1/2
 - [ ] 20h Project
@@ -50,6 +56,9 @@ Add tasks with `- [ ] Task`.
 - [ ] Exercise 8
 	- [ ] 1/2
 	- [ ] 1/2
+- [ ] Exercise 9
+	- [ ] 1/2
+	- [ ] 1/2
 - [ ] 20h Project
 ### Advanced Problem Solving and Search
 - [x] Review traditional search
@@ -60,6 +69,7 @@ Add tasks with `- [ ] Task`.
 - [ ] Tutorial 3
 - [ ] Tutorial 4
 - [ ] Tutorial 5
+- [ ] Tutorial 6
 - [x] Local Search
 - [x] Tabu Search
 - [ ] EA
@@ -84,11 +94,13 @@ Add tasks with `- [ ] Task`.
 ### Data Visualization
 - [x] Perception and cognition
 - [x] Mapping to Visual variables
-- [x] Exercise 1
-- [x] Exercise 2
+- [ ] Visualizing Elevation Data
+- [x] Exercise 1 Dear Data
+- [x] Exercise 2 Multivariate
 	- [x] 1/2
 	- [x] 1/2
-- [ ] Exercise 3
+- [ ] Exercise 3 Networks
+- [ ] Exercise 4 Visualizing Elevation Data
 ### German
 - [ ] 10 mins Everyday
 #### Review
@@ -106,9 +118,9 @@ Add tasks with `- [ ] Task`.
 | Tue, 8 Dec  | ML: Exercise 5c ✅                     | Break                          | German✅ |
 | Wed, 9 Dec  | CV & ML: Attention and transformers ✅ | APSS: Tabu Search ✅            | German✅ |
 | Thu, 10 Dec | CV: Exercise 4 1/2 ✅                  | CV: Exercise 4 1/2 ✅           | German✅ |
-| Fri, 11 Dec | APSS: Tutorial 3                      | Distributed Transactions       | German  |
+| Fri, 11 Dec | APSS: Tutorial 3                      | Break                          | German  |
 | Sat, 12 Dec | Classification of digital images      | Segmentation of digital images | German  |
-| Sun, 13 Dec | DV: Exercise 3                        |                                | German  |
+| Sun, 13 Dec | DV: Exercise 3                        | Distributed Transactions       | German  |
 | Mon,14 Dec  |                                       |                                | German  |
 | Tue, 15 Dec |                                       |                                | German  |
 | Wed,16 Dec  |                                       |                                | German  |
@@ -117,7 +129,7 @@ Add tasks with `- [ ] Task`.
 | Sat, 19 Dec |                                       |                                | German  |
 | Sun, 20 Dec | Break                                 | Break                          | German  |
 
-| Period                 | Approx. workdays | Capacity at 1.5 tasks/day |
-| ---------------------- | ---------------: | ------------------------: |
-| Dec 9th - End of break |               24 |                  36 tasks |
+| Days | Estimated tasks to complete | Tasks Remaining |
+| ---- | --------------------------: | --------------: |
+| 22   |                    33 Tasks |        29 tasks |
 

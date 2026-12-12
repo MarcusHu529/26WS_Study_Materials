@@ -1,0 +1,14 @@
+# Obsidian ephemeral workspace & cache
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+
+# Unused/heavy plugin binaries & large static dictionaries
+.obsidian/plugins/local-dictation/
+.obsidian/plugins/*/bin/
+.obsidian/plugins/obsidian-linter/default-misspellings.md
+
+# Temporary render/build folders & OS junk
+**/tmp/
+.DS_Store
+Thumbs.db
