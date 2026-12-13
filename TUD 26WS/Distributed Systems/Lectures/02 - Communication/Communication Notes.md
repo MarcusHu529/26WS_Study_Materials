@@ -325,7 +325,7 @@ This means asynchronous RPC can be up to five times faster under the assumptions
 | ------------- | --------------------------------- |
 | $t_s \gg t_a$ | High — communication dominates    |
 | $t_s \ll t_a$ | Low — server processing dominates |
-| $k$ calls     | Maximum improvement is \(k\)-fold |
+| $k$ calls     | Maximum improvement is $k$-fold |
 *Understanding*: Asynchronous RPC is particularly beneficial in high-latency networks, such as WANs, because the client can issue multiple requests without waiting for each response. This allows communication delays to overlap and reduces the overall execution time.
 ## 10. Java RMI (Remote Method Invocation)
 An RPC mechanism adapted to Java's object-oriented programming model.
