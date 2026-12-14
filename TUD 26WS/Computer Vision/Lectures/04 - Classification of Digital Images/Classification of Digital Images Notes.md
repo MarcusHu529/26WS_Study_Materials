@@ -130,3 +130,48 @@ Suppose: $V = \{v_1, v_2\}$, $c_{v_1} = -2$, $c_{v_2} = -2$, $c'_{\{v_1, v_2\}} 
 | $(0, 1)$                      | $(v_1, v_2), (v_1, t)$ | $5 + 2 = 7$  | $+3$ | $3 + 4 = 7$   |
 | $(1, 1)$                      | none                   | $0$          | $-4$ | $-4 + 4 = 0$  |
 The minimum $st$-cut has capacity $0$ and immediately recovers the global optimum $y^* = (1, 1)$—completely bypassing the local-search trap.
+## 4. Flux, Symmetric Networks & the Maximum st-Flow Problem
+### 1. Intuition & Motivation
+Think of a directed netwokr as a system of water pipes connecting a source $s$ (water reservoir) to a sink $t$ (drain), where each pipe $e$ has a maximum throughput capacity $\gamma_e$.
+- An $st$-flow assigns a flow rate $f_e$ to every pipe such that:
+    1. No pipe exceeds its capacity ($0 \le f_e \le \gamma_e$).
+    2. Water is neither created nor destroyed at any intermediate junction $v \notin \{s, t\}$ (**flow conservation**: water flowing _in_ equals water flowing _out_).
+- The Maximum $st$-Flow Problem asks: _What is the maximum net amount of water we can push from $s$ to $t$?_
+Why do we care about water pipes when we actually want a **Minimum $st$-Cut**? Because the maximum amount of water you can push from $s$ to $t$ is bottlenecked by the narrowest set of pipes separating $s$ from $t$—which turns out to be the exact minimum $st$-cut. To prove that cleanly later, Prof. Andres first introduces a compact notation for **flux** across any subset of nodes $U \subseteq V$.
+**Technical Note:** Throughout this excursus, capacities and flows are restricted to natural numbers ($\gamma, f \in \mathbb{N}_0^E$) rather than real numbers $(\mathbb{R}_0^+)^E$. This guarantees that the Ford-Fulkerson algorithm terminates.
+### 2. Formal Definitions: Cut-Edge Shorthand & Flux
+##### Directed Edge Set Between Subsets
+For any directed graph $(V, E)$ and any two subsets $U \subseteq V$ and $W \subseteq V$, define:$$UW := \{uw \in E \mid u \in U \wedge w \in W\}$$This is the set of all directed edges starting in $U$ and ending in $W$. (Using $U^c := V \setminus U$ for the complement of $U$, $UU^c$ is the set of all edges leaving $U$, and $U^cU$ is the set of all edges entering** $U$.)
+##### Definition 1 — Outflux, Influx, and Flux
+For any directed graph $(V, E)$ and any $f \in \mathbb{N}_0^E$, define three maps $\varphi^+, \varphi^-, \varphi : 2^V \to \mathbb{Z}$ such that for every subset $U \in 2^V$:$$\varphi_U^+ = \sum_{uv \in UU^c} f_{uv} \qquad \text{(outflux of } U \text{)} \tag{12}$$$$\varphi_U^- = \sum_{vu \in U^cU} f_{vu} \qquad \text{(influx of } U \text{)} \tag{13}$$$$\varphi_U = \varphi_U^+ - \varphi_U^- \qquad \text{(net flux of } U \text{)} \tag{14}$$For a single node $u \in V$, we write $\varphi_u^+ := \varphi_{\{u\}}^+$, $\varphi_u^- := \varphi_{\{u\}}^-$, and $\varphi_u := \varphi_{\{u\}}$.
+##### Lemma 1 — Additivity of Flux:
+For any directed graph $(V, E)$, any $f \in \mathbb{N}_0^E$, and any subset $U \subseteq V$:$$\varphi_U = \sum_{u \in U} \varphi_u \tag{15}$$
+#### Proof Walkthrough (Slide 14)
+Intuitively, if you sum the net flux of every individual node inside $U$, any edge $uu' \in UU$ that starts _and_ ends inside $U$ is counted once as outflux (for $u$) and once as influx (for $u'$), so **all internal edges cancel out**, leaving only edges crossing the boundary of $U$.
+
+Formally, splitting $UV = UU^c \cup UU$ and $VU = U^cU \cup UU$:$$\begin{aligned} \varphi_U &= \sum_{uv \in UU^c} f_{uv} - \sum_{vu \in U^cU} f_{vu} \\ &= \left(\sum_{uv \in UV} f_{uv} - \sum_{uu' \in UU} f_{uu'}\right) - \left(\sum_{vu \in VU} f_{vu} - \sum_{u'u \in UU} f_{u'u}\right) \\ &= \sum_{uv \in UV} f_{uv} - \sum_{vu \in VU} f_{vu} \\ &= \sum_{u \in U} \left( \sum_{vw \in \{u\}\{u\}^c} f_{vw} - \sum_{vw \in \{u\}^c\{u\}} f_{vw} \right) = \sum_{u \in U} \varphi_u \end{aligned}$$(Note: In the second-to-last line, any self-loop $uu$ would also cancel out between the two sums.)
+### 3. Formal Definitions: Symmetric Networks & Maximum $st$-Flow
+##### Definition 2 — Network:
+A 5-tuple $N = (V, E, s, t, \gamma)$ is called a **network** iff:
+- $(V, E)$ is a **symmetric** directed graph ($vw \in E \implies wv \in E$ for all $v, w \in V$)
+- $s, t \in V$ with $s \neq t$ (source and sink)
+- $\gamma \in \mathbb{N}_0^E$ (non-negative integer capacities)
+**Remark 1:** Requiring $(V, E)$ to be symmetric is **no restriction**, because any missing reverse edge $wv$ can simply be added with capacity $\gamma_{wv} = 0$. (Why do this? It makes defining residual capacities and reverse-edge updates much cleaner in the next section.)
+##### Definition 3 — $st$-Flow (Slide 15):
+A map $f \in \mathbb{N}_0^E$ is called an **$st$-flow** in $N = (V, E, s, t, \gamma)$ iff:
+- **Capacity constraint:** $\forall e \in E: \quad 0 \le f_e \le \gamma_e \tag{16}$
+- **Flow conservation:** $\forall v \in V \setminus \{s, t\}: \quad \varphi_v = 0 \tag{17}$
+##### Definition 4 — Maximum $st$-Flow Problem (Slide 16):
+Given a network $N = (V, E, s, t, \gamma)$, solve:$$\max_{f \in \mathbb{N}_0^E} \sum_{sv \in E} f_{sv} - \sum_{vs \in E} f_{vs} \tag{18}$$subject to:$$\forall e \in E: \quad 0 \le f_e \le \gamma_e \tag{19}$$$$\forall v \in V \setminus \{s, t\}: \quad \sum_{vw \in E} f_{vw} = \sum_{uv \in E} f_{uv} \tag{20}$$Notice that the objective function in Eq. (18) is simply $\varphi_s$—the **net flux leaving the source $s$**.
+### 4. Small Numerical Check
+In the Slide 11–13 example, we have $U = \{v_1, v_4, v_8\}$ with edge flows $f_{v_7v_8}=7$, $f_{v_3v_4}=5$, $f_{v_4v_1}=9$, $f_{v_1v_6}=3$, and $f_{v_1v_2}=2$
+##### Direct boundary calculation (Def. 1):
+- Leaving $U$ ($UU^c$): $v_1v_6$ (3) and $v_1v_2$ (2) $\implies \varphi_U^+ = 3 + 2 = 5$.
+- Entering $U$ ($U^cU$): $v_7v_8$ (7) and $v_3v_4$ (5) $\implies \varphi_U^- = 7 + 5 = 12$.
+- Notice the internal edge $v_4v_1$ (9) is ignored!
+- Net flux: $\varphi_U = 5 - 12 = -7$.
+##### Via Lemma 1 (summing individual nodes):
+- $\varphi_{v_1} = (3 + 2) - 9 = -4$
+- $\varphi_{v_4} = 9 - 5 = +4$
+- $\varphi_{v_8} = 0 - 7 = -7$
+- Sum: $\varphi_{v_1} + \varphi_{v_4} + \varphi_{v_8} = -4 + 4 + (-7) = -7 = \varphi_U$.

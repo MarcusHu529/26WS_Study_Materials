@@ -118,7 +118,7 @@ Add tasks with `- [ ] Task`.
 
 | Day         | Task 1                                         | Task 2                                       | Task 3 (Daily) | Focus                                        |
 | ----------- | ---------------------------------------------- | -------------------------------------------- | -------------- | -------------------------------------------- |
-| Sun, 13 Dec | CV: Classification of digital images (1/2)✅    | APSS: Tutorial 3                             | German         | CV classification intro + APSS practice      |
+| Sun, 13 Dec | CV: Classification of digital images (1/2)✅    | APSS: Tutorial 3✅                            | German         | CV classification intro + APSS practice      |
 | Mon, 14 Dec | CV: Classification of digital images (2/2)     | CV: Segmentation of digital images (1/2)     | German         | Wrap up CV classification + segmentation     |
 | Tue, 15 Dec | DS: Distributed Transactions                   | DV: Exercise 3 Networks                      | German         | DS theory + DV hands-on balance              |
 | Wed, 16 Dec | CV: Segmentation of digital images (2/2)       | DS: Seminar Practice Quiz - DS Architectures | German         | Wrap up CV segmentation + DS quiz            |
