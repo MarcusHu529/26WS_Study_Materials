@@ -207,3 +207,67 @@ By Lemma 2, we only need to check that $\overline{\gamma}' \ge 0$ and satisfies 
 2. **Eq. (22):** For every edge $vw$ on $p$, $\overline{\gamma}'$ decreases by $\delta$ on $vw$ and increases by $\delta$ on $wv$, so their sum is unchanged.
 3. **Eq. (23):** Every intermediate node $v_j$ on $p$ loses $\delta$ on its outgoing path edge $v_jw_j$ and gains $\delta$ on the reverse edge $v_jv_{j-1}$ pointing back to its predecessor—they cancel out, keeping the sum $0$.
 4. **Flow value increase:** At the source $s$, only the first edge $sw_0$ changes (by $-\delta$). Since $\varphi_s = \sum_{sw \in \{s\}\{s\}^c} (\gamma_{sw} - \overline{\gamma}_{sw})$, the net flux from $s$ increases to $\varphi'_s = \varphi_s + \delta$.
+## 6. Max-Flow / Min-Cut Theorem & Ford-Fulkerson
+We now connect **Maximum $st$-Flow** back to **Minimum $st$-Cut**—and therefore back to our original **Smooth Pixel Classification** problem.
+### 1. $st$-Cutsets, $st$-Cuts & Weak Duality
+##### Definition 6 — $st$-Cutset and $st$-Cut:
+Let $(V, E)$ be a directed graph with $s, t \in V$, $s \neq t$:
+- A subset of nodes $X \subseteq V$ is an **$st$-cutset** iff $s \in X$ and $t \notin X$.
+- A subset of edges $Y \subseteq E$ is an **$st$-cut** iff there exists an $st$-cutset $X$ such that $Y = XX^c = \{vw \in E \mid v \in X \wedge w \notin X\}$.
+##### Definition 7 — Minimum $st$-Cut Restated:
+With $X := \{v \in V \mid x_v = 0\}$ (so $s \in X$ and $t \notin X$), the minimum $st$-cut objective from Slide 6 is identically the sum of capacities crossing from $X$ to $X^c$:$$\sum_{vw \in E} \gamma_{vw}(1 - x_v) x_w = \sum_{vw \in XX^c} \gamma_{vw} \tag{27–29}$$
+##### Lemma 4 — Weak Duality (Slide 23):
+For _every_ network $N = (V, E, s, t, \gamma)$, _every_ $st$-flow $f$, and _every_ $st$-cutset $X \subseteq V$:$$\varphi_s \le \sum_{vw \in XX^c} \gamma_{vw} \tag{30}$$_Intuition:_ No matter how you route water from $s$ to $t$, the total flow leaving $s$ can **never exceed** the capacity of any cut separating $s$ from $t$.
+##### Proof (5 lines — worth knowing for the exam):
+$$\begin{aligned} \varphi_s &= \sum_{v \in X} \varphi_v && \text{(by flow conservation Eq. 17, since } s \in X \text{ and } t \notin X \text{)} \\ &= \varphi_X && \text{(by Lemma 1)} \\ &\le \varphi_X^+ && \text{(since } \varphi_X = \varphi_X^+ - \varphi_X^- \text{ and } \varphi_X^- \ge 0 \text{ because } f \ge 0 \text{)} \\ &= \sum_{vw \in XX^c} f_{vw} && \text{(by Definition 1, Eq. 12)} \\ &\le \sum_{vw \in XX^c} \gamma_{vw} && \text{(by capacity constraint Eq. 16)} \end{aligned}$$
+### 2. The Max-Flow / Min-Cut Theorem
+##### Theorem 1:
+For any network $N = (V, E, s, t, \gamma)$ and any $st$-flow $f$ in $N$, the following three statements are **equivalent**:
+1. There exists an $st$-cut whose capacity equals $\varphi_s$.
+2. The $st$-flow $f$ is **optimal** (a maximum $st$-flow).
+3. **No augmenting path** of $f$ exists.
+##### Moreover (How to extract the Minimum $st$-Cut!):
+If $f$ is optimal, let $S \subseteq V$ be the set of all nodes **reachable from $s$** by a directed path with strictly positive residual capacities ($\overline{\gamma}_e > 0$), including $s$ itself. Then:
+- $S$ is an $st$-cutset whose cut $SS^c$ has **minimum capacity**.
+- Setting $x_v = 0 \iff v \in S$ (and $x_v = 1$ otherwise) gives an **exact optimal solution** to the minimum $st$-cut problem.
+#### Proof Sketch
+- **$(1) \implies (2)$:** Immediate from Lemma 4 (if a flow achieves the upper bound of some cut, no flow can be larger).
+- **$(2) \implies (3)$:** Immediate from Lemma 3 (if an augmenting path existed, we could increase $\varphi_s$ by $\delta \ge 1$, contradicting optimality).
+- **$(3) \implies (1)$:** Suppose no augmenting path exists, and define $S$ as the set of nodes reachable from $s$ via edges with $\overline{\gamma}_e > 0$:
+    - Since no augmenting path exists, $t$ is not reachable, so $t \notin S$ (hence $S$ is a valid $st$-cutset).
+    - For every edge $vw \in SS^c$ leaving $S$, we must have $\overline{\gamma}_{vw} = 0$ (otherwise $w$ would also be reachable from $s$ and belong to $S$).
+    - Therefore:$$\varphi_s = \sum_{v \in S} \varphi_v = \varphi_S = \sum_{vw \in SS^c} (f_{vw} - f_{wv}) = \sum_{vw \in SS^c} (\gamma_{vw} - \overline{\gamma}_{vw}) = \sum_{vw \in SS^c} \gamma_{vw}$$
+    - Thus the cut $SS^c$ has capacity equal to $\varphi_s$, proving $(1)$ and simultaneously proving the **moreover** part.
+### 3. The Ford-Fulkerson Algorithm & Correctness
+##### Algorithm 1 — Ford and Fulkerson, 1956
+```
+Input:  Network N = (V, E, s, t, γ)
+Output: f : E → ℕ₀
+
+for all vw ∈ E:
+    γ̄_vw := γ_vw
+
+while ∃ augmenting path p = (v₀w₀, ..., v_{n-1}w_{n-1}) wrt. γ̄:
+    δ := min_{j ∈ n} γ̄_{v_j w_j}
+    for all j ∈ n:
+        γ̄_{v_j w_j} := γ̄_{v_j w_j} - δ
+        γ̄_{w_j v_j} := γ̄_{w_j v_j} + δ
+
+for all vw ∈ E:
+    f_vw := max{0, γ_vw - γ̄_vw}
+```
+##### Theorem 2 — Termination and Optimality
+Algorithm 1 terminates, and its output $f$ is a maximum $st$-flow in $N$.
+- **Why it terminates:**
+    - Because $\gamma \in \mathbb{N}_0^E$, every positive residual capacity is an integer $\ge 1$, so every augmenting path increases $\varphi_s$ by $\delta \ge 1$ (Lemma 3).
+    - By Lemma 4 (using the trivial cut $X = \{s\}$), $\varphi_s$ is upper-bounded by $\sum_{vw \in \{s\}\{s\}^c} \gamma_{vw} < \infty$.
+    - Thus, the `while` loop can run only finitely many times.
+- **Why it is optimal:**
+    - Initially $\overline{\gamma} = \gamma$ (residual capacities of the zero flow $f = 0$). By Lemma 3, $\overline{\gamma}$ remains the residual capacities of a valid $st$-flow after every iteration, so the final $f$ reconstructed via Lemma 2 is a valid $st$-flow.
+    - When the `while` loop ends, no augmenting path exists. By Theorem 1 ($(3) \implies (2)$), $f$ is a maximum $st$-flow.
+### 4. Closing the Loop: End-to-End Pipeline for Pixel Classification
+1. Formulate binary **Smooth Pixel Classification** (Eq. 2) with unary costs $c_v \in \mathbb{R}$ and non-negative pairwise penalties $c'_{\{v,w\}} \ge 0$.
+2. Construct the equivalent **Minimum $st$-Cut** network $N = (V', E', s, t, \gamma)$ (Eqs. 7–11), making it symmetric by adding zero-capacity reverse edges.
+3. Run **Ford-Fulkerson** (Algorithm 1) on $N$ to obtain the final residual capacities $\overline{\gamma}$.
+4. Find the set $S$ of all nodes reachable from $s$ using only edges with $\overline{\gamma}_e > 0$ (e.g., via BFS/DFS).
+5. Output the **exact global optimum** $y^* \in \{0,1\}^V$ by setting $y^*_v = 0$ if $v \in S$, and $y^*_v = 1$ if $v \notin S$.
