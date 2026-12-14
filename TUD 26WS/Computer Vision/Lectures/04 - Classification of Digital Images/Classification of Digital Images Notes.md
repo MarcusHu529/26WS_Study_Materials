@@ -175,3 +175,35 @@ In the Slide 11–13 example, we have $U = \{v_1, v_4, v_8\}$ with edge flows $f
 - $\varphi_{v_4} = 9 - 5 = +4$
 - $\varphi_{v_8} = 0 - 7 = -7$
 - Sum: $\varphi_{v_1} + \varphi_{v_4} + \varphi_{v_8} = -4 + 4 + (-7) = -7 = \varphi_U$.
+## 5. Residual Capacities & Augmenting Paths
+### 1. Intuition & Motivation
+**How do we push flow from $s$ to $t$ until it reaches the maximum?**
+The natural idea is to repeatedly find a path from $s$ to $t$ with leftover capacity and push more water through it.
+
+The catch: **What if an early greedy choice blocks a better path?**
+We need a way to **reroute (undo)** flow—taking back some flow already sent along an edge $vw$ and redirecting it elsewhere.
+
+Mathematically, pushing $\delta$ units of flow along the _reverse_ edge $wv$ has the exact same net effect as _canceling_ $\delta$ units of flow on the forward edge $vw$. This is captured by the **residual capacity** $\overline{\gamma}_{vw}$.
+### 2. Residual Capacities & Their Characterization
+##### Definition 5 - Residual Capacity:
+For any network $N = (V, E, s, t, \gamma)$ and any $st$-flow $f$ in $N$, define $\overline{\gamma} \in \mathbb{N}_0^E$ by:$$\forall vw \in E: \quad \overline{\gamma}_{vw} := \gamma_{vw} - f_{vw} + f_{wv} \tag{21}$$The number $\overline{\gamma}_e$ is called the **residual capacity** of edge $e$ with respect to $f$.
+#### Symbol & Mechanism Breakdown
+Looking at $\overline{\gamma}_{vw} = (\gamma_{vw} - f_{vw}) + f_{wv}$:
+- $\gamma_{vw} - f_{vw}$: How much **additional** flow we can still push directly along $vw$.
+- $+ f_{wv}$: How much existing flow on the reverse edge $wv$ we can **cancel/push back**, which frees up an extra $f_{wv}$ units of net movement in the $v \to w$ direction.
+- Because $(V, E)$ is symmetric, both $vw$ and $wv$ are guaranteed to be in $E$.
+##### Lemma 2 — Characterization of Residual Capacities
+A map $\overline{\gamma} \in \mathbb{N}_0^E$ represents the residual capacities of _some_ $st$-flow in $N$ **if and only if**:$$\forall vw \in E: \quad \overline{\gamma}_{vw} + \overline{\gamma}_{wv} = \gamma_{vw} + \gamma_{wv} \tag{22}$$$$\forall v \in V \setminus \{s, t\}: \quad \sum_{vw \in \{v\}\{v\}^c} (\gamma_{vw} - \overline{\gamma}_{vw}) = 0 \tag{23}$$In that case, the map $\hat{f} \in \mathbb{N}_0^E$ defined by$$\forall vw \in E: \quad \hat{f}_{vw} = \max\{0, \gamma_{vw} - \overline{\gamma}_{vw}\} \tag{24}$$is such a valid $st$-flow.
+#### Why does Lemma 2 matter?
+In the Ford-Fulkerson algorithm, we **never track or update $f$ directly**—we only maintain and update $\overline{\gamma}$. Lemma 2 guarantees that as long as our updates keep $\overline{\gamma} \ge 0$ and preserve Eqs. (22) and (23), $\overline{\gamma}$ always corresponds to a valid $st$-flow, which we can reconstruct at the very end using Eq. (24).
+### 3. Augmenting Paths & Flow Updates
+##### Lemma 3 - Augmenting Path
+Let $\overline{\gamma}$ be the residual capacities of an $st$-flow $f$ in $N$. Let $p = (v_0w_0, \dots, v_{n-1}w_{n-1})$ be a simple path in $(V, E)$ from $s$ to $t$ such that every edge along $p$ has **strictly positive** residual capacity:$$\forall j \in \{0, \dots, n-1\}: \quad \overline{\gamma}_{v_jw_j} > 0$$Such a path is called an **augmenting path** of $f$.
+
+Let the bottleneck (minimum residual capacity along $p$) be:$$\delta := \min_{j \in n} \overline{\gamma}_{v_jw_j} \tag{25}$$Update the residual capacities to $\overline{\gamma}' \in \mathbb{N}_0^E$ via:$$\forall vw \in E: \quad \overline{\gamma}'_{vw} = \begin{cases} \overline{\gamma}_{vw} - \delta & \text{if } vw \in p(n) \\ \overline{\gamma}_{vw} + \delta & \text{if } wv \in p(n) \\ \overline{\gamma}_{vw} & \text{otherwise} \end{cases} \tag{26}$$Then $\overline{\gamma}'$ are the residual capacities of a valid $st$-flow $f'$ in $N$ whose total flow value strictly increases by $\delta$:$$\varphi'_s = \varphi_s + \delta$$
+#### Proof Idea
+By Lemma 2, we only need to check that $\overline{\gamma}' \ge 0$ and satisfies Eqs. (22) and (23):
+1. **Non-negativity:** Since $\delta$ is the minimum residual capacity on $p$, subtracting $\delta$ keeps every edge $\ge 0$.
+2. **Eq. (22):** For every edge $vw$ on $p$, $\overline{\gamma}'$ decreases by $\delta$ on $vw$ and increases by $\delta$ on $wv$, so their sum is unchanged.
+3. **Eq. (23):** Every intermediate node $v_j$ on $p$ loses $\delta$ on its outgoing path edge $v_jw_j$ and gains $\delta$ on the reverse edge $v_jv_{j-1}$ pointing back to its predecessor—they cancel out, keeping the sum $0$.
+4. **Flow value increase:** At the source $s$, only the first edge $sw_0$ changes (by $-\delta$). Since $\varphi_s = \sum_{sw \in \{s\}\{s\}^c} (\gamma_{sw} - \overline{\gamma}_{sw})$, the net flux from $s$ increases to $\varphi'_s = \varphi_s + \delta$.
