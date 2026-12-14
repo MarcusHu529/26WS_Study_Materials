@@ -1,31 +1,72 @@
 # Quartz site config for the iPhone web app (built by .github/workflows/deploy.yml).
+# Minimal reading view: file tree, search, breadcrumbs and the note itself.
 # Docs: https://quartz.jzhao.xyz/configuration
 extends: default
 configuration:
-  pageTitle: Marcus's Study Vault
+  pageTitle: Study Vault
   pageTitleSuffix: ""
   baseUrl: marcushu529.github.io/26WS_Study_Materials
   locale: en-US
   analytics: null
+  enablePopovers: false
   ignorePatterns:
     - private
     - templates
     - .obsidian
   links:
     markdownLinkResolution: shortest
+  theme:
+    fontOrigin: local
+    # Quartz appends a system-font fallback stack, so these resolve to the device's
+    # native font (San Francisco on iPhone, Segoe UI on Windows)
+    typography:
+      header: system-ui
+      body: system-ui
+      code: ui-monospace
+    colors:
+      lightMode:
+        light: "#ffffff"
+        lightgray: "#e6e6e6"
+        gray: "#8a8a8a"
+        darkgray: "#333333"
+        dark: "#1a1a1a"
+        secondary: "#1a1a1a"
+        tertiary: "#555555"
+        highlight: rgba(0, 0, 0, 0.04)
+        textHighlight: "#fff23688"
+      darkMode:
+        light: "#1c1c1e"
+        lightgray: "#333336"
+        gray: "#8e8e93"
+        darkgray: "#d8d8d8"
+        dark: "#f2f2f2"
+        secondary: "#f2f2f2"
+        tertiary: "#b0b0b0"
+        highlight: rgba(255, 255, 255, 0.05)
+        textHighlight: "#b3aa0288"
 plugins:
+  # removed: extra panels and decorations
+  - source: "@quartz-community/graph"
+    enabled: false
+  - source: "@quartz-community/backlinks"
+    enabled: false
+  - source: "@quartz-community/table-of-contents"
+    enabled: false
+  - source: "@quartz-community/content-meta"
+    enabled: false
+  - source: "@quartz-community/note-properties"
+    enabled: false
+  - source: "@quartz-community/reader-mode"
+    enabled: false
+  - source: "@quartz-community/footer"
+    enabled: false
   - source: "@quartz-community/og-image"
     enabled: false
   - source: "@quartz-community/cname"
     enabled: false
-  - source: "@quartz-community/footer"
-    enabled: true
-    options:
-      links:
-        GitHub: https://github.com/MarcusHu529/26WS_Study_Materials
-    layout:
-      position: footer
-      priority: 50
+  - source: "@quartz-community/short-permalinks"
+    enabled: false
+  # kept: file tree
   - source: "@quartz-community/explorer"
     enabled: true
     options:

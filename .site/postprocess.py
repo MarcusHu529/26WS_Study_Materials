@@ -45,9 +45,11 @@ def fix_link(m: re.Match) -> str:
 
 def add_pdf_button(m: re.Match) -> str:
     src = m.group(1)
+    # lazy: the iframe is hidden on phones, so it never loads there
+    iframe = m.group(0).replace("<iframe", '<iframe loading="lazy"', 1)
     return (
         f'<a class="pdf-open" href="{src}" target="_blank" rel="noopener" data-router-ignore>'
-        "Open PDF ↗</a>" + m.group(0)
+        "Open PDF ↗</a>" + iframe
     )
 
 

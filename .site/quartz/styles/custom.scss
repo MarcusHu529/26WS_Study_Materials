@@ -1,8 +1,7 @@
 @use "./variables.scss" as *;
 
-// ---- Mobile / iPhone tweaks for the vault web app ----
+// ---- Minimal, plain reading view ----
 
-// Respect the iPhone notch / home indicator when installed to the home screen
 body {
   padding-left: env(safe-area-inset-left);
   padding-right: env(safe-area-inset-right);
@@ -10,7 +9,49 @@ body {
   -webkit-text-size-adjust: 100%;
 }
 
-// Wide tables and display math scroll sideways instead of breaking the layout
+article {
+  line-height: 1.65;
+}
+
+// links: plain underlined text, no colored accents
+a.internal,
+a.external {
+  background-color: transparent !important;
+  color: var(--dark) !important;
+  text-decoration: underline;
+  text-decoration-color: var(--lightgray);
+  text-underline-offset: 3px;
+  padding: 0 !important;
+  &:hover {
+    text-decoration-color: var(--gray);
+  }
+}
+
+// no link icons on external links
+a.external .external-icon {
+  display: none;
+}
+
+// quieter headings and title
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.page-title a {
+  color: var(--dark) !important;
+  font-weight: 600;
+}
+
+// thin, subtle rules
+hr {
+  border-top: 1px solid var(--lightgray);
+}
+
+// wide content scrolls sideways instead of breaking the layout
 .katex-display {
   overflow-x: auto;
   overflow-y: hidden;
@@ -31,26 +72,20 @@ img {
   height: auto;
 }
 
-// "Open PDF" button shown above embedded PDFs and on attachment pages
+// PDF pages
 a.pdf-open {
   display: inline-block;
-  margin: 0.5rem 0 0.75rem;
-  padding: 0.6rem 1.1rem;
-  border-radius: 8px;
-  background: var(--secondary);
-  color: var(--light) !important;
-  font-weight: 600;
-  text-decoration: none;
-  &:hover {
-    opacity: 0.9;
-  }
+  margin: 0.25rem 0 1rem;
+  color: var(--dark) !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 iframe.pdf {
   width: 100%;
-  height: 80vh;
+  height: 85vh;
   border: 1px solid var(--lightgray);
-  border-radius: 8px;
+  border-radius: 4px;
 }
 
 .attachment-meta {
@@ -60,18 +95,11 @@ iframe.pdf {
 }
 
 @media all and ($mobile) {
-  // iPhone Safari only renders the first page of an embedded PDF: use the button instead
+  // iPhone Safari only renders the first page of an embedded PDF: use the link instead
   iframe.pdf {
     display: none;
   }
 
-  a.pdf-open {
-    display: block;
-    text-align: center;
-    padding: 0.8rem 1rem;
-  }
-
-  // larger tap targets in the explorer
   .explorer li > a,
   .explorer .folder-button {
     padding: 0.3rem 0;

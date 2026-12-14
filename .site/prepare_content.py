@@ -48,7 +48,7 @@ def make_attachment_pages(root: Path) -> int:
         size = human_size(f.stat().st_size)
         lines = [
             "---",
-            f"title: {yaml_str(ICONS[ext] + ' ' + f.stem)}",
+            f"title: {yaml_str(f.name)}",
             "attachment: true",
             "---",
             "",
