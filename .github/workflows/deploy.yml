@@ -1,0 +1,53 @@
+name: Deploy vault web app to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # full history, for created/modified dates
+
+      # adds pages for PDFs/attachments and a home page (in this CI checkout only)
+      - name: Prepare content
+        run: python3 .site/prepare_content.py .
+
+      - id: quartz
+        uses: quartz-community/action@v1
+        with:
+          quartz-version: 5.5.0
+          directory: .
+          config: .site/quartz.config.yaml
+          upload-pages-artifact: false
+
+      # home-screen app tags, PDF links open in Safari's viewer, "Open PDF" buttons
+      - name: Post-process site
+        run: python3 .site/postprocess.py "${{ steps.quartz.outputs.output }}" "Study Vault"
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ steps.quartz.outputs.output }}
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

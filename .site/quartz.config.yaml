@@ -1,0 +1,36 @@
+# Quartz site config for the iPhone web app (built by .github/workflows/deploy.yml).
+# Docs: https://quartz.jzhao.xyz/configuration
+extends: default
+configuration:
+  pageTitle: Marcus's Study Vault
+  pageTitleSuffix: ""
+  baseUrl: marcushu529.github.io/26WS_Study_Materials
+  locale: en-US
+  analytics: null
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+  links:
+    markdownLinkResolution: shortest
+plugins:
+  - source: "@quartz-community/og-image"
+    enabled: false
+  - source: "@quartz-community/cname"
+    enabled: false
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        GitHub: https://github.com/MarcusHu529/26WS_Study_Materials
+    layout:
+      position: footer
+      priority: 50
+  - source: "@quartz-community/explorer"
+    enabled: true
+    options:
+      folderClickBehavior: collapse
+      folderDefaultState: collapsed
+    layout:
+      position: left
+      priority: 50
