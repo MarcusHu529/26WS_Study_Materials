@@ -116,30 +116,30 @@ Add tasks with `- [ ] Task`.
 > Scope: **36 split tasks** across 5 core courses
 > Pace: **18 working days × 2 tasks/day = 36 tasks**, with **4 Break days** reserved (20 Dec, 24 Dec, 25 Dec, 1 Jan). ✅✅✅
 
-| Day         | Task 1                                         | Task 2                                       | Task 3 (Daily) | Focus                                        |
-| ----------- | ---------------------------------------------- | -------------------------------------------- | -------------- | -------------------------------------------- |
-| Sun, 13 Dec | CV: Classification of digital images (1/2)✅    | APSS: Tutorial 3✅                            | German         | CV classification intro + APSS practice      |
-| Mon, 14 Dec | CV: Classification of digital images (2/2)     | CV: Segmentation of digital images (1/2)     | German         | Wrap up CV classification + segmentation     |
-| Tue, 15 Dec | DS: Distributed Transactions                   | DV: Exercise 3 Networks                      | German         | DS theory + DV hands-on balance              |
-| Wed, 16 Dec | CV: Segmentation of digital images (2/2)       | DS: Seminar Practice Quiz - DS Architectures | German         | Wrap up CV segmentation + DS quiz            |
-| Thu, 17 Dec | ML: Unsupervised & Transductive - Introduction | CV: Exercise 5 (1/2)                         | German         | ML unsupervised theory + CV exercise         |
-| Fri, 18 Dec | ML: Unsupervised & Transductive - Partitioning | CV: Exercise 5 (2/2)                         | German         | ML partitioning + wrap up CV Ex 5            |
-| Sat, 19 Dec | DV: Visualizing Elevation Data                 | APSS: Tutorial 4                             | German         | DV lecture + APSS practice                   |
-| Sun, 20 Dec | **Break**                                      | **Break**                                    | German         | Rest (optional light review)                 |
-| Mon, 21 Dec | DS: Resource Discovery                         | DV: Exercise 4 Visualizing Elevation Data    | German         | **Finish all DS & DV tasks**                 |
-| Tue, 22 Dec | APSS: EA                                       | ML: Exercise 6 (1/2)                         | German         | APSS evolutionary algorithms + ML exercise   |
-| Wed, 23 Dec | CV: Object Recognition                         | ML: Exercise 6 (2/2)                         | German         | CV object recognition + wrap up ML Ex 6      |
-| Thu, 24 Dec | **Break (Christmas Eve)**                      | **Break**                                    | German         | Christmas Eve rest                           |
-| Fri, 25 Dec | **Break (Christmas Day)**                      | **Break**                                    | German         | Christmas Day rest                           |
-| Sat, 26 Dec | CV: Algorithm for Single Object Recognition    | APSS: Tutorial 5                             | German         | CV single-object recognition + APSS practice |
-| Sun, 27 Dec | APSS: APS I - Part 1                           | ML: Exercise 7 (1/2)                         | German         | APSS lecture + ML exercise                   |
-| Mon, 28 Dec | APSS: APS I - Part 2                           | ML: Exercise 7 (2/2)                         | German         | APSS lecture + wrap up ML Ex 7               |
-| Tue, 29 Dec | CV: Exercise 6 (1/2)                           | APSS: Tutorial 6                             | German         | **Finish all APSS tasks** + CV exercise      |
-| Wed, 30 Dec | CV: Object Tracking                            | CV: Exercise 6 (2/2)                         | German         | **Finish all CV lectures** + wrap up Ex 6    |
-| Thu, 31 Dec | CV: Exercise 7 (1/2)                           | CV: Exercise 7 (2/2)                         | German         | **Finish all CV tasks** before New Year      |
-| Fri, 1 Jan  | **Break (New Year's Day)**                     | **Break**                                    | German         | New Year's Day rest                          |
-| Sat, 2 Jan  | ML: Exercise 8 (1/2)                           | ML: Exercise 8 (2/2)                         | German         | Focused ML Ex 8 completion                   |
-| Sun, 3 Jan  | ML: Exercise 9 (1/2)                           | ML: Exercise 9 (2/2)                         | German         | **Finish all ML tasks (36/36 complete)**     |
+| Day         | Task 1                                         | Task 2                                       | Focus                                        |
+| ----------- | ---------------------------------------------- | -------------------------------------------- | -------------------------------------------- |
+| Sun, 13 Dec | CV: Classification of digital images (1/2)✅    | APSS: Tutorial 3✅                            | CV classification intro + APSS practice      |
+| Mon, 14 Dec | CV: Classification of digital images (2/2)✅    | Break                                        | Wrap up CV classification                    |
+| Tue, 15 Dec | DS: Distributed Transactions                   | DV: Exercise 3 Networks                      | DS theory + DV hands-on balance              |
+| Wed, 16 Dec | CV: Segmentation of digital images             | DS: Seminar Practice Quiz - DS Architectures | CV segmentation + DS quiz                    |
+| Thu, 17 Dec | ML: Unsupervised & Transductive - Introduction | CV: Exercise 5 (1/2)                         | ML unsupervised theory + CV exercise         |
+| Fri, 18 Dec | ML: Unsupervised & Transductive - Partitioning | CV: Exercise 5 (2/2)                         | ML partitioning + wrap up CV Ex 5            |
+| Sat, 19 Dec | DV: Visualizing Elevation Data                 | APSS: Tutorial 4                             | DV lecture + APSS practice                   |
+| Sun, 20 Dec | **Break**                                      | **Break**                                    | Rest (optional light review)                 |
+| Mon, 21 Dec | DS: Resource Discovery                         | DV: Exercise 4 Visualizing Elevation Data    | **Finish all DS & DV tasks**                 |
+| Tue, 22 Dec | APSS: EA                                       | ML: Exercise 6 (1/2)                         | APSS evolutionary algorithms + ML exercise   |
+| Wed, 23 Dec | CV: Object Recognition                         | ML: Exercise 6 (2/2)                         | CV object recognition + wrap up ML Ex 6      |
+| Thu, 24 Dec | **Break (Christmas Eve)**                      | **Break**                                    | Christmas Eve rest                           |
+| Fri, 25 Dec | **Break (Christmas Day)**                      | **Break**                                    | Christmas Day rest                           |
+| Sat, 26 Dec | CV: Algorithm for Single Object Recognition    | APSS: Tutorial 5                             | CV single-object recognition + APSS practice |
+| Sun, 27 Dec | APSS: APS I - Part 1                           | ML: Exercise 7 (1/2)                         | APSS lecture + ML exercise                   |
+| Mon, 28 Dec | APSS: APS I - Part 2                           | ML: Exercise 7 (2/2)                         | APSS lecture + wrap up ML Ex 7               |
+| Tue, 29 Dec | CV: Exercise 6 (1/2)                           | APSS: Tutorial 6                             | **Finish all APSS tasks** + CV exercise      |
+| Wed, 30 Dec | CV: Object Tracking                            | CV: Exercise 6 (2/2)                         | **Finish all CV lectures** + wrap up Ex 6    |
+| Thu, 31 Dec | CV: Exercise 7 (1/2)                           | CV: Exercise 7 (2/2)                         | **Finish all CV tasks** before New Year      |
+| Fri, 1 Jan  | **Break (New Year's Day)**                     | **Break**                                    | New Year's Day rest                          |
+| Sat, 2 Jan  | ML: Exercise 8 (1/2)                           | ML: Exercise 8 (2/2)                         | Focused ML Ex 8 completion                   |
+| Sun, 3 Jan  | ML: Exercise 9 (1/2)                           | ML: Exercise 9 (2/2)                         | **Finish all ML tasks (36/36 complete)**     |
 
 > Note: The 3 `Review` items (CV Exercise 3 code, CV Exercise 4, DS Seminar 1) are not included in the 36 tasks above and can be slotted into Break days or light evenings.
 
