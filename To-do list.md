@@ -74,12 +74,14 @@ Add tasks with `- [ ] Task`.
 - [ ] Tutorial 4
 - [ ] Tutorial 5
 - [ ] Tutorial 6
+- [ ] Tutorial 7
 - [x] Local Search
 - [x] Tabu Search
 - [ ] EA
 - [ ] APS I
 	- [ ] Part 1
 	- [ ] Part 2
+	- [ ] Part 3
 ### Distributed Systems
 - [x] Foundations
 - [x] Distributed System Architectures
