@@ -1,8 +1,8 @@
 {
   "commitMessage": "vault backup: {{date}}",
   "autoCommitMessage": "vault backup: {{date}}",
-  "autoSaveInterval": 10,
-  "autoBackupAfterFileChange": true,
+  "autoSaveInterval": 0,
+  "autoBackupAfterFileChange": false,
   "autoPushInterval": 0,
   "autoPullInterval": 0,
   "autoPullOnBoot": true,
