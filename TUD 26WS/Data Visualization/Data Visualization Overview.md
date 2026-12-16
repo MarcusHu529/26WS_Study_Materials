@@ -59,7 +59,7 @@ Outline source: [[Data Visualization - Course Organization.pdf#page=5|Course con
 - [[Data Visualization - Course Organization.pdf|Organization slides]]
 
 - [[Data Visualization - Introduction.pdf|Introduction slides]]
-- [[Data Visualization Introduction|Introduction notes]]
+- [[Intro Notes|Introduction notes]]
 
 ### 01 — Perception
 
