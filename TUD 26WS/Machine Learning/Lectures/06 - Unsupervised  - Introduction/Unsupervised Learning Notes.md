@@ -22,11 +22,11 @@ Here $\{0, 1\}^S$ denotes the set of all functions $y : S \to \{0, 1\}$, so $|\{
 
 ### Special Cases of $\mathcal{Y}$
 
-| Feasible set $\mathcal{Y}$ | Meaning |
-| --- | --- |
-| $\mathcal{Y} = \{0, 1\}^S$ | **Unlabeled data** (no constraints; all $2^{\lvert S \rvert}$ labelings are allowed) |
-| $\lvert \mathcal{Y} \rvert = 1$, i.e. $\mathcal{Y} = \{\hat{y}\}$ | **Labeled data** (every sample's label is fixed) |
-| Non-trivial $\mathcal{Y} \subsetneq \{0, 1\}^S$ | Encodes **finite structures**: maps (classification), equivalence relations (clustering/partitioning), orders (ordering) |
+| Feasible set $\mathcal{Y}$                                        | Meaning                                                                                                                  |
+| ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| $\mathcal{Y} = \{0, 1\}^S$                                        | **Unlabeled data** (no constraints; all $2^{\lvert S \rvert}$ labelings are allowed)                                     |
+| $\lvert \mathcal{Y} \rvert = 1$, i.e. $\mathcal{Y} = \{\hat{y}\}$ | **Labeled data** (every sample's label is fixed)                                                                         |
+| Non-trivial $\mathcal{Y} \subsetneq \{0, 1\}^S$                   | Encodes **finite structures**: maps (classification), equivalence relations (clustering/partitioning), orders (ordering) |
 
 _Watch out:_ $\mathcal{Y} = \emptyset$ does **not** mean "unlabeled data". Unlabeled data has the **largest** feasible set $\mathcal{Y} = \{0, 1\}^S$. Empty $\mathcal{Y} = \emptyset$ would mean contradictory constraints with zero feasible solutions (an infeasible optimization problem), which is excluded by definition.
 
