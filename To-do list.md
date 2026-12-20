@@ -33,6 +33,8 @@ Add tasks with `- [ ] Task`.
 	- [ ] 1/2
 	- [ ] 1/2
 - [ ] Exercise 8
+	- [ ] 1/2
+	- [ ] 1/2
 - [ ] 20h Project
 ### Machine Learning
 - [x] Supervised learning
@@ -72,18 +74,20 @@ Add tasks with `- [ ] Task`.
 - [x] Tutorial 2
 	- [x] Tutorial 2 Problem 1
 	- [x] Tutorial 2 Problem 2
-- [ ] Tutorial 3
-- [ ] Tutorial 4
-- [ ] Tutorial 5
-- [ ] Tutorial 6
-- [ ] Tutorial 7
+- [ ] Tutorial 3 Tabu Search
+- [ ] Tutorial 4 EA
+- [ ] Tutorial 5 ASP I
+- [ ] Tutorial 6 ASP II
+- [ ] Tutorial 7 ASP III
+- [ ] Tutorial 8 CSP
 - [x] Local Search
 - [x] Tabu Search
 - [ ] EA
-- [ ] APS I
+- [ ] APS
 	- [ ] Part 1
 	- [ ] Part 2
 	- [ ] Part 3
+- [ ] CSP
 ### Distributed Systems
 - [x] Foundations
 - [x] Distributed System Architectures
@@ -98,7 +102,9 @@ Add tasks with `- [ ] Task`.
 - [x] Seminar Practice Quiz - Foundations
 	- [x] 1/2
 	- [x] 1/2
-- [ ] Seminar Practice Quiz - Distributed System Architectures
+- [ ] Seminar Practice Quiz - Distributed System Architectures (Not available currently)
+- [ ] Seminar Practice Quiz - Communication
+
 ### Data Visualization
 - [x] Perception
 - [x] Visual variables
@@ -123,23 +129,23 @@ Add tasks with `- [ ] Task`.
 > Remaining: **34 split tasks** across 5 core courses (10 CV, 8 ML, 8 APSS, 2 DS, 6 DV; excluding the two 20h Projects).
 > Pace: **Max 2 tasks/day, no breaks** — **15 days × 2 tasks = 30 tasks** during the break. 
 
-| Day         | Task 1                                       | Task 2                                    | Focus                                          |
-| ----------- | -------------------------------------------- | ----------------------------------------- | ---------------------------------------------- |
-| Sun, 20 Dec | CV: Exercise 5 (1/2)                         | CV: Exercise 5 (2/2)                      | Focused full CV Ex 5                           |
-| Mon, 21 Dec | DV: Multivariate Data Visualization          | DV: Visualizing Relations                 | DV lectures (1 & 2)                            |
-| Tue, 22 Dec | ML: Exercise 6 (1/2)                         | ML: Exercise 6 (2/2)                      | Focused full ML Ex 6                           |
-| Wed, 23 Dec | DV: Exercise 3 Networks                      | DS: Resource Discovery                    | DV Ex 3 + DS lecture                           |
-| Thu, 24 Dec | DS: Seminar Practice Quiz - DS Architectures | APSS: Tutorial 4                          | **Finish all DS tasks** + APSS practice        |
-| Fri, 25 Dec | DV: Presentation and Interaction             | DV: Intro to Scientific Visualization     | **Finish all DV lectures**                     |
-| Sat, 26 Dec | DV: Exercise 4 Visualizing Elevation Data    | APSS: EA                                  | **Finish all DV tasks** + APSS EA              |
-| Sun, 27 Dec | CV: Object Recognition                       | CV: Algorithm for Single Object Recog.    | CV object recognition block                    |
-| Mon, 28 Dec | CV: Exercise 6 (1/2)                         | CV: Exercise 6 (2/2)                      | Focused full CV Ex 6                           |
-| Tue, 29 Dec | APSS: Tutorial 5                             | APSS: APS I - Part 1                      | APSS practice + start APS I                    |
-| Wed, 30 Dec | APSS: APS I - Part 2                         | APSS: APS I - Part 3                      | **Finish all APSS lectures**                   |
-| Thu, 31 Dec | ML: Exercise 7 (1/2)                         | ML: Exercise 7 (2/2)                      | Focused full ML Ex 7                           |
-| Fri, 1 Jan  | CV: Object Tracking                          | APSS: Tutorial 6                          | **Finish all CV lectures** + APSS practice     |
-| Sat, 2 Jan  | CV: Exercise 7 (1/2)                         | CV: Exercise 7 (2/2)                      | Focused full CV Ex 7                           |
-| Sun, 3 Jan  | CV: Exercise 8                               | APSS: Tutorial 7                          | **Finish all CV & APSS tasks (30/30 done)**    |
+| Day         | Task 1                                       | Task 2                                 | Focus                                       |
+| ----------- | -------------------------------------------- | -------------------------------------- | ------------------------------------------- |
+| Sun, 20 Dec | CV: Exercise 5 (1/2)                         | CV: Exercise 5 (2/2)                   | Focused full CV Ex 5                        |
+| Mon, 21 Dec | DV: Multivariate Data Visualization          | DV: Visualizing Relations              | DV lectures (1 & 2)                         |
+| Tue, 22 Dec | ML: Exercise 6 (1/2)                         | ML: Exercise 6 (2/2)                   | Focused full ML Ex 6                        |
+| Wed, 23 Dec | DV: Exercise 3 Networks                      | DS: Resource Discovery                 | DV Ex 3 + DS lecture                        |
+| Thu, 24 Dec | DS: Seminar Practice Quiz - DS Architectures | APSS: Tutorial 4                       | **Finish all DS tasks** + APSS practice     |
+| Fri, 25 Dec | DV: Presentation and Interaction             | DV: Intro to Scientific Visualization  | **Finish all DV lectures**                  |
+| Sat, 26 Dec | DV: Exercise 4 Visualizing Elevation Data    | APSS: EA                               | **Finish all DV tasks** + APSS EA           |
+| Sun, 27 Dec | CV: Object Recognition                       | CV: Algorithm for Single Object Recog. | CV object recognition block                 |
+| Mon, 28 Dec | CV: Exercise 6 (1/2)                         | CV: Exercise 6 (2/2)                   | Focused full CV Ex 6                        |
+| Tue, 29 Dec | APSS: Tutorial 5                             | APSS: APS I - Part 1                   | APSS practice + start APS I                 |
+| Wed, 30 Dec | APSS: APS I - Part 2                         | APSS: APS I - Part 3                   | **Finish all APSS lectures**                |
+| Thu, 31 Dec | ML: Exercise 7 (1/2)                         | ML: Exercise 7 (2/2)                   | Focused full ML Ex 7                        |
+| Fri, 1 Jan  | CV: Object Tracking                          | APSS: Tutorial 6                       | **Finish all CV lectures** + APSS practice  |
+| Sat, 2 Jan  | CV: Exercise 7 (1/2)                         | CV: Exercise 7 (2/2)                   | Focused full CV Ex 7                        |
+| Sun, 3 Jan  | CV: Exercise 8                               | APSS: Tutorial 7                       | **Finish all CV & APSS tasks (30/30 done)** |
 
 ### Post-Break Tasks (After 3 Jan)
 

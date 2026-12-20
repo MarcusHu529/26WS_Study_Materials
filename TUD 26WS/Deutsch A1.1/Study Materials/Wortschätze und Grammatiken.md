@@ -1,4 +1,4 @@
-## Vokabelliste (Vocabulary List)
+## 1. Vokabelliste (Vocabulary List)
 ### 1. Verben (Verbs – Infinitive Form)
 - **haben** _(hat)_: to have
 - **heißen** _(heiße, heißt)_: to be called / to be named
@@ -84,7 +84,7 @@
 - **aber**: but
 - **oder**: or
 - **drei**: three
-## Grammatik-Übersicht (Grammar Summary)
+## 2. Grammatik-Übersicht (Grammar Summary)
 ### 1. Present Tense Verb Conjugation (Präsens)
 - **Regular Verbs:** Drop the **-en** ending from the infinitive and add the personal ending:
     - **ich** (I) $\rightarrow$ **-e**: _ich trink**e**_, _ich komm**e**_
