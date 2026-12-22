@@ -9,12 +9,17 @@ Winter Term 2026/2027 · TUD
 
 ## How this course folder works
 
-- **wk-1/Lectures:** Contains the German–English vocabulary reference currently stored with Week 1. Its placement does not mean the full document is assigned for that week.
+- **Course root:** Contains the main textbook [[Deutsch A1.1 Book.pdf]].
+- **Study Materials:** Contains the German–English vocabulary reference and chapter/lecture study notes.
 - **Vom Wort zum Satz Buch:** Contains five grammar workbooks by Annedore Napiwotzky. The workbook sequence is a resource sequence, not a confirmed course schedule.
 
-## Vocabulary
+## Textbook, notes, and vocabulary
 
+- [[Deutsch A1.1 Book.pdf|Deutsch A1.1 — Textbook]]
 - [[spektrum_a1_wort_en.pdf|Spektrum A1 — German–English vocabulary and everyday phrases]]: 27 pages; includes greetings, personal information, countries, and languages.
+- [[TUD 26WS/Deutsch A1.1/Study Materials/Notes|Chapter notes]]
+- [[Lecture Notes]]
+- [[Wortschätze und Grammatiken]]
 
 ## Grammar workbooks — Vom Wort zum Satz
 
@@ -39,4 +44,4 @@ Exam date, format, registration, and permitted materials are not established by 
 Created on 7 November 2026 from the six PDFs in this course folder. Workbook titles and topic summaries follow their covers and shared contents table.
 
 
-Local materials and links updated on 7 November 2026. File availability does not indicate study or submission completion. Existing administrative information is retained; online schedules and OPAL deadlines were not rechecked in this update. Progress is tracked in [[To-do list]].
+Local materials and links updated on 22 December 2026. File availability does not indicate study or submission completion. Existing administrative information is retained; online schedules and OPAL deadlines were not rechecked in this update. Progress is tracked in [[To-do list]].

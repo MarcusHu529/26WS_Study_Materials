@@ -33,6 +33,7 @@ Existing note titles are preserved. Future topic folders are prepared but empty;
 
 ### 00 — Introduction
 
+- Local slides: [[CV Introduction.pdf]]
 - [Introduction slides — online](https://mlcv.cs.tu-dresden.de/courses/26-winter/cv1/00-introduction-no-videos.pdf)
 
 ### 01 — Linear and Integer Optimization
@@ -52,29 +53,35 @@ Existing note titles are preserved. Future topic folders are prepared but empty;
 
 ### 03 — Machine Learning for Computer Vision
 
-- Notes: [[ML for CV Notes|Logistic Regression]]
-- Local slides: [[CV Logistic regression.pdf|Logistic regression]] · [[CV Deep Learning.pdf|Deep learning for computer vision]]
+- Notes: [[ML for CV Notes]] · [[Attention and Transformers — Computer Vision]]
+- Local slides: [[CV Logistic regression.pdf|Logistic regression]] · [[CV Deep Learning.pdf|Deep learning for computer vision]] · [[CV Attention and transformers.pdf|Attention and transformers]]
 - Attention and transformers for computer vision
 
 ### 04 — Classification of Digital Images
 
 - Classification of digital images and image patches
 - Supervised learning problems and inference problems
+- Local slides: [[CV Classification of digital images.pdf]]
+- Notes: [[Classification of Digital Images Notes]]
 
 ### 05 — Segmentation of Digital Images
 
 - Image segmentation
 - Semantic segmentation
+- Local slides: [[CV Segmentation of digital images.pdf]]
+- Notes: [[Segmentation of Digital Images Notes]]
 
 ### 06 — Object Recognition
 
 - Single object recognition
 - Multiple object recognition
+- Local slides: [[object-recognition.pdf|Object recognition]] · [[single-object-recognition-algorithms.pdf|Single object recognition algorithms]]
 
 ### 07 — Object Tracking
 
 - Single object tracking
 - Multiple object tracking
+- Local slides: [[object-tracking.pdf|Object tracking]]
 
 ### 08 — Embedding of Digital Images
 
@@ -84,10 +91,16 @@ Existing note titles are preserved. Future topic folders are prepared but empty;
 
 ## Exercises
 
-| Exercise | Topic                                      | Sheet                                                            | Supplied code                                                         |
-| -------- | ------------------------------------------ | ---------------------------------------------------------------- | --------------------------------------------------------------------- |
-| 01       | Point operators and histogram equalization | [[Point Operators and Histogram Equalization - Exercise 01.pdf]] | [[Point Operators and Histogram Equalization - Exercise 01 Code.zip]] |
-| 02       | Convolution and image filters              | [[Convolution and Image Filters - Exercise 02.pdf]]              | [[CV 02 — C++ & OpenCV Programming Notes]]                            |
+| Exercise | Topic                                      | Sheet                                                            | Supplied code                                                         | Notes / Solutions                                                                        |
+| -------- | ------------------------------------------ | ---------------------------------------------------------------- | --------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| 01       | Point operators and histogram equalization | [[Point Operators and Histogram Equalization - Exercise 01.pdf]] | [[Point Operators and Histogram Equalization - Exercise 01 Code.zip]] | [[Point Operators Exercise Notes]]                                                       |
+| 02       | Convolution and image filters              | [[Convolution and Image Filters - Exercise 02.pdf]]              | [[CV_Ex_2_code.zip]]                                                  | [[CV_Ex_2_solution.pdf|Solution]] · [[CV 02 — C++ & OpenCV Programming Notes]]           |
+| 03       | Bilateral filters and Harris corner detection | [[CV_Ex_3.pdf]]                                               | [[CV_Ex_3_code.zip]]                                                  | [[Bilateral Filters and Harris Corner Detection Exercise Notes]]                         |
+| 04       | Logistic regression                        | [[CV_Ex_4.pdf]]                                                  | [[CV_Ex_4_code.zip]]                                                  | [[CV Logistic Regression Exercise]]                                                      |
+| 05       | Deep learning                              | [[CV_Ex_5.pdf]]                                                  | —                                                                     | [[Deep Learning Exercise Solutions]]                                                     |
+| 06       | Smooth pixel classification                | [[CV_Ex_6.pdf]]                                                  | —                                                                     | —                                                                                        |
+| 07       | Image decomposition                        | [[CV_Ex_7.pdf]]                                                  | —                                                                     | —                                                                                        |
+| 08       | Single object recognition                  | [[CV_Ex_8.pdf]]                                                  | —                                                                     | —                                                                                        |
 
 Exercise 1 is dated 26–30 October 2026 and Exercise 2 is dated 2–6 November 2026. These are the ranges printed on the sheets, not confirmed submission cutoffs. Exercise 1 uses C++ and OpenCV; its archive includes a CMake project, starter code, and two input images.
 
@@ -104,4 +117,4 @@ Open questions are recorded at the top of [[Operators]]; [[Linear Programming]] 
 
 Course information and topic order are based on the syllabus supplied by you on 1 November 2026. Local slide links above reflect the available files. Online links are retained as references; local and online versions have not been compared.
 
-Local materials and links updated on 10 November 2026. File availability does not indicate study or submission completion. Existing administrative information is retained; online schedules and OPAL deadlines were not rechecked in this update. Progress is tracked in [[To-do list]].
+Local materials and links updated on 22 December 2026. File availability does not indicate study or submission completion. Existing administrative information is retained; online schedules and OPAL deadlines were not rechecked in this update. Progress is tracked in [[To-do list]].

@@ -55,6 +55,7 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 ### 02 — Local Search and Simulated Annealing
 
 - Local slides: [[Local Search.pdf]]
+- Notes: [[Local Search Notes]]
 - Related tutorial: [[APSS-T2.pdf|Tutorial 2 — Simulated annealing, GSAT, and stochastic acceptance]]
 
 - Local search
@@ -63,19 +64,31 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 
 ### 03 — Tabu Search
 
+- Local slides: [[APSS_Lecture4.pdf|Tabu search]]
+- Notes: [[Tabu Search Notes]]
+- Related tutorial: [[APSS-T3.pdf|Tutorial 3 — Tabu search]]
+
 ### 04 — Evolutionary and Genetic Algorithms
 
 - Evolutionary algorithms
 - Genetic algorithms
+- Local slides: [[APSS_Lecture5.pdf|Evolutionary and genetic algorithms]]
+- Related tutorial: [[APSS-T4.pdf|Tutorial 4 — Evolutionary algorithms]]
 
 ### 05 — Answer Set Programming
 
+- Local slides: [[ASP II.pdf|ASP II]] · [[APSS_Lecture8.pdf|Lecture 8 — ASP]]
+- Related tutorials: [[APSS-T5.pdf|Tutorial 5 — ASP I]] · [[APSS-T6.pdf|Tutorial 6 — ASP II]] · [[APSS-T7.pdf|Tutorial 7 — ASP III]]
+
 ### 06 — Constraint Satisfaction Problems
+
+- Related tutorial: [[APSS-T8.pdf|Tutorial 8 — CSP]]
 
 ### 07 — Structural Decomposition Techniques
 
 - Tree decompositions
 - Hypertree decompositions
+- Local slides: [[APSS_Lecture9.pdf|Lecture 9 — Structural decomposition]]
 
 ## Learning outcomes
 
@@ -91,12 +104,19 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 
 ## Exercises
 
-| Tutorial | Topic | Sheet | Solutions |
+| Tutorial | Topic | Sheet | Solutions / Notes |
 | --- | --- | --- | --- |
-| 01 | A-star search and dynamic programming | [[A-Star Search and Dynamic Programming - Tutorial 01.pdf]] | [[TUD 26WS/Advanced Problem Solving and Search/Exercises/01 - Traditional Search/Solutions]] |
-| 02 | Simulated annealing for a maze, GSAT, and stochastic acceptance | [[APSS-T2.pdf|Tutorial 2]] | No separate solutions file in the vault |
+| 01 | A-star search and dynamic programming | [[A-Star Search and Dynamic Programming - Tutorial 01.pdf]] | [[TUD 26WS/Advanced Problem Solving and Search/Exercises/01 - Traditional Search/Solutions|Solutions]] |
+| 02 | Simulated annealing for a maze, GSAT, and stochastic acceptance | [[APSS-T2.pdf|Tutorial 2]] | [[APSS Exercise 2]] |
+| 03 | Tabu search | [[APSS-T3.pdf|Tutorial 3]] | [[Tabu Exercise Notes]] |
+| 04 | Evolutionary algorithms | [[APSS-T4.pdf|Tutorial 4]] | — |
+| 05 | Answer Set Programming I | [[APSS-T5.pdf|Tutorial 5]] | — |
+| 06 | Answer Set Programming II | [[APSS-T6.pdf|Tutorial 6]] | [[Links to ASP Chef Templates.html|ASP Chef templates]] |
+| 07 | Answer Set Programming III | [[APSS-T7.pdf|Tutorial 7]] | — |
+| 08 | Constraint Satisfaction Problems | [[APSS-T8.pdf|Tutorial 8]] | — |
+| Mock Exam | Past exam (WS 2024/25) | [[KlausurWS202425.pdf|Klausur WS 2024/25]] | — |
 
-Tutorial 2 is dated 5–9 November 2026 and is currently stored in Exercises/02 -. This printed range does not establish a submission deadline.
+Tutorial 2 is dated 5–9 November 2026 and is currently stored in Exercises/02 - Local Search. This printed range does not establish a submission deadline.
 
 Lecture slides and tutorial exercises are uploaded to OPAL for the corresponding sessions. Use the OPAL forum to ask questions and share exercise solutions. Submission requirements and deadlines are not specified in the supplied information.
 
@@ -116,4 +136,4 @@ Study the lecture material and solve the tutorial exercises. The search self-stu
 
 Course information and topic order are based on the syllabus supplied by you on 1 November 2026. Existing files were organized by their previous placement and names; Tutorial 1 was subsequently checked to identify its topics: A-star search and dynamic programming. No additional materials have been downloaded.
 
-Local materials and links updated on 7 November 2026. File availability does not indicate study or submission completion. Existing administrative information is retained; online schedules and OPAL deadlines were not rechecked in this update. Progress is tracked in [[To-do list]].
+Local materials and links updated on 22 December 2026. File availability does not indicate study or submission completion. Existing administrative information is retained; online schedules and OPAL deadlines were not rechecked in this update. Progress is tracked in [[To-do list]].

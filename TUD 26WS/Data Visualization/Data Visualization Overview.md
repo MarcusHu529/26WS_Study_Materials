@@ -32,12 +32,12 @@ Website information checked on 1 November 2026. Session dates below are teaching
 
 ## How this course folder works
 
-- **Lectures:** Numbered syllabus topics. Keep notes and lecture materials together. Numbers follow the topic outline, not calendar weeks. Organization and introductory materials are together in 00 - Introduction; actual teaching order can differ.
+- **Lectures:** Numbered syllabus topics. Keep notes and lecture materials together. Numbers follow the topic outline, not calendar weeks. Organization and introductory materials are together in 00&01 - Introduction; actual teaching order can differ.
 - **Exercises:** One numbered, topic-named folder per assignment, containing its brief, notes, data, code, sketches, solutions, and submission files. Introductory coursework material is kept in 01 - Foundations and Dear Data.
 - **Exam Preparation:** Revision summaries, practice questions, and exam information.
 - **Resources:** Supplementary material used across several topics.
 
-Existing note titles and contents are preserved. The shared note [[DataVis CW 00 & 01]] is kept in Exercises/01 - Foundations and Dear Data alongside both introductory coursework files; it is currently empty. Future topic and assignment folders are prepared but empty. Shared screenshots remain in the vault's Screenshots folder.
+Existing note titles and contents are preserved. The shared note [[DataVis CW 00 & 01]] is kept in Exercises/01 - Foundations and Dear Data alongside both introductory coursework files. Future topic and assignment folders are prepared but empty. Shared screenshots remain in the vault's Screenshots folder.
 
 ## Learning outcomes
 
@@ -75,11 +75,16 @@ Outline source: [[Data Visualization - Course Organization.pdf#page=5|Course con
 
 ### 04 — Multivariate Data Visualization
 
+- Local slides: [[DataVis-2026-04_Multivariate.pdf]]
+- Notes: [[Multivariate Data Visualization Notes]] *(currently empty stub)*
+
 ### 05 — Presentation and Interaction
 
 ### 06 — Graph Visualization
 
 Also called Visualizing Relations in the dated timetable.
+
+- Local slides: [[DataVis-2026-05_Relations UPDATED.pdf|Visualizing relations — slides]] *(stored in `Lectures/05 - Visualizing Relations`)*
 
 ### 07 — Time Visualization
 
@@ -101,10 +106,10 @@ There are **five assignments**, combining practical implementation and theoretic
 
 | Exercise | Topic | Session date | Existing material |
 | --- | --- | --- | --- |
-| 01 | Foundations / Dear Data, with introduction and toolkits | 14 October 2026 | [[Data Visualization - Coursework and Toolkits.pdf]] · [[Dear Data and Visualization Foundations - Assignment 01.pdf]] · [[DataVis CW 00 & 01]] |
-| 02 | Multivariate data | 4 November 2026 | [[DataVis-CW-A2.pdf|Assignment 2 — Multivariate visualizations]] |
-| 03 | Graph visualization / networks | 2 December 2026 | Not yet in vault |
-| 04 | Data preparation / elevation data | 9 December 2026 | Not yet in vault |
+| 01 | Foundations / Dear Data, with introduction and toolkits | 14 October 2026 | [[Data Visualization - Coursework and Toolkits.pdf]] · [[Dear Data and Visualization Foundations - Assignment 01.pdf]] · [[DataVis CW 00 & 01]] · [[DataVis-CW-A1-solution.pdf|Solution]] · [[Notes from A1]] |
+| 02 | Multivariate data | 4 November 2026 | [[DataVis-CW-A2.pdf|Assignment 2 — Multivariate visualizations]] · [[Ex2 Notes]] |
+| 03 | Graph visualization / networks | 2 December 2026 | [[DataVis-CW-A3.pdf|Assignment 3 — Networks]] · [[Networks Exercise]] *(currently empty stub)* |
+| 04 | Data preparation / elevation data | 9 December 2026 | Folder created (04 - Visualizing Elevation Data); no files in vault yet |
 | 05 | Volume visualization / volume data | 6 January 2027 | Not yet in vault |
 
 Topic names follow [[Data Visualization - Coursework and Toolkits.pdf#page=5|The assignment overview]]; alternative names and session dates follow the [official timetable](https://imld.de/en/study/teaching/ws_26-27/vis_26-27/). Coursework closes on 27 January 2027. Submission deadlines are not established by these session dates; check each assignment in OPAL.
@@ -139,6 +144,7 @@ Sources: [[Dear Data and Visualization Foundations - Assignment 01.pdf|Assignmen
 ### Assignment 2 — Multivariate Visualizations
 
 - Sheet: [[DataVis-CW-A2.pdf]].
+- Notes: [[Ex2 Notes]]
 - Implement an interactive scatterplot using D3.js and the supplied car dataset, encoding four attributes with axes labels and a legend.
 - Allow selection of a data point and display details for six attributes. A starplot is an optional extension.
 - Explain scatterplot matrices, calculate the number of plots for n attributes, sketch an example using three selected cars, and discuss advantages and disadvantages.
@@ -178,4 +184,4 @@ Sources: [[Data Visualization - Course Organization.pdf#page=4|Exam information]
 
 Organized on 1 November 2026 using your course description, the local organization and coursework PDFs, and the official course and exercise webpages. Key organization and coursework-rule pages were visually checked as well as extracted. Existing files were moved without changing their contents; no additional course PDFs were downloaded.
 
-Local materials and links updated on 7 November 2026. File availability does not indicate study or submission completion. Existing administrative information is retained; online schedules and OPAL deadlines were not rechecked in this update. Progress is tracked in [[To-do list]].
+Local materials and links updated on 22 December 2026. File availability does not indicate study or submission completion. Existing administrative information is retained; online schedules and OPAL deadlines were not rechecked in this update. Progress is tracked in [[To-do list]].

@@ -35,12 +35,13 @@ The common course structure is retained, with Seminars added for this course's t
 
 ## Lectures and syllabus
 
-Topic order comes from [[Distributed Systems - Foundations.pdf#page=10|Lecture overview]] (PDF page 10; printed slide 12).
+Topic order comes from [[Distributed Systems - Foundations.pdf#page=10|Lecture overview]] (PDF page 10; printed slide 12). Folder numbering follows the current `Lectures/` directories (`01`–`09`); `Security Services` from the Foundations outline does not currently have a numbered folder in `Lectures/`.
 
-### 00 — Foundations
+### 01 — Foundations
 
 - Local slides: [[Distributed Systems - Foundations.pdf]]
-- Notes: [[Fundations of Distributed Systems]] — availability, dependability, and the CAP theorem
+- Notes: [[Foundations of Distributed Systems]] — availability, dependability, and the CAP theorem
+- Seminar notes: [[Seminar Exercise Notes]]
 - Main areas covered in the slides:
   - Definition, examples, benefits, and challenges of distributed systems
   - System models: nodes, network links, and timing
@@ -50,18 +51,25 @@ Topic order comes from [[Distributed Systems - Foundations.pdf#page=10|Lecture o
   - Availability, reliability, and dependability
   - CAP theorem and the trade-off between consistency and availability during a network partition
 
-### 01 — Distributed System Architectures
+### 02 — Distributed System Architectures
 
 - Local slides: [[Architectural Patterns.pdf]]
-- Notes: [[Architectural Patterns.md|Architectural Patterns]] — architectural design, programming in the large versus in the small, and design decisions
+- Notes: [[Architectural Patterns]] — architectural design, programming in the large versus in the small, and design decisions
 
-### 02 — Communication
+### 03 — Communication
 
-### 03 — Distributed Transactions
+- Local slides: [[Communication.pdf]]
+- Notes: [[Communication Notes]]
 
-### 04 — Security Services
+### 04 — Distributed Transactions
+
+- Local slides: [[Distributed Transactions.pdf]]
+- Notes: [[Distributed Transaction Notes]]
 
 ### 05 — Resource Discovery
+
+- Local slides: [[05_Resource_Discovery_newCD.pdf]]
+- Notes: [[Resource Discovery Notes]]
 
 ### 06 — Cloud Computing
 
@@ -85,7 +93,7 @@ Source: supplied course description and [[Distributed Systems - Foundations.pdf#
 ## Seminars and exercises
 
 - Seminars begin on **19 November 2026**, Thursdays, 14:50–16:10, in HSZ/0002/H.
-- No separate seminar or exercise files are currently present in this course folder.
+- [[Seminar Exercise Notes]] is stored in `Lectures/01 - Foundations`; no standalone `Seminars/` or `Exercises/` folder currently exists in this course folder.
 - The Foundations slides contain in-lecture tasks, including defining distributed systems, choosing a system model, identifying requirements, and calculating tolerable downtime.
 - Submission deadlines, grading, attendance rules, and any seminar registration requirements are not specified in the supplied information.
 
@@ -113,4 +121,4 @@ Source: supplied course information and [[Distributed Systems - Foundations.pdf#
 
 Organized on 1 November 2026 using your course description and the local 74-page introduction PDF. Administrative pages and the lecture outline were visually reviewed, in addition to text extraction. PDF page numbers above refer to file pages; printed slide numbers differ. No additional course materials have been downloaded.
 
-Local materials and links updated on 7 November 2026. File availability does not indicate study or submission completion. Existing administrative information is retained; online schedules and OPAL deadlines were not rechecked in this update. Progress is tracked in [[To-do list]].
+Local materials and links updated on 22 December 2026. File availability does not indicate study or submission completion. Existing administrative information is retained; online schedules and OPAL deadlines were not rechecked in this update. Progress is tracked in [[To-do list]].

@@ -73,9 +73,15 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 
 #### 05 — Attention and Transformers
 
+- Local slides: [[ML Attention and transformers.pdf|Attention and transformers]]
+- Notes: [[Attention and Transformers — Machine Learning]]
+
 ### Unsupervised learning and transductive learning
 
 #### 06 — Introduction
+
+- Local slides: [[ML Unsupervised learning.pdf|Unsupervised learning — introduction]]
+- Notes: [[Unsupervised Learning Notes]]
 
 #### 07 — Partitioning
 
@@ -85,6 +91,8 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 - Local search algorithms
 - LP relaxation, cutting planes
 - Partial optimality
+- Local slides: [[ML Partitioning.pdf|Partitioning]]
+- Notes: [[Partitioning Notes]]
 
 #### 08 — Clustering
 
@@ -94,6 +102,8 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 - Local search algorithms
 - LP relaxation, cutting planes
 - Partial optimality
+- Local slides: [[slides-clustering.pdf|Clustering]]
+- Notes: [[Clustering Notes]]
 
 #### 09 — Ordering
 
@@ -125,10 +135,15 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 
 ## Exercises
 
-| Exercise | Topic | Sheet | Printed due range | Supplied code |
+| Exercise | Topic | Sheet | Printed due range | Solutions / Notes |
 | --- | --- | --- | --- | --- |
-| 03 | Binary decision trees | [[Exercise 3.pdf]] | 2–7 November 2026 | [[03-solution.pdf|Solution]] |
-| 04 | Logistic regression: derivation, convexity, gradient, and gradient descent | [[Exercise 4.pdf|Logistic regression — Exercise 4]] | 9–14 November 2026 | Notes: [[ML Exercise 4]] |
+| 03 | Binary decision trees | [[Exercise 3.pdf]] | 2–7 November 2026 | [[03-solution.pdf|Solution]] · [[TUD 26WS/Machine Learning/Exercises/03 - Binary Decision Trees/Notes|Exercise 3 notes]] |
+| 04 | Logistic regression: derivation, convexity, gradient, and gradient descent | [[Exercise 4.pdf|Logistic regression — Exercise 4]] | 9–14 November 2026 | [[ML Exercise 4]] |
+| 05 | Deep learning | [[05.pdf|Exercise 5]] | — | [[ML Exercise 5]] |
+| 06 | Understanding GPT-2 | [[06.pdf|Exercise 6]] | — | — |
+| 07 | Tiny Shakespeare | [[07.pdf|Exercise 7]] | — | — |
+| 08 | Partitioning | [[08.pdf|Exercise 8]] | — | — |
+| 09 | Partial optimality in the set partition problem | [[09_1.pdf|Exercise 9]] | — | — |
 
 The ranges above are printed as “due” on the sheets. An exact submission cutoff or group-specific deadline is not established here; check OPAL and your exercise group instructions.
 
@@ -138,7 +153,7 @@ The files [[lp-01.pdf|Linear optimization — Part 1]] and [[lp-02.pdf|Linear op
 
 ## Self-study
 
-Use the topic folders for explanations, worked examples, and open questions. Existing notes: [[Binary Decision Trees]], [[ML Exercise 4|Logistic regression exercise notes]], and the shared [[Linear Programming]] note.
+Use the topic folders for explanations, worked examples, and open questions. Existing notes: [[Binary Decision Trees]], [[Attention and Transformers — Machine Learning]], [[Unsupervised Learning Notes]], [[Partitioning Notes]], [[Clustering Notes]], [[TUD 26WS/Machine Learning/Exercises/03 - Binary Decision Trees/Notes|Exercise 3 notes]], [[ML Exercise 4|Logistic regression exercise notes]], [[ML Exercise 5|Deep learning exercise notes]], and the shared [[Linear Programming]] note.
 
 ## Final examination
 
@@ -149,4 +164,4 @@ Use the topic folders for explanations, worked examples, and open questions. Exi
 
 Course information and topic order are based on the syllabus supplied by you on 1 November 2026. Online slide links are references; no additional files have been downloaded or compared with local slide versions.
 
-Local materials and links updated on 10 November 2026. File availability does not indicate study or submission completion. Existing administrative information is retained; online schedules and OPAL deadlines were not rechecked in this update. Progress is tracked in [[To-do list]].
+Local materials and links updated on 22 December 2026. File availability does not indicate study or submission completion. Existing administrative information is retained; online schedules and OPAL deadlines were not rechecked in this update. Progress is tracked in [[To-do list]].
