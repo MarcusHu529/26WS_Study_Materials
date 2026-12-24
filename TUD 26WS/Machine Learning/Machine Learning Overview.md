@@ -75,6 +75,7 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 
 - Local slides: [[ML Attention and transformers.pdf|Attention and transformers]]
 - Notes: [[Attention and Transformers — Machine Learning]]
+- Exercise notes: [[TUD 26WS/Machine Learning/Exercises/06 - Understanding GPT-2/# ML Exercise 6 — Understanding GPT-2|Understanding GPT-2 exercise notes]]
 
 ### Unsupervised learning and transductive learning
 
@@ -140,7 +141,7 @@ Future topic folders are prepared but empty; an empty folder does not indicate s
 | 03 | Binary decision trees | [[Exercise 3.pdf]] | 2–7 November 2026 | [[03-solution.pdf|Solution]] · [[TUD 26WS/Machine Learning/Exercises/03 - Binary Decision Trees/Notes|Exercise 3 notes]] |
 | 04 | Logistic regression: derivation, convexity, gradient, and gradient descent | [[Exercise 4.pdf|Logistic regression — Exercise 4]] | 9–14 November 2026 | [[ML Exercise 4]] |
 | 05 | Deep learning | [[05.pdf|Exercise 5]] | — | [[ML Exercise 5]] |
-| 06 | Understanding GPT-2 | [[06.pdf|Exercise 6]] | — | — |
+| 06 | Understanding GPT-2 | [[06.pdf|Exercise 6]] | — | [[TUD 26WS/Machine Learning/Exercises/06 - Understanding GPT-2/# ML Exercise 6 — Understanding GPT-2]] |
 | 07 | Tiny Shakespeare | [[07.pdf|Exercise 7]] | — | — |
 | 08 | Partitioning | [[08.pdf|Exercise 8]] | — | — |
 | 09 | Partial optimality in the set partition problem | [[09_1.pdf|Exercise 9]] | — | — |
@@ -153,7 +154,7 @@ The files [[lp-01.pdf|Linear optimization — Part 1]] and [[lp-02.pdf|Linear op
 
 ## Self-study
 
-Use the topic folders for explanations, worked examples, and open questions. Existing notes: [[Binary Decision Trees]], [[Attention and Transformers — Machine Learning]], [[Unsupervised Learning Notes]], [[Partitioning Notes]], [[Clustering Notes]], [[TUD 26WS/Machine Learning/Exercises/03 - Binary Decision Trees/Notes|Exercise 3 notes]], [[ML Exercise 4|Logistic regression exercise notes]], [[ML Exercise 5|Deep learning exercise notes]], and the shared [[Linear Programming]] note.
+Use the topic folders for explanations, worked examples, and open questions. Existing notes: [[Binary Decision Trees]], [[Attention and Transformers — Machine Learning]], [[Unsupervised Learning Notes]], [[Partitioning Notes]], [[Clustering Notes]], [[TUD 26WS/Machine Learning/Exercises/03 - Binary Decision Trees/Notes|Exercise 3 notes]], [[ML Exercise 4|Logistic regression exercise notes]], [[ML Exercise 5|Deep learning exercise notes]], [[TUD 26WS/Machine Learning/Exercises/06 - Understanding GPT-2/# ML Exercise 6 — Understanding GPT-2|Understanding GPT-2 exercise notes]], and the shared [[Linear Programming]] note.
 
 ## Final examination
 
