@@ -70,6 +70,14 @@ Add tasks with `- [ ] Task`.
 - [ ] 20h Project
 ### Advanced Problem Solving and Search
 - [x] Review traditional search
+- [x] Local Search
+- [x] Tabu Search
+- [x] EA
+- [ ] ASP
+	- [ ] Part 1
+	- [ ] Part 2
+	- [ ] Part 3
+- [ ] CSP
 - [x] Tutorial 1
 - [x] Tutorial 2
 	- [x] Tutorial 2 Problem 1
@@ -80,14 +88,7 @@ Add tasks with `- [ ] Task`.
 - [ ] Tutorial 6 ASP II
 - [ ] Tutorial 7 ASP III
 - [ ] Tutorial 8 CSP
-- [x] Local Search
-- [x] Tabu Search
-- [ ] EA
-- [ ] ASP
-	- [ ] Part 1
-	- [ ] Part 2
-	- [ ] Part 3
-- [ ] CSP
+
 ### Distributed Systems
 - [x] Foundations
 - [x] Distributed System Architectures
@@ -129,14 +130,13 @@ Add tasks with `- [ ] Task`.
 
 | Day         | Task 1                   | Task 2                   |
 | ----------- | ------------------------ | ------------------------ |
-| Sun, 27 Dec | APSS: EA & Tutorial 4 EA | CV: Object Tracking      |
 | Mon, 28 Dec | CV: Exercise 6 (1/2)     | CV: Exercise 6 (2/2)     |
 | Tue, 29 Dec | APSS: ASP Part 1         | APSS: Tutorial 5 ASP I   |
 | Wed, 30 Dec | APSS: ASP Part 2         | APSS: Tutorial 6 ASP II  |
 | Thu, 31 Dec | APSS: ASP Part 3         | APSS: Tutorial 7 ASP III |
 | Fri, 1 Jan  | ML: Exercise 7 (1/2)     | ML: Exercise 7 (2/2)     |
 | Sat, 2 Jan  | CV: Exercise 7 (1/2)     | CV: Exercise 7 (2/2)     |
-| Sun, 3 Jan  | DS: Quiz - Communication |                          |
+| Sun, 3 Jan  | DS: Quiz - Communication | CV: Object Tracking      |
 
 ### Post-Break Tasks (After 3 Jan)
 
