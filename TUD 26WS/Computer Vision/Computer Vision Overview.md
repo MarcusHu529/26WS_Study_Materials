@@ -76,6 +76,7 @@ Existing note titles are preserved. Future topic folders are prepared but empty;
 - Single object recognition
 - Multiple object recognition
 - Local slides: [[object-recognition.pdf|Object recognition]] · [[single-object-recognition-algorithms.pdf|Single object recognition algorithms]]
+- Notes: [[Object Recognition Notes]]
 
 ### 07 — Object Tracking
 
