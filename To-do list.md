@@ -27,14 +27,8 @@ Add tasks with `- [ ] Task`.
 	- [x] 1/2
 	- [x] 1/2
 - [ ] Exercise 6
-	- [ ] 1/2
-	- [ ] 1/2
 - [ ] Exercise 7
-	- [ ] 1/2
-	- [ ] 1/2
 - [ ] Exercise 8
-	- [ ] 1/2
-	- [ ] 1/2
 - [ ] 20h Project
 ### Machine Learning
 - [x] Supervised learning
@@ -83,7 +77,7 @@ Add tasks with `- [ ] Task`.
 	- [x] Tutorial 2 Problem 1
 	- [x] Tutorial 2 Problem 2
 - [x] Tutorial 3 Tabu Search
-- [ ] Tutorial 4 EA
+- [x] Tutorial 4 EA
 - [ ] Tutorial 5 ASP I
 - [ ] Tutorial 6 ASP II
 - [ ] Tutorial 7 ASP III
@@ -126,31 +120,20 @@ Add tasks with `- [ ] Task`.
 - [ ] CV Exercise 4
 - [ ] DS Seminar 1
 - [ ] ASPS: Tutorial 3 Tabu Search
-### Study Plan (26 Dec – 3 Jan)
+### Study Plan (28 Dec – 9 Jan)
 
-| Day         | Task 1                   | Task 2                   |
-| ----------- | ------------------------ | ------------------------ |
-| Mon, 28 Dec | CV: Exercise 6 (1/2)     | CV: Exercise 6 (2/2)     |
-| Tue, 29 Dec | APSS: ASP Part 1         | APSS: Tutorial 5 ASP I   |
-| Wed, 30 Dec | APSS: ASP Part 2         | APSS: Tutorial 6 ASP II  |
-| Thu, 31 Dec | APSS: ASP Part 3         | APSS: Tutorial 7 ASP III |
-| Fri, 1 Jan  | ML: Exercise 7 (1/2)     | ML: Exercise 7 (2/2)     |
-| Sat, 2 Jan  | CV: Exercise 7 (1/2)     | CV: Exercise 7 (2/2)     |
-| Sun, 3 Jan  | DS: Quiz - Communication | CV: Object Tracking      |
-
-### Post-Break Tasks (After 3 Jan)
-
-| Course | Task                                     | Count | Notes                                     |
-| ------ | ---------------------------------------- | :---: | ----------------------------------------- |
-| CV     | Exercise 8 (1/2 & 2/2)                   |   2   | Same-day pair (final CV exercise)         |
-| ML     | Exercise 8 (1/2 & 2/2)                   |   2   | Same-day pair                             |
-| ML     | Exercise 9 (1/2 & 2/2)                   |   2   | Same-day pair (final ML exercise)         |
-| APSS   | CSP                                      |   1   | Final APSS lecture                        |
-| APSS   | Tutorial 8 CSP                           |   1   | Matching tutorial (final APSS task)       |
-| DV     | Multivariate Data Visualization          |   1   | Deferred DV (Lecture 1)                   |
-| DV     | Visualizing Relations                    |   1   | Deferred DV (Lecture 2)                   |
-| DV     | Exercise 3 Networks                      |   1   | Deferred DV (after Visualizing Relations) |
-| DV     | Presentation and Interaction             |   1   | Deferred DV (Lecture 3)                   |
-| DV     | Introduction to Scientific Visualization |   1   | Deferred DV (Lecture 4)                   |
-| DV     | Exercise 4 Visualizing Elevation Data    |   1   | Deferred DV (after Intro to SciVis)       |
-| DS     | Seminar Practice Quiz - DS Architectures |   1   | Currently unavailable — do once released  |
+| Day         | Task 1                                       | Task 2                                    |
+| ----------- | -------------------------------------------- | ----------------------------------------- |
+| Mon, 28 Dec | CV: Exercise 6                               |                                           |
+| Tue, 29 Dec | CV: Object Tracking                          | CV: Exercise 7                            |
+| Wed, 30 Dec | ML: Exercise 7 (1/2)                         | ML: Exercise 7 (2/2)                      |
+| Thu, 31 Dec | ML: Exercise 8 (1/2)                         | ML: Exercise 8 (2/2)                      |
+| Fri, 1 Jan  | CV: Exercise 8                               | DS: Seminar Practice Quiz - Communication |
+| Sat, 2 Jan  | ML: Exercise 9 (1/2)                         | ML: Exercise 9 (2/2)                      |
+| Sun, 3 Jan  | APSS: ASP Part 1                             | APSS: Tutorial 5 ASP I                    |
+| Mon, 4 Jan  | APSS: ASP Part 2                             | APSS: Tutorial 6 ASP II                   |
+| Tue, 5 Jan  | APSS: ASP Part 3                             | APSS: Tutorial 7 ASP III                  |
+| Wed, 6 Jan  | APSS: CSP                                    | APSS: Tutorial 8 CSP                      |
+| Thu, 7 Jan  | DV: Multivariate Data Visualization          | DV: Visualizing Relations                 |
+| Fri, 8 Jan  | DV: Exercise 3 Networks                      | DV: Presentation and Interaction          |
+| Sat, 9 Jan  | DV: Introduction to Scientific Visualization | DV: Exercise 4 Visualizing Elevation Data |

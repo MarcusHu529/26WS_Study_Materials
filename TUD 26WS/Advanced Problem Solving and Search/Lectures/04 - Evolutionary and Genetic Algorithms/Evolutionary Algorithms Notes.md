@@ -145,12 +145,12 @@ _Watch out:_
 
 ### Parent Selection Methods
 
-| Aspect | Fitness-Proportionate (`Roulette Wheel`) | `Tournament Selection` |
-| --- | --- | --- |
-| Mechanism | Select individual $i$ with probability $p_i = \frac{f_i}{\sum_j f_j}$ | Pick $k$ individuals at random; fittest wins (repeat per parent) |
-| Key parameter | Fitness values directly | Tournament size $k$ (typical: $k = 2$ or $3$) |
-| Edge behavior | Dominating fitness fills the wheel | $k = 1$: random selection (no pressure); large $k$: too greedy |
-| Scaling & signs | **Sensitive to `fitness scaling`**; breaks on negative fitness | **No scaling or sign issues** (rank/comparison-based only) |
+| Aspect          | Fitness-Proportionate (`Roulette Wheel`)                              | `Tournament Selection`                                           |
+| --------------- | --------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| Mechanism       | Select individual $i$ with probability $p_i = \frac{f_i}{\sum_j f_j}$ | Pick $k$ individuals at random; fittest wins (repeat per parent) |
+| Key parameter   | Fitness values directly                                               | Tournament size $k$ (typical: $k = 2$ or $3$)                    |
+| Edge behavior   | Dominating fitness fills the wheel                                    | $k = 1$: random selection (no pressure); large $k$: too greedy   |
+| Scaling & signs | **Sensitive to `fitness scaling`**; breaks on negative fitness        | **No scaling or sign issues** (rank/comparison-based only)       |
 
 **Worked numerical examples:**
 - Balanced case (`Slide 18`): $f = [8, 6, 4, 2]$, $\sum_j f_j = 20 \Rightarrow p = [40\%, 30\%, 20\%, 10\%]$.
